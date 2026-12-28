@@ -1,0 +1,15 @@
+# Secrets. Ignored before the first commit so a key can never enter the history.
+.env
+.env.*
+!.env.example
+
+# CMS policy text, codes and the index built from them. Licensed content stays local.
+data/
+
+# Full run logs quote policy text, so they stay local too.
+runs/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
