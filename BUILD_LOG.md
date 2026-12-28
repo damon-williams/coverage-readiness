@@ -330,3 +330,12 @@ force, but we found no CMS page that says so. We checked one policy page, the AP
 **Fairness.** Like the last fix, this was reported without naming a case, came before any run on the new cases, and applies to
 every national policy. It can change which linked policies the simple version receives, so its CPAP scores came from a
 slightly different setup.
+
+### A missing date never blocks a policy (Damon's decision, 2026-12-28)
+
+Any policy CMS lists without an effective date is now assumed to be in effect on the order date. This replaces two choices
+above: refusing local policies with no date, and a note saying code "could not confirm" the date, which could have made the
+agent hesitate for no good reason. The note now states the assumption and tells the agent to use the policy as usual.
+
+Policies are still refused if CMS says they were retired by the order date, or if every version starts after it. Today the
+rule affects the same 75 national policies. No active local policy or article in the index lacks every date.

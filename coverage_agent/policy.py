@@ -79,10 +79,8 @@ class PolicyLibrary:
             if not rows:
                 continue
             effective = self._start_date(rows[0], starts)
-            # CMS never posted a date for some long-standing national policies. They are still
-            # listed as current, so open them and say the date is unknown.
-            if not effective and entry["kind"] != "NCD":
-                continue
+            # CMS never posted a date for some long-standing policies it still lists. A missing
+            # date never blocks a policy: assume it was in effect, and say so in a note.
             if effective and effective > on:
                 continue
             if chosen and effective != chosen[2]:
@@ -113,8 +111,8 @@ class PolicyLibrary:
         notes = []
         if not effective:
             posted = html_to_text(row.get(ENDPOINTS[entry["kind"]][3]) or "") or "blank"
-            notes.append(f"The effective date of this version is unknown, so code could not confirm it was in effect on "
-                         f"{on}. CMS's entry for the date: {posted}")
+            notes.append(f"CMS has not published an effective date for this version, so it is assumed to be in effect on "
+                         f"{on}. Use it as usual. CMS's entry for the date: {posted}")
         if ended and ended < on:
             notes.append(f"This version ended on {ended}, before the order date. Check that it still applies.")
         if version != entry["version"]:
