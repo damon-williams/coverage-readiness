@@ -1,8 +1,13 @@
 """Inputs for the seven tools. One definition gives the API its strict schema and us our checks."""
 
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, BeforeValidator, ConfigDict, Field
+
+
+# Empty text means "none". Each field that allows null as well makes the API's strict rules bigger, and the seven
+# tools together sit close to its size limit. Null is still accepted here, so older logs can be read.
+TextOrEmpty = Annotated[str, BeforeValidator(lambda value: value or "")]
 
 
 class Strict(BaseModel):
@@ -18,10 +23,10 @@ class SearchPolicies(Strict):
 
 
 class ReadPolicy(Strict):
-    """Open a policy or related article, in the version in effect on the order date. Leave section null
+    """Open a policy or related article, in the version in effect on the order date. Leave section empty
     for the outline and related documents, then read the sections you need."""
     policy_id: str = Field(description="An id from search_policies or from a policy's related documents.")
-    section: str | None = Field(description="A section id from the outline, or null for the outline.")
+    section: TextOrEmpty = Field(description="A section id from the outline, or empty for the outline.")
 
 
 class SearchChart(Strict):
@@ -73,14 +78,14 @@ class ChartQuote(Strict):
 
 
 # Used by both versions, so they get the same definition.
-CONFIRM_WITH = ("Usually null. Who can confirm it, only when it is a fact about another organization or its equipment "
+CONFIRM_WITH = ("Usually empty. Who can confirm it, only when it is a fact about another organization or its equipment "
                 "and the policy doesn't say the practice's records must show it.")
 
 
 class Condition(Strict):
     text: str = Field(description="One thing that must be true, in plain words, checkable on its own.")
     needs_comparison: bool = Field(description="True if it depends on a date, elapsed time, number or count.")
-    confirm_with: str | None = Field(description=CONFIRM_WITH)
+    confirm_with: TextOrEmpty = Field(description=CONFIRM_WITH)
 
 
 class Option(Strict):
@@ -89,7 +94,7 @@ class Option(Strict):
 
 
 class Requirement(Strict):
-    replaces: str | None = Field(description="Id of a saved requirement this one corrects, or null.")
+    replaces: TextOrEmpty = Field(description="Id of a saved requirement this one corrects, or empty.")
     title: str
     policy_quotes: list[PolicyQuote] = Field(description="The policy text that states this requirement.")
     responsible: Literal["ordering_practice", "supplier", "other"] = Field(description="Who must do or document it.")
@@ -130,7 +135,7 @@ class AskPerson(Strict):
     reason: Literal["approve_checklist", "approve_findings", "no_policy_fits", "several_policies_fit",
                     "unclear_order", "other"]
     message: str = Field(description="What the person needs to know or decide, in plain words.")
-    policy_id: str | None = Field(description="For approve_checklist: the main policy it is built from.")
+    policy_id: TextOrEmpty = Field(description="For approve_checklist: the main policy it is built from. Otherwise empty.")
 
 
 TOOLS = {

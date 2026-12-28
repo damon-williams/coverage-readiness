@@ -77,7 +77,7 @@ class Toolbox:
         self.case.policies[policy.id] = policy
         head = {"policy_id": policy.id, "title": policy.title, "version": policy.version,
                 "effective": policy.effective.isoformat(), "in_effect_on": self.order_date.isoformat()}
-        if q.section is None:
+        if not q.section:
             related = policy.related[:MAX_RELATED]
             notes = policy.notes + ([f"{len(policy.related) - MAX_RELATED} more related documents are not listed. "
                                      "Use search_policies to find others."] if len(policy.related) > MAX_RELATED else [])

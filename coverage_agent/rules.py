@@ -5,6 +5,12 @@ MET, NOT_MET, NOT_FOUND, REVIEW = "met", "not_met", "not_found", "needs_human_re
 CONFIRM = "to_confirm"
 
 
+def is_handoff(responsible: str, due: str, to_confirm: bool) -> bool:
+    """Work still to be done, by someone else or later. A fact to confirm by order time is not work, whoever is
+    responsible for it. Calling it a handoff would hide it even when the chart shows it is false."""
+    return due == "after_order" or (responsible != "ordering_practice" and not to_confirm)
+
+
 def counted(status: str, confirm_with: str | None) -> str:
     """Only silence is excused. A chart that shows the opposite, or conflicts, counts as it always did."""
     return CONFIRM if status == NOT_FOUND and confirm_with else status

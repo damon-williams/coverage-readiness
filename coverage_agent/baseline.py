@@ -20,7 +20,7 @@ from .errors import ToolError
 from .index import PolicyIndex
 from .policy import PolicyLibrary
 from .prompts import GUIDANCE
-from .schemas import CONFIRM_WITH, ChartQuote, Flag, PolicyQuote, Strict
+from .schemas import CONFIRM_WITH, ChartQuote, Flag, PolicyQuote, Strict, TextOrEmpty
 
 MAX_TOKENS = 32000
 
@@ -33,7 +33,7 @@ class CheckedRequirement(Strict):
     status: Literal["met", "not_met", "not_found", "needs_human_review"]
     explanation: str
     evidence: list[ChartQuote]
-    confirm_with: str | None = Field(description=CONFIRM_WITH)
+    confirm_with: TextOrEmpty = Field(description=CONFIRM_WITH)
 
 
 class Report(Strict):
@@ -74,7 +74,7 @@ def request(chart: Chart, library: PolicyLibrary, policy_id: str, order_id: str,
 def result(report: Report, policy_id: str) -> dict:
     items = []
     for i, r in enumerate(report.requirements, 1):
-        handoff = r.responsible != "ordering_practice" or r.due == "after_order"
+        handoff = rules.is_handoff(r.responsible, r.due, bool(r.confirm_with))
         waiting = not handoff and rules.counted(r.status, r.confirm_with) == rules.CONFIRM
         items.append({"id": f"R{i}", **r.model_dump(exclude={"confirm_with"}), "handoff": handoff,
                       "confirm": [{"text": r.title, "with": r.confirm_with}] if waiting else []})

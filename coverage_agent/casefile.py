@@ -68,8 +68,8 @@ class CaseFile:
             raise ToolError("A requirement needs at least one option, and every option at least one condition.")
         if new.replaces and new.replaces not in self.requirements:
             raise ToolError(f"There is no requirement {new.replaces!r} to replace. Saved: {list(self.requirements)}.")
-        if any(c.confirm_with is not None and not c.confirm_with.strip() for o in new.options for c in o.conditions):
-            raise ToolError("confirm_with must name who can confirm the condition, or be null.")
+        if any(c.confirm_with and not c.confirm_with.strip() for o in new.options for c in o.conditions):
+            raise ToolError("confirm_with must name who can confirm the condition, or be empty.")
         quotes = [self.policy_quote(q.policy_id, q.quote) for q in new.policy_quotes]
         rid = new.replaces or f"R{len(self.requirements) + 1}"
         options = [{"label": option.label, "conditions": [
@@ -155,7 +155,8 @@ class CaseFile:
         Items to confirm should already be true, but only another organization can say so."""
         items, counted, missing = [], [], []
         for requirement in self.requirements.values():
-            handoff = requirement["responsible"] != "ordering_practice" or requirement["due"] == "after_order"
+            labelled = any(c["confirm_with"] for o in requirement["options"] for c in o["conditions"])
+            handoff = rules.is_handoff(requirement["responsible"], requirement["due"], labelled)
             options = [[self._counted(c, handoff) for c in o["conditions"]] for o in requirement["options"]]
             result = rules.requirement_status(options)
             confirm = [] if result == rules.MET else [

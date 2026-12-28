@@ -72,6 +72,16 @@ def test_a_chart_that_disagrees_or_conflicts_is_not_excused(mixed, status, overa
     assert box.case.report()["overall"] == overall and box.case.report()["to_confirm"] == []
 
 
+@pytest.mark.parametrize("status, overall, listed", [
+    ("not_found", "documentation_looks_complete", 1), ("not_met", "gaps_found", 0)])
+def test_calling_it_someone_elses_job_does_not_hide_it(mixed, status, overall, listed):
+    box = mixed(responsible="other")
+    finding(box, "R1.a.1", "met", (TEST, "Tilt score: 22"))
+    finding(box, "R1.a.2", status, *([(TEST, "TILT TEST")] if status == "not_met" else []))
+    report = box.case.report()
+    assert report["overall"] == overall and len(report["to_confirm"]) == listed and report["handoffs"] == []
+
+
 def test_the_label_cannot_change_after_approval(mixed):
     with pytest.raises(ToolError, match="locked"):
         requirement(mixed(), ("A tilt test was done", LAB), replaces="R1")
@@ -91,7 +101,7 @@ def test_a_label_needs_a_name(make_box):
 
 
 def test_a_handoff_is_not_listed_twice(mixed):
-    box = mixed(responsible="supplier")
+    box = mixed(responsible="supplier", due="after_order")
     finding(box, "R1.a.1", "not_found")
     finding(box, "R1.a.2", "not_found")
     report = box.case.report()

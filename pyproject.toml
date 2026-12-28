@@ -21,4 +21,6 @@ packages = ["coverage_agent"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["live: needs the local policy index and internet access"]
+markers = ["live: needs the local policy index and internet access",
+           "paid: calls the model, about one cent; run with: uv run pytest -m paid"]
+addopts = "-m 'not paid'"

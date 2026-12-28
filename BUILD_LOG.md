@@ -260,3 +260,22 @@ and in evals nobody does. The simple version labels and answers in one go, so no
 that it works in general. The oxygen, glucose monitor and no-policy cases will be the first fair test.
 
 Runs saved before this change can still be shown step by step. Re-executing one with `--chart` needs commit ea29b14.
+
+### Trying it on case 1 (2026-12-28)
+
+**What failed, and what we changed**
+
+1. **The API rejected the tools again as too large.** The seven tools already sat at its limit, and even one yes/no field
+   went over. Four optional text fields now use empty text instead of null. All seven tools are still strict. A new test
+   (`uv run pytest -m paid`, about one cent) checks this with the real API, since no free test can.
+2. **An older rule hid the new list.** Both versions labelled the outside facts correctly, but also marked them as someone
+   else's job. The handoff rule then left them out completely, even if the chart had shown them to be false. The first runs
+   said "looks complete" with nothing to confirm, which looked like success. Code now treats a labelled fact due by the
+   order date as something to confirm, whoever is responsible for it.
+
+**Result.** We rechecked the two saved runs under the corrected rule, without calling the model again:
+
+- Agent: documentation looks complete, 3 items to confirm with others. $0.34, 104 seconds, 18 steps.
+- Simple version: documentation looks complete, 2 items to confirm with others. $0.16 (nothing cached yet), 35 seconds.
+
+This is one run each on one case, and that case led to the change. It shows the feature works, not how reliable it is.
