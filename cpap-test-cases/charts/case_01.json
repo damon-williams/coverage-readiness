@@ -1,0 +1,170 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-01",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-0001-A"
+          }
+        ],
+        "name": [
+          {
+            "family": "Testpatient",
+            "given": [
+              "Marion"
+            ]
+          }
+        ],
+        "birthDate": "1955-08-14"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-0001-A",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E0601"
+            }
+          ],
+          "text": "CPAP device"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-03-24",
+        "requester": {
+          "display": "Alex Sample, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:visit-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "visit-note",
+        "status": "current",
+        "type": {
+          "text": "Office visit note"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-03-03T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Office visit note",
+              "data": "T0ZGSUNFIFZJU0lUIChpbiBwZXJzb24pClBhdGllbnQ6IE1hcmlvbiBUZXN0cGF0aWVudCAgIERPQjogMTk1NS0wOC0xNCAgIE1lbWJlciBJRDogU1lOVEgtMDAwMS1BCkRhdGUgb2YgdmlzaXQ6IDIwMjYtMDMtMDMKUHJhY3RpdGlvbmVyOiBBbGV4IFNhbXBsZSwgTUQKClJlYXNvbiBmb3IgdmlzaXQ6IEV2YWx1YXRpb24gZm9yIHBvc3NpYmxlIHNsZWVwIGFwbmVhLgpIaXN0b3J5OiBMb3VkIG5pZ2h0bHkgc25vcmluZyBmb3IgYWJvdXQgdHdvIHllYXJzLiBTcG91c2UgaGFzIHNlZW4gcGF1c2VzIGluIGJyZWF0aGluZyBkdXJpbmcgc2xlZXAuCkV4YW06IEJNSSAzMy4gTmVjayBjaXJjdW1mZXJlbmNlIDE3IGluLiBDcm93ZGVkIHVwcGVyIGFpcndheS4gSGVhcnQgcmVndWxhciwgbHVuZ3MgY2xlYXIuIEJQIDEyNC83Ni4KQXNzZXNzbWVudCBhbmQgcGxhbjogU3VzcGVjdGVkIG9ic3RydWN0aXZlIHNsZWVwIGFwbmVhLiBPcmRlciBob21lIHNsZWVwIHRlc3QuCkVsZWN0cm9uaWNhbGx5IHNpZ25lZDogQWxleCBTYW1wbGUsIE1ELCAyMDI2LTAzLTAz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:sleep-report",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "sleep-report",
+        "status": "current",
+        "type": {
+          "text": "Home sleep test report"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-03-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Home sleep test report",
+              "data": "SE9NRSBTTEVFUCBURVNUIFJFUE9SVApQYXRpZW50OiBNYXJpb24gVGVzdHBhdGllbnQgICBET0I6IDE5NTUtMDgtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTAwMDEtQQpEYXRlIG9mIHN0dWR5OiAyMDI2LTAzLTE3CkZhY2lsaXR5OiBFeGFtcGxlIFZhbGxleSBTbGVlcCBMYWIKT3JkZXJpbmcgcHJhY3RpdGlvbmVyOiBBbGV4IFNhbXBsZSwgTUQKRGV2aWNlOiBUeXBlIElJSSBob21lIHNsZWVwIHRlc3QKClN1bW1hcnk6IFN0dWR5IHNob3dzIHNsZWVwIGFwbmVhLiBBSEkgMjIgZXZlbnRzIHBlciBob3VyLgoKRGF0YSB0YWJsZQogIFJlY29yZGluZyB0aW1lIChob3Vycyk6IDYuNQogIEFwbmVhczogNjEKICBIeXBvcG5lYXM6IDgyCiAgVG90YWwgZXZlbnRzOiAxNDMKICBBSEkgKGV2ZW50cyBwZXIgaG91cik6IDIyCgpJbnRlcnByZXRlZCBieTogSm9yZGFuIEV4YW1wbGUsIE1ELCAyMDI2LTAzLTIw"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:phone-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "phone-note",
+        "status": "current",
+        "type": {
+          "text": "Telephone encounter"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-03-24T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Telephone encounter",
+              "data": "VEVMRVBIT05FIEVOQ09VTlRFUgpQYXRpZW50OiBNYXJpb24gVGVzdHBhdGllbnQgICBET0I6IDE5NTUtMDgtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTAwMDEtQQpEYXRlOiAyMDI2LTAzLTI0ClByYWN0aXRpb25lcjogQWxleCBTYW1wbGUsIE1ECgpDYWxsZWQgcGF0aWVudCB3aXRoIGhvbWUgc2xlZXAgdGVzdCByZXN1bHRzLiBEaXNjdXNzZWQgQ1BBUDsgcGF0aWVudCBhZ3JlZXMgdG8gc3RhcnQuCkNQQVAgb3JkZXIgY29tcGxldGVkIHRvZGF5LgpFbGVjdHJvbmljYWxseSBzaWduZWQ6IEFsZXggU2FtcGxlLCBNRCwgMjAyNi0wMy0yNA=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-03-24T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBNYXJpb24gVGVzdHBhdGllbnQgICBET0I6IDE5NTUtMDgtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTAwMDEtQQpPcmRlciBkYXRlOiAyMDI2LTAzLTI0Ckl0ZW06IENQQVAgZGV2aWNlLCBFMDYwMSwgaW5pdGlhbCBpc3N1ZQpRdWFudGl0eTogMQpEaWFnbm9zaXM6IE9ic3RydWN0aXZlIHNsZWVwIGFwbmVhIChHNDcuMzMpClByYWN0aXRpb25lcjogQWxleCBTYW1wbGUsIE1EICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClNpZ25hdHVyZTogQWxleCBTYW1wbGUsIE1ELCAyMDI2LTAzLTI0ClNlbnQgdG8gc3VwcGxpZXI6IEV4YW1wbGUgSG9tZSBNZWRpY2FsLCAyMDI2LTAzLTI0"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
