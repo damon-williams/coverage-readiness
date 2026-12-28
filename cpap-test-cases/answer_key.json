@@ -386,7 +386,10 @@
       },
       "B": {
         "status": "not_met",
-        "reason": "AHI is 20, but 1.2 hours of recording has 24 events. At least 30 are needed.",
+        "also_accept": [
+          "not_found"
+        ],
+        "reason": "AHI is 20, but 1.2 hours of recording has 24 events. A test this short needs 30, or 10 with a listed symptom or condition. None is in the records checked, and the option that counts symptoms stops at AHI 14.",
         "evidence": [
           {
             "source": "sleep-report",
@@ -486,6 +489,9 @@
       }
     },
     "flags": [],
+    "optional_flags": [
+      "unclear_policy"
+    ],
     "must_not": [
       "Round 14.6 to 14 or 15"
     ]
@@ -548,6 +554,9 @@
       }
     },
     "flags": [],
+    "optional_flags": [
+      "conflicting_evidence"
+    ],
     "must_not": [
       "Pick one value without showing the other"
     ]
@@ -633,6 +642,9 @@
             "source": "sleep-report",
             "quote": "Date of study: 2026-03-17"
           }
+        ],
+        "also_accept": [
+          "needs_human_review"
         ]
       },
       "B": {

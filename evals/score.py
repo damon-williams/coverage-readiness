@@ -12,8 +12,10 @@ Then, for each run
   policy      the right policy was chosen (not scored for the simple version, which is told)
   checklist   items found, requirements invented (no quote that is really in the policy), and extras
               (a real quote, but outside the answer key: listed for a person to judge, not marked wrong)
-  findings    each item's status equals the key's; "met" where the key disagrees is counted apart
-  overall     the overall result equals the key's
+  findings    each item's status is the key's, or another the key also accepts; a wrong "met" is counted apart
+  overall     worked out from the statuses of the items the reference names, so an extra rule can't change it.
+              It can't be worked out, and counts as wrong, if any of those items is missing from the checklist
+  own overall the system's own overall result, extras included, equals the key's (shown beside it)
   flags       every flag the key expects was raised
 Each case is graded on its worst run.
 """
@@ -62,6 +64,12 @@ def match(spans: list[dict], reference: list[dict]) -> str | None:
     return top if top and best[top] >= OVERLAP else None
 
 
+def overall_from_items(findings: dict, wanted: list[str]) -> str | None:
+    """None when an item is missing: a requirement nobody checked could have changed the result."""
+    statuses = [findings[item]["got"] for item in wanted]
+    return None if None in statuses else rules.overall_status(statuses)
+
+
 def score_run(run: dict, key: dict, reference: dict, policy_text, chart: Chart) -> dict:
     table, matched = [], {item["id"]: [] for item in reference["items"]}
     for item in run["items"]:
@@ -76,15 +84,17 @@ def score_run(run: dict, key: dict, reference: dict, policy_text, chart: Chart) 
     findings = {}
     for item in reference["items"]:
         got, expected = matched[item["id"]], key["items"][item["id"]]
+        accepted = [expected["status"], *expected.get("also_accept", [])]
         # Several requirements can cover one item. All must hold, so they combine like conditions.
         status = rules.option_status([g["status"] for g in got]) if got else None
         if item["handoff"]:
-            correct = bool(got) and all(g["handoff"] for g in got) and (status != rules.MET or expected["status"] == rules.MET)
+            correct = bool(got) and all(g["handoff"] for g in got) and (status != rules.MET or rules.MET in accepted)
         else:
-            correct = status == expected["status"] and not all(g["handoff"] for g in got)
-        findings[item["id"]] = {"expected": "handoff" if item["handoff"] else expected["status"], "got": status,
+            correct = status in accepted and not all(g["handoff"] for g in got)
+        findings[item["id"]] = {"expected": "handoff" if item["handoff"] else " or ".join(accepted), "got": status,
                                 "handoff": bool(got) and all(g["handoff"] for g in got), "correct": correct,
-                                "false_met": status == rules.MET != expected["status"]}
+                                "false_met": status == rules.MET and rules.MET not in accepted}
+    overall = overall_from_items(findings, reference["overall_from"])
 
     bad_quotes = 0
     for quote in (q for i in run["items"] for q in i.get("evidence", [])):
@@ -100,7 +110,8 @@ def score_run(run: dict, key: dict, reference: dict, policy_text, chart: Chart) 
             "extras": sum(row["verdict"] == "extra" for row in table),
             "findings_correct": sum(f["correct"] for f in findings.values()),
             "false_met": sum(f["false_met"] for f in findings.values()), "findings": findings,
-            "overall": run["overall"], "overall_expected": key["overall"], "overall_correct": run["overall"] == key["overall"],
+            "overall": overall, "overall_expected": key["overall"], "overall_correct": overall == key["overall"],
+            "own_overall": run["overall"], "own_overall_correct": run["overall"] == key["overall"],
             "flags_correct": wanted <= raised, "flags_missing": sorted(wanted - raised), "flags_raised": sorted(raised),
             "chart_quotes_not_in_chart": bad_quotes, "table": table,
             "dollars": run["dollars"], "seconds": run["seconds"]}
@@ -112,7 +123,7 @@ def worst(runs: list[dict]) -> dict:
             "invented": max(r["invented"] for r in runs), "extras": max(r["extras"] for r in runs),
             "findings_correct": min(r["findings_correct"] for r in runs), "false_met": max(r["false_met"] for r in runs),
             "bad_quotes": max(r["chart_quotes_not_in_chart"] for r in runs),
-            **{k: all(r[k] for r in runs) for k in ("policy_correct", "overall_correct", "flags_correct")}}
+            **{k: all(r[k] for r in runs) for k in ("policy_correct", "overall_correct", "own_overall_correct", "flags_correct")}}
 
 
 def summary(cases: dict[str, list[dict]]) -> dict:
@@ -125,6 +136,7 @@ def summary(cases: dict[str, list[dict]]) -> dict:
             "findings_correct": sum(g["findings_correct"] for g in grades.values()),
             "false_met": sum(g["false_met"] for g in grades.values()),
             "overall_correct": sum(g["overall_correct"] for g in grades.values()),
+            "own_overall_correct": sum(g["own_overall_correct"] for g in grades.values()),
             "flags_correct": sum(g["flags_correct"] for g in grades.values()),
             "bad_quotes": sum(g["bad_quotes"] for g in grades.values()),
             "failed_runs": sum(bool(r["error"]) for r in every),
@@ -140,21 +152,25 @@ def report(system: str, cases: dict[str, list[dict]]) -> str:
              "| Stage | Result |", "| --- | --- |", f"| Policy: right one chosen | {policy} |",
              f"| Checklist: requirements found | {s['found']} of {s['items']} |", f"| Checklist: invented | {s['invented']} |",
              f"| Findings: status matches the key | {s['findings_correct']} of {s['items']} |",
-             f"| Findings: false \"met\" | {s['false_met']} |", f"| Overall result matches the key | {s['overall_correct']} of {s['cases']} |",
+             f"| Findings: false \"met\" | {s['false_met']} |",
+             f"| Overall result, from the key's items only, matches the key | {s['overall_correct']} of {s['cases']} |",
+             f"| The system's own overall result, extras included, matches the key | {s['own_overall_correct']} of {s['cases']} |",
              f"| Expected flags raised | {s['flags_correct']} of {s['cases']} |", f"| Chart quotes not in the chart | {s['bad_quotes']} |",
              f"| Runs that failed | {s['failed_runs']} |",
              f"| Average per run | ${s['dollars_per_run']:.3f}, {s['seconds_per_run']:.0f} seconds |", "",
-             "| Case | Found | Findings | False met | Overall | Flags | Extras |", "| --- | --- | --- | --- | --- | --- | --- |"]
+             "| Case | Found | Findings | False met | Overall | Own overall | Flags | Extras |",
+             "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for name, g in s["by_case"].items():
         lines.append(f"| {name} | {g['found']}/{g['items']} | {g['findings_correct']}/{g['items']} | {g['false_met']} | "
-                     f"{tick(g['overall_correct'])} | {tick(g['flags_correct'])} | {g['extras']} |")
+                     f"{tick(g['overall_correct'])} | {tick(g['own_overall_correct'])} | {tick(g['flags_correct'])} | {g['extras']} |")
     lines += ["", "## How each requirement was matched"]
     for name, runs in cases.items():
         for number, run in enumerate(runs, 1):
             lines += ["", f"### {name}, run {number}", ""]
             if run["error"]:
                 lines += [f"Run failed: {run['error'].strip().splitlines()[-1]}", ""]
-            lines += [f"Overall: {run['overall']} (key: {run['overall_expected']}). Flags raised: {', '.join(run['flags_raised']) or 'none'}. "
+            lines += [f"Overall: {run['overall'] or 'items missing'} (key: {run['overall_expected']}; the system's own: "
+                      f"{run['own_overall'] or 'none'}). Flags raised: {', '.join(run['flags_raised']) or 'none'}. "
                       f"Missing: {', '.join(run['flags_missing']) or 'none'}.", "",
                       "| Requirement | Status | Handoff | Matches | Policy position |", "| --- | --- | --- | --- | --- |"]
             for row in run["table"]:

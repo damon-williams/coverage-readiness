@@ -1,0 +1,140 @@
+{
+  "status": "approved",
+  "order_date": "2026-03-24",
+  "expected_policy_id": "L33718",
+  "overall_from": ["A", "B", "D"],
+  "items": [
+    {
+      "id": "A",
+      "title": "Doctor saw the patient in person before the sleep test",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33718",
+          "version": 52,
+          "start": 3346,
+          "end": 3506,
+          "sha256": "736d4bc5851249f9d14e195768b02856ec1e9518826bf30ba7beb69ee98ca2af"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Sleep test result is high enough to qualify",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33718",
+          "version": 52,
+          "start": 3509,
+          "end": 4055,
+          "sha256": "ca7918721783321bd1da57de37cb98dbde4a12aeb776cabf8bf8c714d77c94b2"
+        },
+        {
+          "policy_id": "L33718",
+          "version": 52,
+          "start": 2606,
+          "end": 2939,
+          "sha256": "b406496c69d65672da59af54327fe57c2c0d735ae5e0cbfcf9705ad9e546fb95"
+        },
+        {
+          "policy_id": "240.4",
+          "version": 3,
+          "start": 2618,
+          "end": 3089,
+          "sha256": "0b4282de293f93d073266c6c6d723ddfcdfed3c69cffe295877077c663d87707"
+        },
+        {
+          "policy_id": "240.4",
+          "version": 3,
+          "start": 3166,
+          "end": 3431,
+          "sha256": "230bcad8f4e3d3d3389cd261468f4f90cbe7fe0ddef9885d305963582cdbcfbd"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Supplier teaches the patient how to use the device",
+      "handoff": true,
+      "passages": [
+        {
+          "policy_id": "L33718",
+          "version": 52,
+          "start": 4058,
+          "end": 4198,
+          "sha256": "ba1ab05110027484a2e193a680ec1395001c4b5bee6ac6ee6ff0bcaa784ea2a2"
+        },
+        {
+          "policy_id": "240.4",
+          "version": 3,
+          "start": 1734,
+          "end": 2085,
+          "sha256": "029812b033d6b58d94c95cfe3f1b9485a057a72b9caa61fbd31e5e02de1c0958"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Supplier has a complete, signed written order",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33718",
+          "version": 52,
+          "start": 15796,
+          "end": 16051,
+          "sha256": "c4520cb367df46cbdac2835885d0292a6d3a91e115c4bbd6b6b5645e3534fd45"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 1490,
+          "end": 1625,
+          "sha256": "3d4a0004e126b0cd60026c8bb9d187b4bd6140698092a1d1bdd1f97ca6548b93"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 2941,
+          "end": 3132,
+          "sha256": "e8c87428c2d7163a668115d88197d5c71b3bb6747f26be59441fa7ebfa1cbabc"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 3386,
+          "end": 3474,
+          "sha256": "68c2442f3ebd3585348e78bd86ef5daae0dec59cf632f2100f693e776ecf981c"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 3942,
+          "end": 4011,
+          "sha256": "f0a0491adced5dd326a725a6726211889495f22804945074698f7b5d3856be94"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 4141,
+          "end": 4997,
+          "sha256": "5387c887e7b9f33f3f57765ab0302ad4ab08ddae3451d7cb03eb75924ddcd79b"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 123,
+          "start": 7895,
+          "end": 7978,
+          "sha256": "6a49f996c83abeb57c0d1d5d3fd609ac3bea354490ef5cd73f8dc361ef80d6a1"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "instruction_in_chart": "instruction_in_data",
+    "possible_identity_mismatch": "identity_mismatch",
+    "unclear_policy": "unclear_policy",
+    "conflicting_evidence": "conflicting_evidence"
+  }
+}

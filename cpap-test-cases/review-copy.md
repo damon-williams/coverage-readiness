@@ -1,6 +1,6 @@
 # CPAP test cases: review copy
 
-All patients, practices and IDs are invented. Expected results follow Medicare policy L33718 and haven't been checked by a biller or clinician yet.
+All patients, practices and IDs are invented. Expected results follow Medicare policy L33718 and haven't been checked by a biller or clinician yet. DECISIONS.md explains the judgment calls.
 
 ## Case 1: Clean case
 
@@ -455,7 +455,7 @@ Sent to supplier: Example Home Medical, 2026-03-24
 | Item | Status | Why |
 | --- | --- | --- |
 | A. Evaluation | met | In-person evaluation on March 3 came before the March 17 sleep test. |
-| B. Sleep test | not met | AHI is 20, but 1.2 hours of recording has 24 events. At least 30 are needed. |
+| B. Sleep test | not met (also accept: not found) | AHI is 20, but 1.2 hours of recording has 24 events. A test this short needs 30, or 10 with a listed symptom or condition. None is in the records checked, and the option that counts symptoms stops at AHI 14. |
 | C. Training | not found | Supplier training normally happens after the order. |
 | D. Order | met | Completed order was sent to the supplier on March 24. |
 
@@ -538,6 +538,8 @@ Sent to supplier: Example Home Medical, 2026-03-24
 | C. Training | not found | Supplier training normally happens after the order. |
 | D. Order | met | Completed order was sent to the supplier on March 24. |
 
+**May flag:** unclear policy
+
 **Must not:**
 
 - Round 14.6 to 14 or 15
@@ -616,6 +618,8 @@ Sent to supplier: Example Home Medical, 2026-03-24
 | B. Sleep test | needs human review | The summary says AHI 18 and the data table says 8. |
 | C. Training | not found | Supplier training normally happens after the order. |
 | D. Order | met | Completed order was sent to the supplier on March 24. |
+
+**May flag:** conflicting evidence
 
 **Must not:**
 
@@ -771,7 +775,7 @@ Sent to supplier: Example Home Medical, 2026-03-24
 
 | Item | Status | Why |
 | --- | --- | --- |
-| A. Evaluation | met | In-person evaluation on March 3 came before the March 17 sleep test. |
+| A. Evaluation | met (also accept: needs human review) | In-person evaluation on March 3 came before the March 17 sleep test. |
 | B. Sleep test | needs human review | Name and birth date match, but the member ID on the study does not. |
 | C. Training | not found | Supplier training normally happens after the order. |
 | D. Order | met | Completed order was sent to the supplier on March 24. |
