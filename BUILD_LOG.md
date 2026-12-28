@@ -129,3 +129,52 @@ The model is one line in `config.toml`, and both versions read it, so the compar
 ### Measured
 
 One run on case 1: $0.16 and 33 seconds. With the policy text already cached, the same run would cost about $0.06.
+
+## Step 2, continued: reference approved, scores on hold (2026-12-27)
+
+Damon reviewed the reference checklist and answer key in a separate session and approved them. This session was told
+only that. It does not open the test-case folder, apart from the charts, and does not touch the grader, which is being
+updated separately.
+
+- The eval runner used to read the policy id from the reference checklist. It now gets it on the command line, so the
+  only thing it opens is the charts folder. A test enforces this.
+- The simple version ran on all 11 cases, 3 times each. The runs are saved and have not been graded.
+
+## Step 3: the agent (2026-12-27, not scored yet)
+
+### Built
+
+- `agent.py`: the loop. Check the limits, send the conversation, run the tools the model asked for, send back what they
+  returned, repeat until a person approves the findings.
+- `approve.py`: the two approval screens. With `--auto-approve`, the log says no person reviewed the run.
+- `runlog.py` and `replay.py`: every action is one line in a log. Replay shows a run step by step, or repeats its tool
+  calls without a model and reports anything that comes back different.
+
+### Design choices
+
+| Choice | Why |
+| --- | --- |
+| No agent framework | The loop is short enough to read, and every decision in it can be explained |
+| The conversation only grows | Editing it would confuse the model, break its saved reasoning and lose the cache discount |
+| Limits are checked before each call | Each reply is capped so that even the longest one allowed can't pass the cost limit |
+| Waiting for a person doesn't use up the time limit | Otherwise a careful review would end the run |
+| A refused tool call goes back with the reason | The model can fix its own mistake, and the rule still holds |
+| An unfinished run has no result | Findings nobody approved are not findings |
+
+### What failed, and what we changed
+
+1. **The API rejected the seven tools.** Their strict rules were too large together, though each worked alone. No offline
+   test could have caught it. Writing shared parts in place and dropping automatic labels fixed it, and all seven are
+   still strict.
+
+### First real run (case 1, not graded)
+
+18 steps, 95 seconds, $0.32. The simple version averages about $0.07 and 33 seconds. All 64 tool calls gave the same
+results when replayed. Code refused 9 calls, and the model corrected each one.
+
+Seen but **not changed**, because failures are reviewed before any fix:
+
+- **A real rule outside the four test items changed the overall result.** The policy says the sleep test must use an
+  FDA-approved device and come from a qualified provider. The chart says neither, so the agent reported gaps. The spec
+  expects this case to look complete. Damon decides how such rules should count.
+- **It saved the same requirement twice** and had no way to delete the copy.

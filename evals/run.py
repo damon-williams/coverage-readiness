@@ -24,19 +24,23 @@ def one_run(system: str, chart: Path, out: Path, extra: list[str]) -> dict:
         copy = Path(folder) / "chart.json"
         shutil.copy(chart, copy)
         command = [sys.executable, "-m", f"coverage_agent.{system}", "--chart", str(copy), "--out", str(out), *extra]
-        done = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, timeout=1200)
+        try:
+            done = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, timeout=1200)
+            problem = done.stderr[-2000:] if done.returncode else ""
+        except subprocess.TimeoutExpired:
+            problem = "no answer after 20 minutes"
     saved = out / "result.json"
-    if done.returncode or not saved.exists():
+    if problem or not saved.exists():
         # A crash is a failed run, saved like any other, not something to quietly retry.
         out.mkdir(parents=True, exist_ok=True)
         saved.write_text(json.dumps({"system": system, "policy_id": None, "overall": None, "items": [], "flags": [],
-                                     "error": done.stderr[-2000:] or "no result", "dollars": 0, "seconds": 0}))
+                                     "error": problem or "no result", "dollars": 0, "seconds": 0}))
     return json.loads(saved.read_text())
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("system", choices=["baseline"])
+    parser.add_argument("system", choices=["baseline", "agent"])
     parser.add_argument("group", type=Path, help="folder that holds charts/")
     parser.add_argument("--cases", help="comma-separated case numbers; default all")
     parser.add_argument("--repeats", type=int, default=3)
@@ -49,7 +53,7 @@ def main():
     if options.cases:
         wanted = {int(n) for n in options.cases.split(",")}
         charts = [c for c in charts if int(c.stem.split("_")[-1]) in wanted]
-    extra = ["--policy", options.policy] if options.policy else []
+    extra = ["--policy", options.policy] if options.system == "baseline" else ["--auto-approve"]
 
     batch = ROOT / "runs" / f"{datetime.now():%Y%m%d-%H%M%S}-{options.system}"
     jobs = [(chart, batch / chart.stem / f"run_{n}") for chart in charts for n in range(1, options.repeats + 1)]

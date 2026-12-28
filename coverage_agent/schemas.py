@@ -133,11 +133,30 @@ TOOLS = {
 }
 
 
+def _plain(schema: dict) -> dict:
+    """The same rules, with shared parts written in place and automatic labels dropped.
+    As generated, the seven strict schemas together were too large for the API to accept."""
+    shared = schema.get("$defs", {})
+
+    def walk(node):
+        if isinstance(node, list):
+            return [walk(item) for item in node]
+        if not isinstance(node, dict):
+            return node
+        if "$ref" in node:
+            rest = {k: v for k, v in node.items() if k != "$ref"}
+            return walk({**shared[node["$ref"].split("/")[-1]], **rest})
+        # A label is text. A field that happens to be called "title" is a schema, and stays.
+        return {k: walk(v) for k, v in node.items() if k != "$defs" and not (k == "title" and isinstance(v, str))}
+
+    return walk(schema)
+
+
 def definitions() -> list[dict]:
     """Tool definitions for the Anthropic API. strict makes the API enforce the schema."""
     tools = []
     for name, model in TOOLS.items():
-        schema = model.model_json_schema()
+        schema = _plain(model.model_json_schema())
         description = " ".join(schema.pop("description").split())
         tools.append({"name": name, "description": description, "strict": True, "input_schema": schema})
     return tools
