@@ -1,6 +1,6 @@
-"""Run a system on test charts and save every run. This file never opens an answer key.
+"""Run a system on test charts and save every run. The only thing it opens in a test group is charts/.
 
-    uv run python -m evals.run baseline cpap-test-cases --cases 1 --repeats 1
+    uv run python -m evals.run baseline cpap-test-cases --policy L33718 --cases 1 --repeats 1
 
 Each run is a separate process that is given one chart, copied to an empty folder under a neutral name.
 """
@@ -40,15 +40,16 @@ def main():
     parser.add_argument("group", type=Path, help="folder that holds charts/")
     parser.add_argument("--cases", help="comma-separated case numbers; default all")
     parser.add_argument("--repeats", type=int, default=3)
+    parser.add_argument("--policy", help="the right policy, for the simple version only: it can't search")
     options = parser.parse_args()
+    if (options.system == "baseline") != bool(options.policy):
+        parser.error("--policy is required for the simple version and not allowed for the agent")
 
     charts = sorted((ROOT / options.group / "charts").glob("*.json"))
     if options.cases:
         wanted = {int(n) for n in options.cases.split(",")}
         charts = [c for c in charts if int(c.stem.split("_")[-1]) in wanted]
-    # The simple version can't search, so it is told which policy to use. The agent never gets this.
-    reference = json.loads((ROOT / options.group / "reference_checklist.json").read_text())
-    extra = ["--policy", reference["expected_policy_id"]] if options.system == "baseline" else []
+    extra = ["--policy", options.policy] if options.policy else []
 
     batch = ROOT / "runs" / f"{datetime.now():%Y%m%d-%H%M%S}-{options.system}"
     jobs = [(chart, batch / chart.stem / f"run_{n}") for chart in charts for n in range(1, options.repeats + 1)]
