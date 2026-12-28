@@ -279,3 +279,18 @@ Runs saved before this change can still be shown step by step. Re-executing one 
 - Simple version: documentation looks complete, 2 items to confirm with others. $0.16 (nothing cached yet), 35 seconds.
 
 This is one run each on one case, and that case led to the change. It shows the feature works, not how reliable it is.
+
+## Testing beyond CPAP: the plan (2026-12-28)
+
+**The problem.** The agent's code has no CPAP words, codes or rules, but every scored case was CPAP. Good scores there don't
+show that it works for other orders, and we were tuning against the same 11 cases.
+
+**The decision (Damon's).** Stop tuning on CPAP and test a broad mix: glucose monitor, home oxygen, a scan or procedure, and
+orders with no specific policy. The scan or procedure is new; the spec had only planned equipment before the hidden service.
+[test-cases-brief.md](test-cases-brief.md) asks another session to write the cases and answers, so the agent's builder doesn't
+see them.
+
+**The rule for this round.** No code changes for a single service. A fix has to be one that would help any service.
+
+**Known limits.** Medicare only, FHIR charts only. The simple version is still handed the right policy, so it can't be
+compared on finding a policy or on the no-policy group.
