@@ -76,7 +76,7 @@ class PolicyLibrary:
         # Versions count up, so walk back from the newest until one had already started.
         for version in range(entry["version"], 0, -1):
             rows = self.client.get(path, **{id_name: entry["number"], version_name: version})
-            effective = parse_date(rows[0].get(starts)) if rows else None
+            effective = self._start_date(rows[0], starts) if rows else None
             if not effective or effective > on:
                 continue
             if chosen and effective != chosen[2]:
@@ -92,6 +92,11 @@ class PolicyLibrary:
         if not chosen:
             raise ToolError(f"No version of {entry['id']} was in effect on {on}.")
         return self._policy(entry, *chosen, parse_date(chosen[1].get(ends)), on)
+
+    @staticmethod
+    def _start_date(row: dict, starts: str) -> date | None:
+        """Background articles can have no effective date, only the date they were published."""
+        return parse_date(row.get(starts)) or parse_date(row.get("article_pub_date"))
 
     def _policy(self, entry, version, row, effective, published, ended, on) -> Policy:
         notes = []

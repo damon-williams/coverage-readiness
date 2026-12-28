@@ -50,6 +50,11 @@ def test_later_edits_with_the_same_effective_date_are_not_used(library):
     assert opened.effective == date(2025, 6, 1) and "edited this version after" in " ".join(opened.notes)
 
 
+def test_publication_date_stands_in_for_a_blank_effective_date(library):
+    library.client.lcd = {5: {"rev_eff_date": "", "article_pub_date": "06/01/2025", "indication": "Background. " * 9}}
+    assert library.open("L90001", date(2025, 7, 1)).effective == date(2025, 6, 1)
+
+
 def test_retired_and_unknown_policies_are_refused(library):
     with pytest.raises(ToolError, match="retired on 2024-01-01"):
         library.open("L90002", date(2025, 1, 1))

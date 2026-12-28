@@ -2,6 +2,7 @@
 
 [model]
 name = "claude-sonnet-5-5"
+effort = "high"  # how hard it thinks: low, medium, high, xhigh or max
 
 # US dollars per million tokens, used to track cost and stop a run at its limit.
 # From https://platform.claude.com/docs/en/about-claude/pricing on 2026-12-27. Update with the model.

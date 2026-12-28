@@ -3,7 +3,11 @@ name = "coverage-readiness"
 version = "0.1.0"
 description = "Demo agent: checks a synthetic chart against the Medicare policy for an ordered service"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.28", "pydantic>=2.10"]
+dependencies = [
+    "anthropic>=2.25.0",
+    "httpx>=0.28",
+    "pydantic>=2.10",
+]
 
 [dependency-groups]
 dev = ["pytest>=8"]

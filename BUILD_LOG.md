@@ -93,3 +93,39 @@ Damon asked for an older, cheaper model than Claude Opus 5.6. We chose Claude So
 token, one generation older, and not due to retire before September 2027. Haiku 4.5 is cheaper still but is past its
 earliest retirement date, so a published demo could stop working. The per-run limit dropped from $2 to $1.
 The model is one line in `config.toml`, and both versions read it, so the comparison stays fair.
+
+## Step 2: the simple version (2026-12-27, not scored yet)
+
+**Goal.** A single-prompt version to measure the agent against, and a grader both will share.
+
+### Built
+
+- `coverage_agent/baseline.py`: one prompt, no tools. It is handed the right policy, every document that policy links
+  to, and the whole chart.
+- `coverage_agent/prompts.py`: the guidance both versions get, word for word.
+- `evals/run.py` runs each case in its own process with one chart in an empty folder. `evals/score.py` is the only
+  code that opens the answer key.
+- A draft reference checklist linking answer-key items A to D to policy passages. A separate agent wrote it, so the
+  session building the agent never read the key.
+
+### Design choices
+
+| Choice | Why |
+| --- | --- |
+| The simple version is told the right policy | It can't search. This favors it, so a win for the agent means more |
+| It works out its own overall result | That is what a first attempt would really look like. The agent gets this from code |
+| Items are matched by policy passage, not by title | Wording varies; the passage doesn't. A requirement matches one item at most, so quoting everything earns nothing |
+| Real rules outside the key are "extras", not errors | The key has four items; the policy has more. A person judges them |
+| A refusal or cut-off answer is a failed run | Quietly switching to another model would mix two models in one score |
+| The grader refuses to run until the reference is approved | Grading against an unchecked draft would produce numbers nobody should trust |
+
+### What failed, and what we changed
+
+1. **A linked article would not open.** CMS leaves the effective date blank on some background articles. The reader now
+   uses the publication date for those.
+2. **The drafting agent advised holding the scores.** It raised 8 questions about the answer key for Damon to decide.
+   Grading is paused until then.
+
+### Measured
+
+One run on case 1: $0.16 and 33 seconds. With the policy text already cached, the same run would cost about $0.06.

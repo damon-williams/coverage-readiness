@@ -19,6 +19,11 @@ def test_no_service_rules_or_answers_in_the_agent():
         assert not re.search(SERVICES, text, re.I), name
         assert not re.search(CODES, text), name
         assert not re.search(ANSWERS, text, re.I), name
+        assert not re.search(r"^\s*(from|import)\s+evals", text, re.M), name
+
+
+def test_only_the_grader_opens_the_answer_key():
+    assert "answer_key" not in (ROOT / "evals" / "run.py").read_text()
 
 
 def test_model_name_comes_only_from_config():
