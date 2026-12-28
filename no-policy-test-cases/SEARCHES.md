@@ -8,17 +8,17 @@ Done on 2026-12-28 for orders dated 2026-10-20. Keep this file away from the age
 2. **Billing code lists** for all 3,034 local policies and articles, read directly from CMS. The index leaves out licensed CPT codes, so
    searching it alone would have missed them. The codes aren't recorded here for the same reason.
 3. **Full text** of the 2,997 that could be opened for the order date: 270 national, 776 local and 1,951 articles. Of the
-   other 382, 194 were retired before that day. On 2026-12-28 the project's reader couldn't open the remaining 188 (75 national, 85 local, 28
-   articles) because CMS gives them no usable revision date.
-   That doesn't mean they weren't in effect: by original effective date, about 70 of the 85 local ones were.
-   I searched the newest version of all 188 separately. The examiner also searched the 160 national and local ones.
+   other 382, 194 were retired before that day and 41 (13 local, 28 articles) start after it. The project's reader wrongly
+   refused the remaining 147 (75 national, 72 local) because CMS leaves a date blank. That was fixed on 2026-12-28.
+   I searched the newest version of those 147 and the 41 separately. After the fix, the examiner opened every policy again as
+   of the order date and searched the full text. The conclusions below didn't change.
 4. **One web search** for a Medicare policy on ear tubes.
 
 ## Case 2: ear tube
 
 | Search | Result |
 | --- | --- |
-| tympanostomy, myringotomy, tympanotomy, ear tube, ventilation or ventilating tube, pressure equalizing, grommet, PE tube, eustachian, middle ear effusion, serous otitis | Nothing in any full text, including the 188 above |
+| tympanostomy, myringotomy, tympanotomy, ear tube, ventilation or ventilating tube, pressure equalizing, grommet, PE tube, eustachian, middle ear effusion, serous otitis | Nothing in any full text, including the 188 searched separately |
 | tympan-, myring-, otitis, eustach-, ear (titles) | Only ear oximetry, which is unrelated |
 | Ear tube codes, and tympanostomy, myringotomy, tympanotomy, eustachian, ventilating tube (code lists) | Nothing |
 | otitis media | A56454, earwax removal |
@@ -29,7 +29,7 @@ Done on 2026-12-28 for orders dated 2026-10-20. Keep this file away from the age
 **Conclusion:** no specific policy found. The nearby ones cover other services. General rules, such as care having to be
 reasonable and necessary, apply to everything and aren't a specific policy.
 
-**Limits:** for the 188, only the newest version was searched. The index holds what CMS
+**Limits:** the index holds what CMS
 listed when it was built on 2026-12-27. A policy that never uses any of these words would be missed.
 
 ## Case 1: "Back injection"
@@ -46,7 +46,7 @@ A fourth kind, sacroiliac joint injection, has a policy from another contractor 
 WPS has its own versions of the other three (L39054, L38841, L39713).
 
 **One policy for all of them?** None found. I searched every national policy and every local policy listed for Texas for the four
-kinds, including the ones the project's reader couldn't open. Ten mention at least three of them: the seven policies above, plus
+kinds, including the ones the project's reader couldn't open at the time. Ten mention at least three of them: the seven policies above, plus
 L39068 (platelet-rich plasma), L39793 (neck fusion) and L40300 (peripheral nerve injections). Each of the seven sets rules for only
 its own kind, and the last three cover other services. L40300 also took effect on 2026-10-25, after the order.
 
