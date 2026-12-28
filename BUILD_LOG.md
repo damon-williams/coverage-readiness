@@ -178,3 +178,27 @@ Seen but **not changed**, because failures are reviewed before any fix:
   FDA-approved device and come from a qualified provider. The chart says neither, so the agent reported gaps. The spec
   expects this case to look complete. Damon decides how such rules should count.
 - **It saved the same requirement twice** and had no way to delete the copy.
+
+## Scores for the simple version, and the agent's full set (2026-12-28)
+
+Damon scored the simple version and shared only the totals. The agent was not changed after hearing them.
+
+Simple version, 11 cases, 3 runs each, worst run counts: requirements found 44/44, findings correct 42/44, false "met" 0,
+overall result 11/11, flags 11/11, invented requirements 0. About $0.07 and 32 seconds a run.
+
+The agent then ran on the same cases, with the same code as its first real run (commit 1ce8f9e):
+
+| | Simple version | Agent |
+| --- | --- | --- |
+| Runs finished | 33 of 33 | 33 of 33 |
+| Cost per run | about $0.07 | $0.28 on average, $0.33 at most |
+| Time per run | about 32 seconds | 87 seconds on average, 105 at most |
+| Total cost | $2.17 | $9.33 |
+
+The agent took 15.6 steps on average. Code refused 186 of its 2,036 tool calls. The most common reasons:
+
+- 128: it tried to save "not found" before searching the chart.
+- 31: a quote was under four words.
+- 17: it gave a date check the wrong number of dates.
+
+Not scored yet. The comparison is not quite equal: the simple version is given the right policy, and the agent finds it.
