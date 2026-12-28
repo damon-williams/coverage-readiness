@@ -3,6 +3,8 @@
 import re
 from pathlib import Path
 
+from coverage_agent.config import load
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = {p.name: p.read_text() for p in (ROOT / "coverage_agent").rglob("*.py")}
 
@@ -17,6 +19,12 @@ def test_no_service_rules_or_answers_in_the_agent():
         assert not re.search(SERVICES, text, re.I), name
         assert not re.search(CODES, text), name
         assert not re.search(ANSWERS, text, re.I), name
+
+
+def test_model_name_comes_only_from_config():
+    settings = load()
+    assert settings["model"]["name"] and all(v > 0 for v in [*settings["prices"].values(), *settings["limits"].values()])
+    assert not any(re.search(r"claude-[a-z]+-\d", text) for text in SOURCE.values())
 
 
 def test_secrets_and_policy_text_are_ignored_by_git():

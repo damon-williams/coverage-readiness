@@ -1,0 +1,18 @@
+# The simple version and the agent both read this file, so they are always compared on the same model.
+
+[model]
+name = "claude-sonnet-5-5"
+
+# US dollars per million tokens, used to track cost and stop a run at its limit.
+# From https://platform.claude.com/docs/en/about-claude/pricing on 2026-12-27. Update with the model.
+[prices]
+input = 2.00
+cache_write = 2.50
+cache_read = 0.10
+output = 10.00
+
+# Hard limits for one agent run.
+[limits]
+steps = 60
+minutes = 10
+dollars = 1.00

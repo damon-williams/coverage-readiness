@@ -1,8 +1,13 @@
 import os
+import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+
+
+def load() -> dict:
+    return tomllib.loads((ROOT / "config.toml").read_text())
 
 
 def setting(name: str) -> str:

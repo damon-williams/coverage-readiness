@@ -86,3 +86,10 @@ Damon reviewed a summary with a link to the full terms and accepted. The code ne
   of git either way.
 - If CMS edited a document after the order date and no earlier wording exists, the reader uses the later
   wording and adds a note.
+
+## Decision: model (2026-12-27)
+
+Damon asked for an older, cheaper model than Claude Opus 5.6. We chose Claude Sonnet 5.5: half the price per
+token, one generation older, and not due to retire before September 2027. Haiku 4.5 is cheaper still but is past its
+earliest retirement date, so a published demo could stop working. The per-run limit dropped from $2 to $1.
+The model is one line in `config.toml`, and both versions read it, so the comparison stays fair.
