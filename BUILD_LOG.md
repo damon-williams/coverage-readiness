@@ -202,3 +202,35 @@ The agent took 15.6 steps on average. Code refused 186 of its 2,036 tool calls. 
 - 17: it gave a date check the wrong number of dates.
 
 Not scored yet. The comparison is not quite equal: the simple version is given the right policy, and the agent finds it.
+
+### Scores for both versions (2026-12-28)
+
+Damon ran the scorer and shared the totals. 11 cases, 3 runs each, worst run counts.
+
+| | Simple version | Agent |
+| --- | --- | --- |
+| Right policy | given to it | 11/11 |
+| Requirements found | 44/44 | 44/44 |
+| Findings correct | 42/44 | 43/44 |
+| False "met" | 0 | 0 |
+| Graded overall result | 11/11 | 11/11 |
+| Flags | 11/11 | 11/11 |
+| Invented requirements | 0 | 0 |
+| Cost and time per run | $0.07, 32 s | $0.28, 87 s |
+
+One finding out of 44 is too small a difference to call a win. On these cases the agent matches the simple version at four
+times the cost. It did find the policy itself.
+
+**The graded overall result is not what a user sees.** We counted the overall results the runs themselves reported, without
+the answer key:
+
+| Reported to the user | Simple version | Agent |
+| --- | --- | --- |
+| Looks complete | 4 of 33 | 0 of 33 |
+| Gaps found | 20 | 23 |
+| Needs human review | 9 | 10 |
+| Cases whose three runs disagreed | 3 | 1 |
+
+The agent never told anyone a chart looks complete. In case 1, which the spec expects to look complete, all three agent runs
+and two of three simple runs reported gaps. The cause there is the rule noted earlier: an FDA-approved sleep test device and
+a qualified test provider, which the chart doesn't mention. Not fixed yet. How such rules should count is Damon's decision.
