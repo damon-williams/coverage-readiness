@@ -72,9 +72,15 @@ class ChartQuote(Strict):
     quote: str = Field(description="One unbroken passage, copied exactly.")
 
 
+# Used by both versions, so they get the same definition.
+CONFIRM_WITH = ("Usually null. Who can confirm it, only when it is a fact about another organization or its equipment "
+                "and the policy doesn't say the practice's records must show it.")
+
+
 class Condition(Strict):
     text: str = Field(description="One thing that must be true, in plain words, checkable on its own.")
     needs_comparison: bool = Field(description="True if it depends on a date, elapsed time, number or count.")
+    confirm_with: str | None = Field(description=CONFIRM_WITH)
 
 
 class Option(Strict):

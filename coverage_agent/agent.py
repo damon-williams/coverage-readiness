@@ -15,7 +15,7 @@ from pathlib import Path
 import anthropic
 
 from . import config, usage
-from .approve import ask_in_terminal, report_items
+from .approve import ask_in_terminal, headline, report_items
 from .chart import Chart
 from .cms import CmsClient
 from .errors import ToolError
@@ -187,5 +187,6 @@ if __name__ == "__main__":
     parser.add_argument("--auto-approve", action="store_true", help="for evals: approve without a person, and log that")
     options = parser.parse_args()
     ended = run(options.chart, options.out, auto_approve if options.auto_approve else ask_in_terminal, order_id=options.order)
-    print(f"\n{ended['error'] or ended['stopped'] or ended['overall']}: {ended['steps']} steps, "
+    waiting = sum(len(item["confirm"]) for item in ended["items"])
+    print(f"\n{ended['error'] or ended['stopped'] or headline(ended['overall'], waiting)}: {ended['steps']} steps, "
           f"{ended['seconds']}s, ${ended['dollars']:.3f}. Saved in {options.out}")

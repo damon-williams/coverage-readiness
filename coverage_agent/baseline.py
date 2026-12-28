@@ -11,15 +11,16 @@ from pathlib import Path
 from typing import Literal
 
 import anthropic
+from pydantic import Field
 
-from . import config, usage
+from . import config, rules, usage
 from .chart import Chart
 from .cms import CmsClient
 from .errors import ToolError
 from .index import PolicyIndex
 from .policy import PolicyLibrary
 from .prompts import GUIDANCE
-from .schemas import ChartQuote, Flag, PolicyQuote, Strict
+from .schemas import CONFIRM_WITH, ChartQuote, Flag, PolicyQuote, Strict
 
 MAX_TOKENS = 32000
 
@@ -32,6 +33,7 @@ class CheckedRequirement(Strict):
     status: Literal["met", "not_met", "not_found", "needs_human_review"]
     explanation: str
     evidence: list[ChartQuote]
+    confirm_with: str | None = Field(description=CONFIRM_WITH)
 
 
 class Report(Strict):
@@ -70,9 +72,12 @@ def request(chart: Chart, library: PolicyLibrary, policy_id: str, order_id: str,
 
 
 def result(report: Report, policy_id: str) -> dict:
-    items = [{"id": f"R{i}", **r.model_dump(),
-              "handoff": r.responsible != "ordering_practice" or r.due == "after_order"}
-             for i, r in enumerate(report.requirements, 1)]
+    items = []
+    for i, r in enumerate(report.requirements, 1):
+        handoff = r.responsible != "ordering_practice" or r.due == "after_order"
+        waiting = not handoff and rules.counted(r.status, r.confirm_with) == rules.CONFIRM
+        items.append({"id": f"R{i}", **r.model_dump(exclude={"confirm_with"}), "handoff": handoff,
+                      "confirm": [{"text": r.title, "with": r.confirm_with}] if waiting else []})
     return {"policy_id": policy_id, "overall": report.overall, "items": items,
             "flags": [f.model_dump() for f in report.flags]}
 

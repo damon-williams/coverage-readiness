@@ -8,7 +8,7 @@ import pytest
 from coverage_agent.compare import compare_dates, compare_gap, compare_number, read_date, read_number
 from coverage_agent.dates import add, dates_in, parse_date
 from coverage_agent.errors import ToolError
-from coverage_agent.rules import overall_status, requirement_status
+from coverage_agent.rules import counted, overall_status, requirement_status
 from coverage_agent.text import find_quote, html_to_text
 
 
@@ -74,7 +74,7 @@ def test_values_must_be_written_in_their_quote():
         read_date("2025-01-21", "Date of test: January 20, 2025")
 
 
-M, N, F, R = "met", "not_met", "not_found", "needs_human_review"
+M, N, F, R, C = "met", "not_met", "not_found", "needs_human_review", "to_confirm"
 
 
 @pytest.mark.parametrize("options, expected", [
@@ -83,6 +83,8 @@ M, N, F, R = "met", "not_met", "not_found", "needs_human_review"
     ([[N], [M, M]], M),       # one good option is enough
     ([[N], [M, F]], F),       # the second option could still succeed, so this is not a failure
     ([[N], [M, N]], N), ([[R], [N]], R), ([[R], [M]], M),
+    ([[M, C]], C), ([[F, C]], F), ([[N, C]], N), ([[R, C]], R),  # a real problem is never hidden by one to confirm
+    ([[N], [M, C]], C), ([[C], [M]], M), ([[C], [R]], R),
 ])
 def test_options_combine(options, expected):
     assert requirement_status(options) == expected
@@ -92,3 +94,12 @@ def test_overall():
     assert overall_status([M, M]) == "documentation_looks_complete"
     assert overall_status([M, F]) == overall_status([M, N]) == "gaps_found"
     assert overall_status([M, F, R]) == R
+    assert overall_status([M, C]) == "documentation_looks_complete"
+    assert overall_status([C, F]) == overall_status([C, N]) == "gaps_found"
+    assert overall_status([C, R]) == R
+
+
+def test_only_silence_about_an_outside_fact_is_excused():
+    assert counted(F, "the tilt lab") == C
+    assert counted(F, None) == F
+    assert [counted(s, "the tilt lab") for s in (M, N, R)] == [M, N, R]

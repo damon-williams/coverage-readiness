@@ -68,6 +68,8 @@ class CaseFile:
             raise ToolError("A requirement needs at least one option, and every option at least one condition.")
         if new.replaces and new.replaces not in self.requirements:
             raise ToolError(f"There is no requirement {new.replaces!r} to replace. Saved: {list(self.requirements)}.")
+        if any(c.confirm_with is not None and not c.confirm_with.strip() for o in new.options for c in o.conditions):
+            raise ToolError("confirm_with must name who can confirm the condition, or be null.")
         quotes = [self.policy_quote(q.policy_id, q.quote) for q in new.policy_quotes]
         rid = new.replaces or f"R{len(self.requirements) + 1}"
         options = [{"label": option.label, "conditions": [
@@ -149,20 +151,32 @@ class CaseFile:
     # ---- results
 
     def report(self) -> dict:
-        """Handoffs are listed but never counted as gaps: the practice can't complete them by order time."""
-        items, counted = [], []
+        """Two kinds of item are listed but aren't gaps. Handoffs are still to be done, by someone else or later.
+        Items to confirm should already be true, but only another organization can say so."""
+        items, counted, missing = [], [], []
         for requirement in self.requirements.values():
             handoff = requirement["responsible"] != "ordering_practice" or requirement["due"] == "after_order"
-            options = [[self.findings.get(c["id"], {}).get("status", rules.NOT_FOUND) for c in o["conditions"]]
-                       for o in requirement["options"]]
-            status = rules.requirement_status(options)
+            options = [[self._counted(c, handoff) for c in o["conditions"]] for o in requirement["options"]]
+            result = rules.requirement_status(options)
+            confirm = [] if result == rules.MET else [
+                {"text": c["text"], "with": c["confirm_with"]}
+                for o, statuses in zip(requirement["options"], options) if rules.NOT_MET not in statuses
+                for c, status in zip(o["conditions"], statuses) if status == rules.CONFIRM]
+            # Never shown as met: until someone confirms it, the chart still doesn't say.
+            status = rules.NOT_FOUND if result == rules.CONFIRM else result
             items.append({"id": requirement["id"], "title": requirement["title"], "status": status, "handoff": handoff,
-                          "responsible": requirement["responsible"], "due": requirement["due"]})
+                          "responsible": requirement["responsible"], "due": requirement["due"], "confirm": confirm})
             if not handoff:
-                counted.append(status)
+                counted.append(result)
+                if result not in (rules.MET, rules.CONFIRM):
+                    missing.append(items[-1])
         return {"policy_id": self.policy_id, "overall": rules.overall_status(counted), "items": items,
-                "missing": [i for i in items if not i["handoff"] and i["status"] != rules.MET],
+                "missing": missing, "to_confirm": [c for i in items for c in i["confirm"]],
                 "handoffs": [i for i in items if i["handoff"]], "flags": self.flags}
+
+    def _counted(self, condition: dict, handoff: bool) -> str:
+        status = self.findings.get(condition["id"], {}).get("status", rules.NOT_FOUND)
+        return status if handoff else rules.counted(status, condition["confirm_with"])
 
     def snapshot(self) -> dict:
         return {"report": self.report(), "requirements": self.requirements, "findings": self.findings,

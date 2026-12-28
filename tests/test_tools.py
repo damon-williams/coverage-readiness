@@ -28,7 +28,7 @@ def requirement(box, title, quote, *options, **changes):
     return save(box, "requirement", {
         "replaces": None, "title": title, "policy_quotes": [{"policy_id": "L90001", "quote": quote}],
         "responsible": "ordering_practice", "due": "by_order",
-        "options": [{"label": "option", "conditions": [{"text": t, "needs_comparison": n} for t, n in o]} for o in options],
+        "options": [{"label": "option", "conditions": [{"text": t, "needs_comparison": n, "confirm_with": None} for t, n in o]} for o in options],
         **changes})
 
 

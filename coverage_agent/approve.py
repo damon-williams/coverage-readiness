@@ -3,20 +3,31 @@
 from .casefile import CaseFile
 
 
+def _who(condition: dict) -> str:
+    who = condition["confirm_with"]
+    return f"   [if the chart is silent, confirm with: {who}; not counted as a gap]" if who else ""
+
+
+def headline(overall: str, waiting: int) -> str:
+    """The overall result, always with the number of things still to confirm."""
+    return overall.replace("_", " ") + (f". {waiting} item{'s' * (waiting > 1)} to confirm with others" if waiting else "")
+
+
 def show_checklist(details: dict) -> list[str]:
     lines = [f"Policy: {details['title']} ({details['policy_id']}, version {details['version']})"]
     for r in details["requirements"].values():
         lines += ["", f"{r['id']}  {r['title']}   [{r['responsible'].replace('_', ' ')}, {r['due'].replace('_', ' ')}]"]
         for number, option in enumerate(r["options"]):
             lines.append(f"    {'or: ' if number else ''}{option['label']}")
-            lines += [f"      - {c['text']}" for c in option["conditions"]]
+            lines += [f"      - {c['text']}{_who(c)}" for c in option["conditions"]]
         lines += [f"    {q['policy_id']}: \"{q['quote']}\"" for q in r["policy_quotes"]]
     return lines
 
 
 def show_findings(details: dict) -> list[str]:
     report = details["report"]
-    lines = [f"Overall: {report['overall'].replace('_', ' ')}"]
+    lines = [f"Overall: {headline(report['overall'], len(report['to_confirm']))}"]
+    lines += [f"  Confirm with {c['with']}: {c['text']}" for c in report["to_confirm"]]
     for item in report["items"]:
         lines += ["", f"{item['id']}  {item['status'].replace('_', ' ')}{' (handoff)' if item['handoff'] else ''}: {item['title']}"]
         for option in details["requirements"][item["id"]]["options"]:

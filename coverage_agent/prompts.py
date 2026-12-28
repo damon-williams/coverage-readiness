@@ -16,6 +16,14 @@ The checklist
 - Mark who is responsible for each requirement, and whether it can be complete when the order is placed.
 - When a policy offers alternatives, any one of them is enough.
 
+Facts to confirm with others
+- Some rules are facts about another organization or its equipment, such as its credentials or approvals. If the
+  policy doesn't say the practice's own records must show the fact, use confirm_with to name who can confirm it.
+- Never use confirm_with for anything about the patient, their condition or results, or what the practice did.
+- Decide from the policy alone, before looking at the chart. Evidence missing from the chart is not a reason.
+- Keep each such fact separate from what the practice's records should show.
+- This is not a handoff. A handoff is work still to be done; a fact to confirm should already be true.
+
 The status of each requirement
 - met: the chart proves it.
 - not_met: the chart proves the opposite.
@@ -28,6 +36,8 @@ The status of each requirement
 Overall result
 - needs_human_review if any requirement needs it; otherwise gaps_found if any is not_met or not_found;
   otherwise documentation_looks_complete.
+- A fact to confirm with others that is not_found doesn't count as a gap. If the chart shows it is false or the
+  evidence conflicts, it counts like any other.
 - Requirements that belong to someone other than the ordering practice, or that can only be completed after the
   order, are handoffs. List them, but never count them in the overall result.
 

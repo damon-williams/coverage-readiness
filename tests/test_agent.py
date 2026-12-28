@@ -57,7 +57,7 @@ FULL = [
     reply(save("requirement", {
         "replaces": None, "title": "Visit before test", "responsible": "ordering_practice", "due": "by_order",
         "policy_quotes": [{"policy_id": "L90001", "quote": "The in-person visit takes place before the tilt test"}],
-        "options": [{"label": "Visit first", "conditions": [{"text": "Visit is before test", "needs_comparison": True}]}]})),
+        "options": [{"label": "Visit first", "conditions": [{"text": "Visit is before test", "needs_comparison": True, "confirm_with": None}]}]})),
     reply(ask("approve_checklist", "L90001")),
     reply(("compare", {"check": "date_before", "limits": [], "unit": None, "values": [
         {"source_id": "DocumentReference/visit", "quote": "Date of visit: 2025-01-10", "value": "2025-01-10"},

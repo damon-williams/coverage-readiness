@@ -234,3 +234,29 @@ the answer key:
 The agent never told anyone a chart looks complete. In case 1, which the spec expects to look complete, all three agent runs
 and two of three simple runs reported gaps. The cause there is the rule noted earlier: an FDA-approved sleep test device and
 a qualified test provider, which the chart doesn't mention. Not fixed yet. How such rules should count is Damon's decision.
+
+## Step 3, continued: a "confirm with others" list (2026-12-28, not run on the cases yet)
+
+**The problem.** Neither version could reliably call a clean chart complete. The agent marked one policy rule, about the test
+device's approval and the lab's Medicare status, "not found" in 30 of 33 runs. A clinic's chart rarely says either.
+
+**The decision (Damon's).** List such facts for follow-up, but don't count them as gaps. A condition belongs on the list only if:
+
+1. It is a fact about another organization or its equipment, never about the patient or what the practice did.
+2. The policy doesn't say the practice's own records must show it.
+3. The chart says nothing about it. If the chart shows it is false, or conflicts, it counts as before.
+
+**How real gaps stay visible.**
+
+- The agent labels conditions while building the checklist, before it looks for evidence. Approval locks the labels.
+- Code applies rule 3 and works out the overall result. In the simple version the model still writes its own overall result.
+- The label sits on one condition, so a gap beside it in the same requirement still counts.
+- An unconfirmed item is never shown as "met", and the number of items to confirm is shown with the overall result.
+
+**What this can't do.** Code can't tell whether a label fits rules 1 and 2. A person checks that when approving the checklist,
+and in evals nobody does. The simple version labels and answers in one go, so nothing forces it to decide the label first.
+
+**Fairness.** Both versions get the same definition. These 11 cases led to the change, so a better result on them is not proof
+that it works in general. The oxygen, glucose monitor and no-policy cases will be the first fair test.
+
+Runs saved before this change can still be shown step by step. Re-executing one with `--chart` needs commit ea29b14.
