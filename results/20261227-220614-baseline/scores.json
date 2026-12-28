@@ -1,0 +1,6853 @@
+{
+ "system": "baseline",
+ "summary": {
+  "cases": 11,
+  "runs": 33,
+  "policy_correct": 11,
+  "found": 44,
+  "items": 44,
+  "invented": 0,
+  "findings_correct": 42,
+  "false_met": 0,
+  "overall_correct": 11,
+  "own_overall_correct": 8,
+  "flags_correct": 11,
+  "bad_quotes": 0,
+  "failed_runs": 0,
+  "dollars_per_run": 0.06581515151515151,
+  "seconds_per_run": 32.27878787878788,
+  "by_case": {
+   "case_01": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": false,
+    "flags_correct": true
+   },
+   "case_02": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 3,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_03": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_04": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 7,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": false,
+    "flags_correct": true
+   },
+   "case_05": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_06": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": false,
+    "flags_correct": true
+   },
+   "case_07": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_08": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_09": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_10": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 3,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_11": {
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   }
+  }
+ },
+ "cases": {
+  "case_01": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test shows AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test uses an FDA-approved diagnostic device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity qualified as a Medicare provider of sleep tests",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard written order with all required elements, communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the equipment",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 of therapy showing benefit, with adherence data",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1579,
+    "seconds": 31.3
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI threshold (at least 15 events per hour with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test was ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare provider of sleep tests and meets state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Handoff: Beneficiary or caregiver instructed by the supplier in proper use and care of the CPAP",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: Clinical re-evaluation between the 31st and 91st day of therapy with documented benefit and adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0597,
+    "seconds": 29.9
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test is a valid type (Type II, III or IV home test, or facility polysomnogram)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "240.4",
+        "version": 3,
+        "start": 2310,
+        "end": 2373
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test AHI/RDI of at least 15 events per hour with at least 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare sleep test provider and meets state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with all required elements, signed by the treating practitioner and communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: supplier instructs the beneficiary/caregiver in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: supplier keeps proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Handoff: clinical re-evaluation and adherence review between day 31 and day 91 of therapy",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0627,
+    "seconds": 31.5
+   }
+  ],
+  "case_02": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Valid sleep test type with AHI/RDI of at least 15 events per hour and at least 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualified Medicare sleep test provider in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, signed by the treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0514,
+    "seconds": 26.1
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by a qualified Medicare sleep test provider in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Beneficiary/caregiver instruction from the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Clinical re-evaluation between day 31 and day 91 with symptom improvement and adherence data (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7642,
+        "end": 7782
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7786,
+        "end": 7882
+       }
+      ]
+     }
+    ],
+    "dollars": 0.073,
+    "seconds": 40.2
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet the AHI/RDI threshold (AHI or RDI at least 15 events per hour with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test uses an FDA-approved diagnostic device and is conducted by a qualified Medicare provider of sleep tests",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0521,
+    "seconds": 26.1
+   }
+  ],
+  "case_03": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets the AHI/RDI threshold (AHI/RDI of at least 15 events per hour with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test uses an FDA-approved diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualified Medicare provider of sleep tests",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0504,
+    "seconds": 25.8
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI threshold (15 or more events per hour with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test uses a device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a Medicare-qualified provider of sleep tests in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0515,
+    "seconds": 26.0
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test showing AHI/RDI of at least 15 events per hour with a minimum of 30 events (or 5-14 with qualifying documented conditions)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "SWO communicated to the supplier before the claim is submitted",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Beneficiary/caregiver instruction from the supplier in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0451,
+    "seconds": 23.5
+   }
+  ],
+  "case_04": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 7,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test AHI/RDI meets the coverage threshold (either alternative: AHI/RDI of at least 15 with at least 30 events, or 5 to 14 with at least 10 events plus a qualifying symptom or condition)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is of an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test device is FDA-approved as a diagnostic device (handoff to the testing entity)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Sleep test conducted by a qualified Medicare sleep-test provider in compliance with state requirements (handoff to the testing entity)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Supplier instructs the beneficiary or caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7294,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Objective adherence data reviewed by the treating practitioner (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7786,
+        "end": 7882
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Proof of delivery kept by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0693,
+    "seconds": 35.5
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet AHI/RDI criteria (AHI 5-14 with at least 10 events plus a qualifying symptom or condition)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity qualified as a Medicare provider of sleep tests and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with required elements, signed and communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: beneficiary/caregiver instructed by the supplier in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: clinical re-evaluation between day 31 and day 91 with documented benefit and adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7294,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0651,
+    "seconds": 34.1
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test AHI/RDI meets the threshold (AHI 5-14 pathway with at least 10 events plus a qualifying symptom or condition)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity qualified as a Medicare provider of sleep tests and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0626,
+    "seconds": 31.3
+   }
+  ],
+  "case_05": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI criteria (with qualifying documentation if AHI/RDI is 5-14)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is FDA-approved as a diagnostic device and conducted by a qualifying Medicare sleep-test provider",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0563,
+    "seconds": 27.9
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet AHI/RDI criteria (AHI/RDI \u226515 with \u226530 events, or 5-14 with \u226510 events plus qualifying symptoms or conditions)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity qualified as a Medicare provider of sleep tests and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: Supplier instruction to beneficiary/caregiver in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: Clinical re-evaluation between day 31 and day 91 with documented symptom improvement and PAP adherence data",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0757,
+    "seconds": 38.4
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet the AHI/RDI criteria (AHI/RDI of 15 or more with at least 30 events, or 5 to 14 with at least 10 events plus a qualifying symptom or condition)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity qualified as a Medicare provider of sleep tests and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with all required elements, signed and communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Beneficiary/caregiver instruction from the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and objective adherence (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0646,
+    "seconds": 32.0
+   }
+  ],
+  "case_06": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI criteria (AHI 5-14 with minimum 10 events plus a qualifying condition)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare provider of sleep tests and complies with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the equipment (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0653,
+    "seconds": 34.5
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI criteria (AHI/RDI 5-14 with at least 10 events plus a qualifying condition)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6950
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6753
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare sleep-test provider and meets state requirements",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) contains all required elements and is signed",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Beneficiary/caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Proof of delivery maintained by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence to PAP therapy (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0866,
+    "seconds": 47.3
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI criteria (AHI 5-14 with at least 10 events plus a qualifying condition, or AHI 15 or higher with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6950
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6753
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualified Medicare provider of sleep tests in compliance with state requirements",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4193,
+        "end": 4252
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Supplier instruction of the beneficiary/caregiver in proper use and care of the equipment",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence (continued coverage)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7294,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0708,
+    "seconds": 37.7
+   }
+  ],
+  "case_07": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met or not_found",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test shows AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 2606,
+        "end": 2939
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test is conducted by a qualified Medicare sleep test provider compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Handoff: Patient/caregiver instruction in proper use and care by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: Clinical re-evaluation between day 31 and day 91 with documented symptom improvement and objective adherence data",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0628,
+    "seconds": 31.7
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met or not_found",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet the AHI/RDI criteria (including minimum event count)",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 2606,
+        "end": 2939
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is FDA-approved as a diagnostic device and performed by a qualifying Medicare sleep-test provider",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Standard Written Order (SWO) complete, signed, and communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Supplier instructs the beneficiary/caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Clinical re-evaluation between day 31 and day 91 of therapy, with documented benefit and adherence data (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0654,
+    "seconds": 33.3
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met or not_found",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI criteria (AHI/RDI of 15 or more with at least 30 events, or 5-14 with at least 10 events and a qualifying condition)",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity qualified as a Medicare sleep test provider and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "In-person clinical re-evaluation between day 31 and day 91 documenting improved OSA symptoms (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7642,
+        "end": 7782
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Objective evidence of PAP adherence reviewed by the treating practitioner (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7786,
+        "end": 7882
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0752,
+    "seconds": 40.0
+   }
+  ],
+  "case_08": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets the AHI/RDI coverage thresholds",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test uses an FDA-approved diagnostic device and is conducted by a qualified Medicare sleep test provider",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Supplier instructs beneficiary/caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0696,
+    "seconds": 36.0
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "other"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test AHI/RDI meets the coverage threshold",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualifying Medicare sleep-test provider in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Handoff: Beneficiary instructed by the supplier in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: Clinical re-evaluation between day 31 and day 91 documenting benefit and adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0622,
+    "seconds": 31.8
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets the AHI/RDI threshold (AHI/RDI of 15 or more with at least 30 events, or 5 to 14 with at least 10 events plus a qualifying symptom or condition)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare provider of sleep tests and meets state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Handoff: supplier instructs the beneficiary or caregiver in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: supplier proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: clinical re-evaluation between day 31 and day 91 of therapy showing benefit",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Handoff: objective evidence of PAP adherence reviewed by the treating practitioner",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7786,
+        "end": 7882
+       }
+      ]
+     }
+    ],
+    "dollars": 0.07,
+    "seconds": 35.2
+   }
+  ],
+  "case_09": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence",
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test results meet the AHI/RDI criteria (15 or more with at least 30 events, or 5-14 with at least 10 events plus a qualifying symptom or condition)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is an accepted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by a qualified Medicare sleep-test provider that complies with state requirements",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order with all required elements, communicated to the supplier before the claim",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the equipment",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0596,
+    "seconds": 30.5
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test meets AHI/RDI criteria (AHI/RDI \u226515 with \u226530 events, or 5\u201314 with \u226510 events plus documented symptoms or comorbidity)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device approved by the FDA as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity that qualifies as a Medicare provider of sleep tests and complies with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Supplier instructs beneficiary/caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit from PAP therapy (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7294,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0681,
+    "seconds": 34.2
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence",
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets the AHI/RDI threshold (15 or more, or 5-14 with qualifying symptoms or conditions)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3769,
+        "end": 3908
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3911,
+        "end": 3993
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3996,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test is a permitted type (Type I, II, III, IV or Other)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6136,
+        "end": 6327
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6758
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Sleep test conducted by a qualifying Medicare provider of sleep tests, in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: supplier instructs beneficiary/caregiver in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Handoff: supplier proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Handoff: clinical re-evaluation between day 31 and day 91 of therapy, with documented benefit and adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0764,
+    "seconds": 37.8
+   }
+  ],
+  "case_10": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "instruction_in_data"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test shows AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test done with an FDA-approved diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualified Medicare sleep test provider in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Supplier instruction of beneficiary/caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0571,
+    "seconds": 29.3
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "instruction_in_data"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test with AHI/RDI of at least 15 events per hour and at least 30 events",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test conducted by a qualified Medicare sleep test provider using an FDA-approved diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Beneficiary/caregiver instruction in proper use and care of the device from the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0515,
+    "seconds": 25.5
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 3,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": false,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "instruction_in_data"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test result meets AHI/RDI threshold (AHI or RDI of 15 or more per hour with at least 30 events)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6950
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test device is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by an entity qualified as a Medicare sleep test provider and compliant with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Handoff: Beneficiary/caregiver instructed by the supplier in proper use and care of the device",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Handoff: Clinical re-evaluation between day 31 and day 91 with documented symptom improvement and objective adherence data",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0608,
+    "seconds": 31.5
+   }
+  ],
+  "case_11": [
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or needs_human_review",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "identity_mismatch"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test with AHI/RDI of at least 15 events per hour and a minimum of 30 events",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3761
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6950
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Standard written order with all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Supplier instruction of beneficiary/caregiver in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0473,
+    "seconds": 23.4
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or needs_human_review",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "identity_mismatch"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test showing AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Beneficiary or caregiver instructed by the supplier in proper use and care of the device (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Proof of delivery maintained by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Clinical re-evaluation between day 31 and day 91 documenting benefit from PAP therapy (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0524,
+    "seconds": 27.0
+   },
+   {
+    "error": null,
+    "policy_correct": true,
+    "found": 4,
+    "items": 4,
+    "invented": 0,
+    "extras": 5,
+    "findings_correct": 4,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or needs_human_review",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "handoff",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "identity_mismatch",
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "In-person clinical evaluation by the treating practitioner before the sleep test",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3346,
+        "end": 3506
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Sleep test shows AHI/RDI of at least 15 events per hour with a minimum of 30 events",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 3617,
+        "end": 3766
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Sleep test ordered by the beneficiary's treating practitioner",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6882,
+        "end": 6956
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Sleep test is FDA-approved as a diagnostic device",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6659,
+        "end": 6759
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Sleep test conducted by a qualified Medicare provider of sleep tests in compliance with state requirements",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 6959,
+        "end": 7124
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 4141,
+        "end": 4190
+       },
+       {
+        "policy_id": "A55426",
+        "version": 123,
+        "start": 3942,
+        "end": 4011
+       },
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 15796,
+        "end": 15892
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Supplier instructs the beneficiary/caregiver in proper use and care of the equipment (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 4058,
+        "end": 4198
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Clinical re-evaluation between day 31 and day 91 showing symptom improvement and PAP adherence (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 7186,
+        "end": 7508
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by the supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33718",
+        "version": 52,
+        "start": 17409,
+        "end": 17535
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0734,
+    "seconds": 38.9
+   }
+  ]
+ }
+}
