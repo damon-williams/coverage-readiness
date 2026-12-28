@@ -72,20 +72,35 @@ class PolicyLibrary:
         if entry["retired"] and on >= date.fromisoformat(entry["retired"]):
             raise ToolError(f"{entry['id']} was retired on {entry['retired']}, before the order date {on}.")
         path, id_name, version_name, starts, ends = ENDPOINTS[entry["kind"]]
+        chosen = None
         # Versions count up, so walk back from the newest until one had already started.
         for version in range(entry["version"], 0, -1):
             rows = self.client.get(path, **{id_name: entry["number"], version_name: version})
             effective = parse_date(rows[0].get(starts)) if rows else None
-            if effective and effective <= on:
-                return self._policy(entry, version, rows[0], effective, parse_date(rows[0].get(ends)), on)
-        raise ToolError(f"No version of {entry['id']} was in effect on {on}.")
+            if not effective or effective > on:
+                continue
+            if chosen and effective != chosen[2]:
+                break  # an earlier policy, not an earlier edit of the same one
+            # CMS sometimes edits a document without changing its effective date. Keep walking to
+            # the wording that was published by the order date, which is what the clinic could see.
+            edited = parse_date(rows[0].get("last_updated"))
+            published = not edited or edited <= on
+            if published or not chosen:
+                chosen = (version, rows[0], effective, published)
+            if published:
+                break
+        if not chosen:
+            raise ToolError(f"No version of {entry['id']} was in effect on {on}.")
+        return self._policy(entry, *chosen, parse_date(chosen[1].get(ends)), on)
 
-    def _policy(self, entry, version, row, effective, ended, on) -> Policy:
+    def _policy(self, entry, version, row, effective, published, ended, on) -> Policy:
         notes = []
         if ended and ended < on:
             notes.append(f"This version ended on {ended}, before the order date. Check that it still applies.")
         if version != entry["version"]:
-            notes.append(f"A newer version ({entry['version']}) exists but was not in effect on {on}.")
+            notes.append(f"A newer version ({entry['version']}) exists but was not in effect or not yet published on {on}.")
+        if not published:
+            notes.append(f"CMS edited this version after {on}. The wording at that date is not available.")
         related = self._related(entry, version, notes)
         return Policy(entry["id"], entry["kind"], version, entry["title"], effective, ended,
                       split_sections(row), related, notes)

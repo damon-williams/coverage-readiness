@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .cms import CmsClient
-from .config import DATA_DIR
+from .config import DATA_DIR, license_accepted
 from .dates import parse_date
 
 LISTS = {  # kind of policy -> CMS list endpoint
@@ -18,7 +18,7 @@ LISTS = {  # kind of policy -> CMS list endpoint
     "LCD": "reports/local-coverage-final-lcds",
     "Article": "reports/local-coverage-articles",
 }
-WORKERS = 6  # parallel requests: quick enough, still gentle on a public API
+WORKERS = 10  # parallel requests: quick enough, still gentle on a public API
 SCHEMA = """
 CREATE TABLE policies (
     id TEXT PRIMARY KEY, kind TEXT, number INTEGER, version INTEGER, title TEXT,
@@ -92,6 +92,24 @@ class PolicyIndex:
         return list(groups.values())[:limit]
 
 
+CODE_LISTS = {"LCD": ("data/lcd/hcpc-code", "lcdid"), "Article": ("data/article/hcpc-code", "articleid")}
+
+
+def _add_all_codes(client: CmsClient, index: PolicyIndex):
+    """One request per local document. Cached, so only new versions are fetched on a rebuild."""
+    documents = index.db.execute("SELECT id, kind, number, version FROM policies WHERE kind != 'NCD'").fetchall()
+
+    def fetch(document):
+        path, id_name = CODE_LISTS[document["kind"]]
+        return client.get(path, **{id_name: document["number"], "ver": document["version"]})
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for document, rows in zip(documents, pool.map(fetch, documents)):
+            codes = {r["hcpc_code_id"].strip(): r.get("long_description") or r.get("short_description") or "" for r in rows}
+            if codes:
+                index.add_codes(document["id"], codes)
+
+
 def build(client: CmsClient, path: Path, refresh: bool = False) -> PolicyIndex:
     """Build beside the old index and swap it in, so a failed build never leaves half an index."""
     temporary = path.with_suffix(".building")
@@ -117,6 +135,8 @@ def build(client: CmsClient, path: Path, refresh: bool = False) -> PolicyIndex:
         for state, rows in zip(states, lists):
             for row in rows:
                 index.add_states(row["document_display_id"], [state["description"]])
+    if client.license_accepted:
+        _add_all_codes(client, index)
     index.db.commit()
     index.db.close()
     temporary.replace(path)
@@ -125,6 +145,6 @@ def build(client: CmsClient, path: Path, refresh: bool = False) -> PolicyIndex:
 
 if __name__ == "__main__":
     DATA_DIR.mkdir(exist_ok=True)
-    built = build(CmsClient(DATA_DIR / "cms"), DATA_DIR / "policies.db")
+    built = build(CmsClient(DATA_DIR / "cms", license_accepted()), DATA_DIR / "policies.db")
     for name in ("policies", "states", "codes"):
         print(name, built.db.execute(f"SELECT count(*) FROM {name}").fetchone()[0])

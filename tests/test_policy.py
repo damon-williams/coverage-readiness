@@ -37,6 +37,19 @@ def test_opens_the_version_in_effect_on_the_order_date(library):
         library.open("L90001", date(2019, 1, 1))
 
 
+def test_later_edits_with_the_same_effective_date_are_not_used(library):
+    base = library.client.lcd[5]
+    library.client.lcd = {5: {**base, "last_updated": "09/01/2025"}, 4: {**base, "last_updated": "07/15/2025"},
+                          3: {**base, "last_updated": "05/20/2025"}, 2: {**base, "rev_eff_date": "01/01/2020"}}
+    assert library.open("L90001", date(2025, 10, 1)).version == 5
+    assert library.open("L90001", date(2025, 8, 1)).version == 4
+    assert library.open("L90001", date(2025, 7, 1)).version == 3
+    # Every edit came later: stay with the policy in effect, and say its wording may differ.
+    del library.client.lcd[3]
+    opened = library.open("L90001", date(2025, 7, 1))
+    assert opened.effective == date(2025, 6, 1) and "edited this version after" in " ".join(opened.notes)
+
+
 def test_retired_and_unknown_policies_are_refused(library):
     with pytest.raises(ToolError, match="retired on 2024-01-01"):
         library.open("L90002", date(2025, 1, 1))
@@ -56,8 +69,12 @@ def test_long_fields_split_between_paragraphs_without_losing_text():
     assert "\n".join(sections.values()).split("\n") == [p.strip() for p in paragraphs]
 
 
-def client(tmp_path, handler, token=None):
-    return CmsClient(tmp_path, token, httpx.Client(transport=httpx.MockTransport(handler)))
+def client(tmp_path, handler, **options):
+    return CmsClient(tmp_path, http=httpx.Client(transport=httpx.MockTransport(handler)), **options)
+
+
+def rows(*data, next_token=""):
+    return httpx.Response(200, json={"meta": {"next_token": next_token}, "data": list(data)})
 
 
 def test_client_follows_pages_and_then_uses_its_cache(tmp_path):
@@ -65,23 +82,50 @@ def test_client_follows_pages_and_then_uses_its_cache(tmp_path):
 
     def handler(request):
         calls.append(request)
-        page = request.url.params.get("next_token")
-        return httpx.Response(200, json={"meta": {"next_token": "" if page else "two"}, "data": [{"n": 2 if page else 1}]})
+        return rows({"n": 2}) if request.url.params.get("next_token") else rows({"n": 1}, next_token="two")
 
     cms = client(tmp_path, handler)
     assert cms.get("some/list") == cms.get("some/list") == [{"n": 1}, {"n": 2}]
     assert len(calls) == 2
 
 
-def test_license_refusal_is_clear_and_token_stays_out_of_urls_and_cache(tmp_path):
-    with pytest.raises(NeedsLicense):
-        client(tmp_path, lambda r: httpx.Response(401)).get("data/lcd")
-    seen = []
-
+def licensed_server(seen):
+    """Hands out numbered tokens and accepts only the newest."""
     def handler(request):
         seen.append(request)
-        return httpx.Response(200, json={"meta": {}, "data": []})
+        if "license-agreement" in request.url.path:
+            seen_tokens.append(f"SECRET-{len(seen_tokens)}")
+            return rows({"Token": seen_tokens[-1]})
+        ok = seen_tokens and request.headers.get("authorization") == f"Bearer {seen_tokens[-1]}"
+        return rows({"n": 1}) if ok else httpx.Response(401)
+    seen_tokens = []
+    handler.tokens = seen_tokens
+    return handler
 
-    client(tmp_path, handler, token="SECRET").get("data/lcd", lcdid=1)
-    assert seen[0].headers["authorization"] == "Bearer SECRET" and "SECRET" not in str(seen[0].url)
+
+def test_no_token_is_requested_until_a_person_accepts(tmp_path):
+    seen = []
+    with pytest.raises(NeedsLicense):
+        client(tmp_path, licensed_server(seen)).get("data/lcd", lcdid=1)
+    assert not any("license-agreement" in r.url.path for r in seen)
+
+
+def test_token_is_renewed_and_never_reaches_a_url_or_the_disk(tmp_path):
+    seen = []
+    server = licensed_server(seen)
+    cms = client(tmp_path, server, license_accepted=True)
+    assert cms.get("data/lcd", lcdid=1) == [{"n": 1}]
+    server.tokens.append("SECRET-expired-the-old-one")
+    assert cms.get("data/lcd", lcdid=2) == [{"n": 1}]
+    assert not any("SECRET" in str(r.url) for r in seen)
     assert not any("SECRET" in f.name + f.read_text() for f in tmp_path.iterdir())
+
+
+def test_licensed_codes_are_dropped_before_caching(tmp_path):
+    codes = ["Z9001", "E0001", "99999", "0001T", "0001F", "D0001"]  # last four: CPT, CPT, CPT, CDT
+    handler = lambda r: rows(*({"hcpc_code_id": c, "revenue_para": "UB-04 text"} for c in codes))
+    assert client(tmp_path, handler).get("data/lcd/hcpc-code") == [{"hcpc_code_id": "E0001"}]
+    stored = "".join(f.read_text() for f in tmp_path.iterdir())
+    assert "E0001" in stored and not any(c in stored for c in ["99999", "0001T", "0001F", "D0001", "UB-04"])
+    with pytest.raises(ToolError, match="UB-04"):
+        client(tmp_path, handler).get("data/article/revenue-code")

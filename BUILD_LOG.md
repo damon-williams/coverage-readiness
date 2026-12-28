@@ -13,7 +13,7 @@ blamed on the model or the prompt rather than on the plumbing.
   each local policy applies.
 - A policy reader that opens the version in effect on the order date.
 - A chart reader, a quote checker, a comparison tool, a case file with the guardrails, and the seven tools.
-- 80 tests: 61 offline ones on an invented service with invented rules, and 19 on real open data.
+- 80 tests at the end of this part: 61 offline ones on an invented service with invented rules, and 19 on real open data.
 
 ### Design choices
 
@@ -39,7 +39,7 @@ blamed on the model or the prompt rather than on the plumbing.
 
 ### Known limits
 
-- Without a license token, the index has no billing codes and local policies can't be opened.
+- Without the license step below, the index has no billing codes and local policies can't be opened.
 - A document that leaves out the patient's ID goes to a person, even if it is theirs. That is cautious on
   purpose, but on real charts it could send too many records to review.
 - The model decides whether a condition needs a comparison and whether a task belongs to the supplier. A
@@ -52,3 +52,37 @@ The spec lists the expected result of all 11 CPAP cases, and it was read before 
 field names and list lengths were also seen, but not its values. The review copy and the build and check
 scripts were not opened. So the CPAP cases measure progress during development. They are not a blind test;
 the hidden service is.
+
+## Step 1b: local policies (2026-12-27)
+
+**Goal.** Open the local policies, which need a CMS license token.
+
+**Decision.** CMS treats requesting a token as accepting the AMA (CPT), ADA (CDT) and AHA (UB-04) terms.
+Damon reviewed a summary with a link to the full terms and accepted. The code never requests a token unless
+`CMS_LICENSE_ACCEPTED=yes` is set, so anyone who clones the repo makes their own decision.
+
+### Design choices
+
+| Choice | Why |
+| --- | --- |
+| Keep only the billing codes CMS maintains (HCPCS Level II) | The project doesn't need CPT, CDT or UB-04 codes. They are dropped before anything is saved, cache included |
+| Token held in memory only | It lasts an hour and is easy to request again |
+| Use the wording published by the order date | See below |
+
+### What failed, and what we changed
+
+1. **"In effect on the order date" was not enough.** CMS edited the general documentation article (A55426) at
+   least three times after the March 2026 order dates without changing its 2024 effective date. A May 2025 edit
+   even reversed which document wins when two disagree. Choosing by effective date alone would have shown the
+   agent wording nobody had seen when the order was written. The reader now takes the newest edit published by
+   the order date, and says when later edits exist.
+2. **One article links to about 100 policies.** Listing them all would swamp the reply, so it shows 20 and says
+   how many it left out.
+
+### Known limits
+
+- Services billed only with CPT codes, such as most procedures, can be found by words but not by code.
+- Policy wording can still mention a CPT code. None of the five documents we checked did. Policy text stays out
+  of git either way.
+- If CMS edited a document after the order date and no earlier wording exists, the reader uses the later
+  wording and adds a note.

@@ -14,6 +14,8 @@ from .index import PolicyIndex
 from .policy import PolicyLibrary
 from .schemas import TOOLS, AskPerson, Compare, Evidence, ReadPolicy, ReadRecord, Save, SearchChart, SearchPolicies
 
+MAX_RELATED = 20  # general articles can link to a hundred policies, which would swamp the reply
+
 # Receives the reason, the message and what needs approval. Returns {"approved": bool, "comment": str}.
 Approver = Callable[[str, str, dict], dict]
 
@@ -76,7 +78,10 @@ class Toolbox:
         head = {"policy_id": policy.id, "title": policy.title, "version": policy.version,
                 "effective": policy.effective.isoformat(), "in_effect_on": self.order_date.isoformat()}
         if q.section is None:
-            return {**head, "notes": policy.notes, "related_documents": policy.related, "sections": [
+            related = policy.related[:MAX_RELATED]
+            notes = policy.notes + ([f"{len(policy.related) - MAX_RELATED} more related documents are not listed. "
+                                     "Use search_policies to find others."] if len(policy.related) > MAX_RELATED else [])
+            return {**head, "notes": notes, "related_documents": related, "sections": [
                 {"section": name, "characters": len(text), "begins": text[:120]} for name, text in policy.sections.items()]}
         if q.section not in policy.sections:
             raise ToolError(f"{policy.id} has no section {q.section!r}. Sections: {', '.join(policy.sections)}.")
