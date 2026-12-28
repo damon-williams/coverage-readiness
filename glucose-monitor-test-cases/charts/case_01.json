@@ -1,0 +1,167 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-01",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-4101-B"
+          }
+        ],
+        "name": [
+          {
+            "family": "Mockperson",
+            "given": [
+              "Osgood"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1951-02-19",
+        "address": [
+          {
+            "state": "OH",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-4101-B",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E2103"
+            }
+          ],
+          "text": "Continuous glucose monitor, non-adjunctive"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-11-16",
+        "requester": {
+          "display": "Priya Placeholder, NP"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.649"
+            }
+          ],
+          "text": "Type 2 diabetes with hypoglycemia"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2014-07-08"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:endo-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "endo-visit",
+        "status": "current",
+        "type": {
+          "text": "Endocrinology visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-03T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Endocrinology visit",
+              "data": "RU5ET0NSSU5PTE9HWSBGT0xMT1ctVVAgKHNlZW4gaW4gY2xpbmljKQpQYXRpZW50OiBPc2dvb2QgTW9ja3BlcnNvbiAgIERPQjogMTk1MS0wMi0xOSAgIE1lbWJlciBJRDogU1lOVEgtNDEwMS1CClZpc2l0IGRhdGU6IDIwMjYtMTEtMDMKClM6IDc1IHkvbyBtYW4gd2l0aCB0eXBlIDIgZGlhYmV0ZXMgc2luY2UgMjAxNCwgaGVyZSB0byBnbyBvdmVyIGhpcyBnbHVjb3NlIGNvbnRyb2wuIFRha2VzIG1ldGZvcm1pbiBhbmQgZ2xpcGl6aWRlLiBOZXZlciBvbiBpbnN1bGluLiBUd28gbG93IHJlYWRpbmdzIG9uIGhpcyBob21lIG1ldGVyIHNpbmNlIHN1bW1lciwgYm90aCBjb25maXJtZWQgb24gdGhlIG1ldGVyIGRvd25sb2FkOgogICAyMDI2LTA4LTExICBiZWZvcmUgbHVuY2ggICA0OSBtZy9kTCAgIHNoYWt5LCB0cmVhdGVkIGhpbXNlbGYgd2l0aCBqdWljZQogICAyMDI2LTEwLTIwICAwMjo0MCAgICAgICAgICA0NiBtZy9kTCAgIHN3ZWF0eSwgdHJlYXRlZCBoaW1zZWxmIHdpdGggZ2x1Y29zZSB0YWJsZXRzCk86IEExYyA2LjklICgyMDI2LTEwLTI4KS4gV2VpZ2h0IDgxIGtnLiBGZWV0OiBzZW5zYXRpb24gaW50YWN0LgpBOiBSZWN1cnJlbnQgbG93IGdsdWNvc2Ugb24gYSBzdWxmb255bHVyZWEgZGVzcGl0ZSB0d28gY2hhbmdlcyB0byB0cmVhdG1lbnQ6CiAgIDIwMjYtMDgtMTQgIGdsaXBpemlkZSBjdXQgZnJvbSAxMCBtZyB0byA1IG1nIHR3aWNlIGRhaWx5CiAgIDIwMjYtMDktMTUgIGV2ZW5pbmcgZ2xpcGl6aWRlIHN0b3BwZWQ7IEExYyBnb2FsIHJlbGF4ZWQgZnJvbSA2LjUlIHRvIHVuZGVyIDcuNSUKUDogUHJlc2NyaWJlIGEgY29udGludW91cyBnbHVjb3NlIG1vbml0b3IgdG8gaW1wcm92ZSBjb250cm9sIGFuZCBjYXRjaCBsb3dzLiBQYXRpZW50IHRyaWVkIGEgZGVtbyB1bml0IHRvZGF5LCByZWFkIHRoZSBkaXNwbGF5IGFuZCBleHBsYWluZWQgd2hhdCBoZSB3b3VsZCBkbyBmb3IgYSBsb3cgYWxlcnQ7IEkgYW0gc2F0aXNmaWVkIGhlIGNhbiB1c2UgaXQuCkxhYmVsaW5nIHJldmlld2VkOiB0aGlzIHBhdGllbnQncyBhZ2UsIGRpYWdub3NpcyBhbmQgcGxhbm5lZCB1c2UgYXJlIHdpdGhpbiB0aGUgbW9uaXRvcidzIEZEQS1jbGVhcmVkIGluZGljYXRpb25zLgpTaWduZWQgZWxlY3Ryb25pY2FsbHkgYnkgUHJpeWEgUGxhY2Vob2xkZXIsIE5QIG9uIDIwMjYtMTEtMDM="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-16T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBPc2dvb2QgTW9ja3BlcnNvbiAgIERPQjogMTk1MS0wMi0xOSAgIE1lbWJlciBJRDogU1lOVEgtNDEwMS1CCk9yZGVyIGRhdGU6IDIwMjYtMTEtMTYKSXRlbTogQ29udGludW91cyBnbHVjb3NlIG1vbml0b3IgcmVjZWl2ZXIsIG5vbi1hZGp1bmN0aXZlIChFMjEwMyksIHF1YW50aXR5IDEKU3VwcGxpZXM6IE1vbnRobHkgc2Vuc29yIGFuZCB0cmFuc21pdHRlciBzdXBwbHkgYWxsb3dhbmNlIChBNDIzOSksIDEgdW5pdCBwZXIgbW9udGgKRGlhZ25vc2lzOiBUeXBlIDIgZGlhYmV0ZXMgd2l0aCBoeXBvZ2x5Y2VtaWEgKEUxMS42NDkpClRyZWF0aW5nIHByYWN0aXRpb25lcjogUHJpeWEgUGxhY2Vob2xkZXIsIE5QICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClNpZ25lZDogUHJpeWEgUGxhY2Vob2xkZXIsIE5QLCAyMDI2LTExLTE2ClNlbnQgdG8gc3VwcGxpZXI6IFNhbXBsZXRvd24gRGlhYmV0ZXMgU3VwcGx5LCAyMDI2LTExLTE2"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

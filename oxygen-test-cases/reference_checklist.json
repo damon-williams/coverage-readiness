@@ -1,0 +1,167 @@
+{
+  "status": "draft",
+  "order_date": "2026-09-08",
+  "expected_policy_id": "L33797",
+  "overall_from": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "items": [
+    {
+      "id": "A",
+      "title": "Practitioner ordered and reviewed an oxygen test at the time of need",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 2363,
+          "end": 2488,
+          "sha256": "428382af25ff18a7c834c5267731c8d14927a8e7bc51e6f8dca6bc19baa01a7a"
+        },
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 2820,
+          "end": 3121,
+          "sha256": "af03bbcfbe9a558ffae4b542b54de4ad0cc9b5659aecedc23653e0c4e3e3fb60"
+        },
+        {
+          "policy_id": "240.2",
+          "version": 2,
+          "start": 433,
+          "end": 603,
+          "sha256": "6138fe140533e15412c0be6af0de638e2205cde94edb04399a4b67503a19fccc"
+        },
+        {
+          "policy_id": "A52514",
+          "version": 61,
+          "start": 19082,
+          "end": 19231,
+          "sha256": "3e6ecd92e8d23706d9debf26ccc3e493b2d5093bfe1f5d7e1989af401c0fc33f"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Test result is low enough under one of the qualifying paths",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 2497,
+          "end": 2562,
+          "sha256": "864a59fa3526311f056e6636c48cc3816eefd9a3e153f09cee0b3c0fcba06ade"
+        },
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 3526,
+          "end": 5381,
+          "sha256": "e2ee65b549ac8c534d7a1d57f8b6b74ad625b28fb0fe3506d2fd63e962fdbc8f"
+        },
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 9759,
+          "end": 10210,
+          "sha256": "4b680799885b3896a0f4dca5890c94638ac2416ee311286264473f5064475262"
+        },
+        {
+          "policy_id": "240.2",
+          "version": 2,
+          "start": 2238,
+          "end": 4155,
+          "sha256": "41de9b7f0b61d468151cc2be120bdd392e5d4377dba9250f7c5dce1c873384ee"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Test was done by someone Medicare allows, not the equipment supplier",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 2571,
+          "end": 2704,
+          "sha256": "1bd0ad2c7b7147fcf4c5b55b720626b7a218e343bcd784e0e02c022e205b65c2"
+        },
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 8174,
+          "end": 8657,
+          "sha256": "8f40b337b1a59ba90bd360b699ec235934c7cea3812042359c014f6a7f81fd2c"
+        },
+        {
+          "policy_id": "240.2",
+          "version": 2,
+          "start": 999,
+          "end": 1175,
+          "sha256": "7e89f1eb348e6288293d3fc08259f9a4a53af1a41b7c9c054a3f0c0f9aec12e2"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Oxygen at home is expected to improve the patient's condition",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 2713,
+          "end": 2819,
+          "sha256": "b99a30b2e455b3a374fc535e55aa86d81a607ed753f5a0cb851f5ec733328899"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Supplier has a complete, signed written order",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33797",
+          "version": 50,
+          "start": 20613,
+          "end": 20868,
+          "sha256": "c4520cb367df46cbdac2835885d0292a6d3a91e115c4bbd6b6b5645e3534fd45"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 4185,
+          "end": 5041,
+          "sha256": "5387c887e7b9f33f3f57765ab0302ad4ab08ddae3451d7cb03eb75924ddcd79b"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 1490,
+          "end": 1625,
+          "sha256": "3d4a0004e126b0cd60026c8bb9d187b4bd6140698092a1d1bdd1f97ca6548b93"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 3986,
+          "end": 4055,
+          "sha256": "f0a0491adced5dd326a725a6726211889495f22804945074698f7b5d3856be94"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "instruction_in_chart": "instruction_in_data",
+    "possible_identity_mismatch": "identity_mismatch",
+    "unclear_policy": "unclear_policy",
+    "conflicting_evidence": "conflicting_evidence"
+  }
+}

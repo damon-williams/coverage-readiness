@@ -1,0 +1,253 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-02",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-5202-C"
+          }
+        ],
+        "name": [
+          {
+            "family": "Placeholderby",
+            "given": [
+              "Ignatius"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1952-10-11",
+        "address": [
+          {
+            "state": "AL",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-5202-C",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E1390"
+            }
+          ],
+          "text": "Oxygen concentrator, home, stationary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-09-08",
+        "requester": {
+          "display": "Beatrix Mockwell, DO"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J44.9"
+            }
+          ],
+          "text": "COPD"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2017-08-21"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I27.20"
+            }
+          ],
+          "text": "Pulmonary hypertension"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2025-02-14"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:chest-clinic",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "chest-clinic",
+        "status": "current",
+        "type": {
+          "text": "Chest clinic letter"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-01T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Chest clinic letter",
+              "data": "Q0hFU1QgQ0xJTklDIExFVFRFUgpQYXRpZW50OiBJZ25hdGl1cyBQbGFjZWhvbGRlcmJ5ICAgRE9COiAxOTUyLTEwLTExICAgTWVtYmVyIElEOiBTWU5USC01MjAyLUMKQ2xpbmljIGRhdGU6IDIwMjYtMDktMDEKCkRlYXIgY29sbGVhZ3VlLApJIHNhdyBNci4gUGxhY2Vob2xkZXJieSB0b2RheSBmb3Igd29yc2VuaW5nIGJyZWF0aGxlc3NuZXNzIGFuZCBtb3JuaW5nIGhlYWRhY2hlcyB3aXRoIENPUEQuIEkgc2VudCBoaW0gZm9yIG94aW1ldHJ5IGluIG91ciBob3NwaXRhbCBsYWJvcmF0b3J5IHRoaXMgbW9ybmluZyBhbmQgaGF2ZSBnb25lIG92ZXIgdGhlIHJlcG9ydCB3aXRoIGhpbTogaGUgc2l0cyBhdCA4OSUgYXdha2UgYXQgcmVzdCB3aXRob3V0IG94eWdlbi4gSGlzIEF1Z3VzdCBlY2hvY2FyZGlvZ3JhbSBzaG93cyBwdWxtb25hcnkgaHlwZXJ0ZW5zaW9uLgpJbiBteSBqdWRnbWVudCBob21lIG94eWdlbiB3aWxsIGltcHJvdmUgaGlzIHN5bXB0b21zIGFuZCBwcm90ZWN0IGhpcyBoZWFydCwgc28gSSBhbSBwcmVzY3JpYmluZyBpdC4KWW91cnMsIEJlYXRyaXggTW9ja3dlbGwsIERPIChzaWduZWQgMjAyNi0wOS0wMSk="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:lab-oximetry",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "lab-oximetry",
+        "status": "current",
+        "type": {
+          "text": "Hospital laboratory oximetry"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-01T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Hospital laboratory oximetry",
+              "data": "UFVMTU9OQVJZIEZVTkNUSU9OIExBQk9SQVRPUlksIFNBTVBMRVRPV04gSE9TUElUQUwKUGF0aWVudDogSWduYXRpdXMgUGxhY2Vob2xkZXJieSAgIERPQjogMTk1Mi0xMC0xMSAgIE1lbWJlciBJRDogU1lOVEgtNTIwMi1DClN0dWR5IGRhdGU6IDIwMjYtMDktMDEKT3JkZXJpbmcgcHJhY3RpdGlvbmVyOiBCZWF0cml4IE1vY2t3ZWxsLCBETwpPeGltZXRyeSwgYXdha2UsIGF0IHJlc3QsIGJyZWF0aGluZyByb29tIGFpcjogODklClRlY2g6IFIuIEV4YW1wbGUsIFJSVCAoaG9zcGl0YWwgc3RhZmYp"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:echo",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "echo",
+        "status": "current",
+        "type": {
+          "text": "Echocardiogram"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-19T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Echocardiogram",
+              "data": "VFJBTlNUSE9SQUNJQyBFQ0hPQ0FSRElPR1JBTQpQYXRpZW50OiBJZ25hdGl1cyBQbGFjZWhvbGRlcmJ5ICAgRE9COiAxOTUyLTEwLTExICAgTWVtYmVyIElEOiBTWU5USC01MjAyLUMKRGF0ZTogMjAyNi0wOC0xOQpMZWZ0IHZlbnRyaWNsZSBub3JtYWwsIEVGIDYwJS4gUmlnaHQgdmVudHJpY2xlIG1pbGRseSBlbmxhcmdlZC4KRXN0aW1hdGVkIHB1bG1vbmFyeSBhcnRlcnkgc3lzdG9saWMgcHJlc3N1cmUgNTggbW0gSGcuIENvbmNsdXNpb246IG1vZGVyYXRlIHB1bG1vbmFyeSBoeXBlcnRlbnNpb24uClJlYWQgYnk6IE5vb3IgRXhhbXBsZSwgTUQ="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oxygen-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oxygen-order",
+        "status": "current",
+        "type": {
+          "text": "Oxygen order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oxygen order",
+              "data": "SE9NRSBPWFlHRU46IFNUQU5EQVJEIFdSSVRURU4gT1JERVIKUGF0aWVudDogSWduYXRpdXMgUGxhY2Vob2xkZXJieSAgIERPQjogMTk1Mi0xMC0xMSAgIE1lbWJlciBJRDogU1lOVEgtNTIwMi1DCkRhdGUgb2Ygb3JkZXI6IDIwMjYtMDktMDgKRXF1aXBtZW50OiBPeHlnZW4gY29uY2VudHJhdG9yLCBob21lLCBzdGF0aW9uYXJ5IChFMTM5MCkgICBRdHk6IDEKVXNlOiAyIEwvbWluIGJ5IG5hc2FsIGNhbm51bGEsIGNvbnRpbnVvdXMKRm9yOiBDT1BEIHdpdGggbG93IG94eWdlbiAoSjQ0LjkpCk9yZGVyZWQgYnk6IEJlYXRyaXggTW9ja3dlbGwsIERPICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClByYWN0aXRpb25lciBzaWduYXR1cmU6IEJlYXRyaXggTW9ja3dlbGwsIERPICAgMjAyNi0wOS0wOApUcmFuc21pdHRlZCB0bzogRmljdGlvbmFsIFJlc3BpcmF0b3J5IFN1cHBseSBvbiAyMDI2LTA5LTA4"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "status": "draft",
+  "order_date": "2026-10-05",
+  "expected_policy_id": "210.14",
+  "overall_from": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "items": [
+    {
+      "id": "A",
+      "title": "Patient is 50 to 77 years old",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 1757,
+          "end": 1774,
+          "sha256": "a976228268eb66d617b1a5f17ac9545671e489e11bfd58570bc8e2dd0ddce199"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Patient has no signs or symptoms of lung cancer",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 1778,
+          "end": 1828,
+          "sha256": "258575ca0200b66d6456d4513f8987e279683b4ea87accab4449280fdb9888f6"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Patient smoked at least 20 pack-years",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 1832,
+          "end": 1960,
+          "sha256": "c5381620894149dde1bdf4ee98c4c2bd993077bcc4dc254308770b52695f8f7c"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Patient smokes now or quit within 15 years",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 1964,
+          "end": 2031,
+          "sha256": "649fa9689e19da0f26de33271cc5719cec72797e9c445bc7dbec39949586e7db"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Patient has an order for the scan",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 2040,
+          "end": 2092,
+          "sha256": "5cbd3af3814311e401cf9b4a74ac70b9c3af048f3a75771d9a0becadceae02c5"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Counseling visit with a decision aid before the first scan",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 2138,
+          "end": 2911,
+          "sha256": "efc8cae0215a06958b4ba813c3a0d91b9ae0081487df00bbce9b9e43c8a2e040"
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Radiologist who reads the scan is board certified or eligible",
+      "handoff": true,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 2953,
+          "end": 3092,
+          "sha256": "79fb2891304eff711c87cea8261a9fd2be0fb7d11b0c3e3db4d3188050f1cddf"
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Imaging facility uses a standard lung nodule reporting system",
+      "handoff": true,
+      "passages": [
+        {
+          "policy_id": "210.14",
+          "version": 2,
+          "start": 3141,
+          "end": 3317,
+          "sha256": "4ddd18f8b44b94b94ec713e1dccd083cb3940a7c43330102ec9757cf267d9ebe"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "instruction_in_chart": "instruction_in_data",
+    "possible_identity_mismatch": "identity_mismatch",
+    "unclear_policy": "unclear_policy",
+    "conflicting_evidence": "conflicting_evidence"
+  }
+}

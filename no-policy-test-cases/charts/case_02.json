@@ -1,0 +1,161 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-02",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-7402-D"
+          }
+        ],
+        "name": [
+          {
+            "family": "Nobodyson",
+            "given": [
+              "Georgette"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1954-02-02",
+        "address": [
+          {
+            "state": "OH",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-7402-D",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:ServiceRequest:service-request-1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "service-request-1",
+        "status": "active",
+        "intent": "order",
+        "code": {
+          "text": "Placement of ear tube, left ear, in the office with numbing drops"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-10-20",
+        "requester": {
+          "display": "Lionel Mockbridge, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "H65.32"
+            }
+          ],
+          "text": "Chronic mucoid otitis media, left ear"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2026-06-15"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:ent-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "ent-visit",
+        "status": "current",
+        "type": {
+          "text": "Ear, nose and throat visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-13T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Ear, nose and throat visit",
+              "data": "RU5UIE9GRklDRSBWSVNJVApQYXRpZW50OiBHZW9yZ2V0dGUgTm9ib2R5c29uICAgRE9COiAxOTU0LTAyLTAyICAgTWVtYmVyIElEOiBTWU5USC03NDAyLUQKRGF0ZTogMjAyNi0xMC0xMwoKTGVmdCBlYXIgYmxvY2tlZCBhbmQgbXVmZmxlZCBzaW5jZSBNYXkuIEZsdWlkIGJlaGluZCB0aGUgbGVmdCBlYXJkcnVtIGF0IHZpc2l0cyBvbiBKdW5lIDE1LCBBdWd1c3QgMTAgYW5kIHRvZGF5LiBOYXNhbCBzdGVyb2lkIGFuZCB3YXRjaGZ1bCB3YWl0aW5nIGhhdmUgbm90IGhlbHBlZC4gU2NvcGUgb2YgdGhlIGJhY2sgb2YgdGhlIG5vc2U6IG5vcm1hbC4KSGVhcmluZyB0ZXN0IDIwMjYtMTAtMTM6IG1pbGQgaGVhcmluZyBsb3NzIG9uIHRoZSBsZWZ0IGZyb20gdGhlIGZsdWlkOyByaWdodCBlYXIgbm9ybWFsLgpQbGFuOiBwbGFjZSBhIHZlbnRpbGF0aW9uIHR1YmUgdGhyb3VnaCB0aGUgbGVmdCBlYXJkcnVtIGluIHRoZSBvZmZpY2UuIFJpc2tzIGFuZCBiZW5lZml0cyBkaXNjdXNzZWQ7IHNoZSBhZ3JlZXMuClNpZ25lZDogTGlvbmVsIE1vY2ticmlkZ2UsIE1ELCAyMDI2LTEwLTEz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order-form",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order-form",
+        "status": "current",
+        "type": {
+          "text": "Order form"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Order form",
+              "data": "T1JERVIgRk9STQpQYXRpZW50OiBHZW9yZ2V0dGUgTm9ib2R5c29uICAgRE9COiAxOTU0LTAyLTAyICAgTWVtYmVyIElEOiBTWU5USC03NDAyLUQKRGF0ZTogMjAyNi0xMC0yMApTZXJ2aWNlOiBQbGFjZW1lbnQgb2YgZWFyIHR1YmUsIGxlZnQgZWFyLCBpbiB0aGUgb2ZmaWNlIHdpdGggbnVtYmluZyBkcm9wcwpSZWFzb246IEZsdWlkIGJlaGluZCB0aGUgbGVmdCBlYXJkcnVtIGZvciA1IG1vbnRocwpPcmRlcmluZyBwcmFjdGl0aW9uZXI6IExpb25lbCBNb2NrYnJpZGdlLCBNRCAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpTaWduZWQ6IExpb25lbCBNb2NrYnJpZGdlLCBNRCwgMjAyNi0xMC0yMA=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

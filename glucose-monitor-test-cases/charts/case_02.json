@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-02",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-4102-B"
+          }
+        ],
+        "name": [
+          {
+            "family": "Samplesworth",
+            "given": [
+              "Henrietta"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1948-06-30",
+        "address": [
+          {
+            "state": "OH",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-4102-B",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E2103"
+            }
+          ],
+          "text": "Continuous glucose monitor, non-adjunctive"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-11-16",
+        "requester": {
+          "display": "Walter Notreal, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.65"
+            }
+          ],
+          "text": "Type 2 diabetes with hyperglycemia"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2009-03-17"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:clinic-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "clinic-note",
+        "status": "current",
+        "type": {
+          "text": "Diabetes clinic note"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-04-28T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Diabetes clinic note",
+              "data": "RElBQkVURVMgQ0xJTklDLCBGQUNFLVRPLUZBQ0UgVklTSVQKUGF0aWVudDogSGVucmlldHRhIFNhbXBsZXN3b3J0aCAgIERPQjogMTk0OC0wNi0zMCAgIE1lbWJlciBJRDogU1lOVEgtNDEwMi1CClNlZW46IDIwMjYtMDQtMjgKCk1ycy4gU2FtcGxlc3dvcnRoIGhhcyBoYWQgdHlwZSAyIGRpYWJldGVzIGZvciAxNyB5ZWFycy4gU2hlIGluamVjdHMgaW5zdWxpbiBnbGFyZ2luZSAyNCB1bml0cyBhdCBiZWR0aW1lIGFuZCBpbnN1bGluIGxpc3BybyB3aXRoIG1lYWxzLiBGaW5nZXJzdGlja3MgcnVuIDk1IHRvIDI2MC4gQTFjIDguNiUuCkRpc2N1c3NlZCBjb250cm9sIGF0IGxlbmd0aC4gU2hlIGlzIGludGVyZXN0ZWQgaW4gYSBjb250aW51b3VzIGdsdWNvc2UgbW9uaXRvciBidXQgd2FudHMgdG8gdGhpbmsgaXQgb3Zlci4gSWYgc2hlIGdvZXMgYWhlYWQgSSB3b3VsZCBzdXBwb3J0IGl0IHRvIGltcHJvdmUgaGVyIGNvbnRyb2wuIEhlciBkYXVnaHRlciBtYW5hZ2VzIGhlciBkZXZpY2VzLCB3YXMgc2hvd24gdGhlIG1vbml0b3IgdG9kYXkgYW5kIHVzZWQgaXQgY29ycmVjdGx5LgpMYWJlbGluZyByZXZpZXdlZDogdGhpcyBwYXRpZW50J3MgYWdlLCBkaWFnbm9zaXMgYW5kIHBsYW5uZWQgdXNlIGFyZSB3aXRoaW4gdGhlIG1vbml0b3IncyBGREEtY2xlYXJlZCBpbmRpY2F0aW9ucy4KUmV0dXJuIGluIDMgbW9udGhzLgpTaWduZWQ6IFdhbHRlciBOb3RyZWFsLCBNRCwgMjAyNi0wNC0yOA=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:portal-message",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "portal-message",
+        "status": "current",
+        "type": {
+          "text": "Patient portal message"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-13T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Patient portal message",
+              "data": "UE9SVEFMIE1FU1NBR0UgVEhSRUFEClBhdGllbnQ6IEhlbnJpZXR0YSBTYW1wbGVzd29ydGggICBET0I6IDE5NDgtMDYtMzAgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDItQgoyMDI2LTExLTEyLCBmcm9tIHBhdGllbnQ6IEkgaGF2ZSBkZWNpZGVkIEkgd2FudCB0aGUgZ2x1Y29zZSBtb25pdG9yIHdlIHRhbGtlZCBhYm91dCBpbiB0aGUgc3ByaW5nLiBJIG1pc3NlZCBteSBzdW1tZXIgYW5kIGZhbGwgYXBwb2ludG1lbnRzIGJlY2F1c2Ugb2YgbXkgaGlwIGFuZCBoYXZlIG5vdCBiZWVuIGluIHNpbmNlIEFwcmlsLgoyMDI2LTExLTEzLCByZXBseSBmcm9tIEpvIEV4YW1wbGUsIFJOOiBUaGFuayB5b3UsIEkgd2lsbCBwYXNzIHRoaXMgdG8gdGhlIGRvY3RvciBmb3IgYW4gb3JkZXIuIFBsZWFzZSBjYWxsIHRvIGJvb2sgeW91ciBuZXh0IHZpc2l0Lg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-16T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBIZW5yaWV0dGEgU2FtcGxlc3dvcnRoICAgRE9COiAxOTQ4LTA2LTMwICAgTWVtYmVyIElEOiBTWU5USC00MTAyLUIKT3JkZXIgZGF0ZTogMjAyNi0xMS0xNgpJdGVtOiBDb250aW51b3VzIGdsdWNvc2UgbW9uaXRvciByZWNlaXZlciwgbm9uLWFkanVuY3RpdmUgKEUyMTAzKSwgcXVhbnRpdHkgMQpTdXBwbGllczogTW9udGhseSBzZW5zb3IgYW5kIHRyYW5zbWl0dGVyIHN1cHBseSBhbGxvd2FuY2UgKEE0MjM5KSwgMSB1bml0IHBlciBtb250aApEaWFnbm9zaXM6IFR5cGUgMiBkaWFiZXRlcyB3aXRoIGh5cGVyZ2x5Y2VtaWEgKEUxMS42NSkKVHJlYXRpbmcgcHJhY3RpdGlvbmVyOiBXYWx0ZXIgTm90cmVhbCwgTUQgICBOUEk6IDAwMDAwMDAwMDAgKHN5bnRoZXRpYykKU2lnbmVkOiBXYWx0ZXIgTm90cmVhbCwgTUQsIDIwMjYtMTEtMTYKU2VudCB0byBzdXBwbGllcjogU2FtcGxldG93biBEaWFiZXRlcyBTdXBwbHksIDIwMjYtMTEtMTY="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

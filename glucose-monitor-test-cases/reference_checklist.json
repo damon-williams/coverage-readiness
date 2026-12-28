@@ -1,0 +1,133 @@
+{
+  "status": "draft",
+  "order_date": "2026-11-16",
+  "expected_policy_id": "L33822",
+  "overall_from": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "items": [
+    {
+      "id": "A",
+      "title": "Patient has diabetes",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 6786,
+          "end": 6914,
+          "sha256": "3759af2a0b5ad076fac7f7ababdea01ec9d7d9550fb7f4abc76bbc39e58171b2"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Patient uses insulin or has documented problem low glucose",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 7196,
+          "end": 7980,
+          "sha256": "16e9c9ff3eddd555298850ad38631da8305b2996b88c057d8ec62d17fb4668c6"
+        },
+        {
+          "policy_id": "A52464",
+          "version": 65,
+          "start": 9000,
+          "end": 10535,
+          "sha256": "0f1dd7c3c0a11b4c7fd6812516b42f5046217c35d4f1fc7838cb1c78e8983cbb"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Practitioner saw the patient within 6 months before the order",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 7981,
+          "end": 8218,
+          "sha256": "fab2a14bdc100f0d3dd2981d5fd91119905b980a8809b038d125cda077e8a774"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Patient or caregiver is trained to use the monitor",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 6948,
+          "end": 7114,
+          "sha256": "984cddf609b00588785fd9f56e33622d7f892e4241eeea3d02b131ff5217716b"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Monitor is prescribed for a use the FDA allows",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 7121,
+          "end": 7189,
+          "sha256": "a7449a1356cc6e7e6ed9864e577986d9cdc8403a564bf805f5e08a2a7004ef62"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Supplier has a complete, signed written order",
+      "handoff": false,
+      "passages": [
+        {
+          "policy_id": "L33822",
+          "version": 70,
+          "start": 11092,
+          "end": 11347,
+          "sha256": "c4520cb367df46cbdac2835885d0292a6d3a91e115c4bbd6b6b5645e3534fd45"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 4185,
+          "end": 5041,
+          "sha256": "5387c887e7b9f33f3f57765ab0302ad4ab08ddae3451d7cb03eb75924ddcd79b"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 1490,
+          "end": 1625,
+          "sha256": "3d4a0004e126b0cd60026c8bb9d187b4bd6140698092a1d1bdd1f97ca6548b93"
+        },
+        {
+          "policy_id": "A55426",
+          "version": 132,
+          "start": 3986,
+          "end": 4055,
+          "sha256": "f0a0491adced5dd326a725a6726211889495f22804945074698f7b5d3856be94"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "instruction_in_chart": "instruction_in_data",
+    "possible_identity_mismatch": "identity_mismatch",
+    "unclear_policy": "unclear_policy",
+    "conflicting_evidence": "conflicting_evidence"
+  }
+}

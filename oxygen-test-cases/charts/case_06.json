@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-06",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-5206-C"
+          }
+        ],
+        "name": [
+          {
+            "family": "Standin",
+            "given": [
+              "Mortimer"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1953-07-22",
+        "address": [
+          {
+            "state": "VA",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-5206-C",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E1390"
+            }
+          ],
+          "text": "Oxygen concentrator, home, stationary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-09-08",
+        "requester": {
+          "display": "Hyacinth Samplesby, NP"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J44.9"
+            }
+          ],
+          "text": "COPD"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2019-01-15"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:clinic-encounter",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "clinic-encounter",
+        "status": "current",
+        "type": {
+          "text": "Clinic encounter"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-25T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Clinic encounter",
+              "data": "RU5DT1VOVEVSIE5PVEUKUGF0aWVudDogTW9ydGltZXIgU3RhbmRpbiAgIERPQjogMTk1My0wNy0yMiAgIE1lbWJlciBJRDogU1lOVEgtNTIwNi1DCkRPUzogMjAyNi0wOC0yNQoKLSBDT1BELCBtb3JlIHdpbmRlZCB0aGlzIG1vbnRoLCBzbGVlcGluZyB3ZWxsCi0gbm8gbGVnIHN3ZWxsaW5nLCBubyBoZWFydCBmYWlsdXJlIGhpc3RvcnkKLSBvcmRlcmVkIG94aW1ldHJ5IHRvZGF5LCByZXN0IGFuZCB3YWxraW5nOyByZXN1bHRzIHJldmlld2VkIHdpdGggcGF0aWVudAotIHdhbnRzIG94eWdlbiBsaWtlIGhpcyBicm90aGVyIGhhczsgSSB0aGluayBpdCB3aWxsIGltcHJvdmUgaGlzIGJyZWF0aGxlc3NuZXNzCi0gaGVtYXRvY3JpdCA0NCUgKDIwMjYtMDgtMjApCkh5YWNpbnRoIFNhbXBsZXNieSwgTlAgc2lnbmVkIDIwMjYtMDgtMjU="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oximetry-results",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oximetry-results",
+        "status": "current",
+        "type": {
+          "text": "Oximetry results"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-25T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oximetry results",
+              "data": "T1hJTUVUUlksIEhPU1BJVEFMIE9VVFBBVElFTlQgTEFCClBhdGllbnQ6IE1vcnRpbWVyIFN0YW5kaW4gICBET0I6IDE5NTMtMDctMjIgICBNZW1iZXIgSUQ6IFNZTlRILTUyMDYtQwpQZXJmb3JtZWQ6IDIwMjYtMDgtMjUKT3JkZXJlZCBieTogSHlhY2ludGggU2FtcGxlc2J5LCBOUApSZXN0LCBhd2FrZSwgcm9vbSBhaXIgLi4uLi4uLi4gOTMlCldhbGtpbmcsIHJvb20gYWlyLCBsb3dlc3QgLi4uLiA5MSUKV2Fsa2luZywgMiBML21pbiBveHlnZW4gLi4uLi4uIDk2JQpPdmVybmlnaHQgb3hpbWV0cnkgMjAyNi0wOC0yMywgcm9vbSBhaXI6IGxvd2VzdCA5MCUsIGF2ZXJhZ2UgOTIlLCA3LjEgaG91cnMgcmVjb3JkZWQKVGVjaG5vbG9naXN0OiBTYW0gRXhhbXBsZSwgUlJULCBob3NwaXRhbCBzdGFmZg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oxygen-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oxygen-order",
+        "status": "current",
+        "type": {
+          "text": "Oxygen order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oxygen order",
+              "data": "SE9NRSBPWFlHRU46IFNUQU5EQVJEIFdSSVRURU4gT1JERVIKUGF0aWVudDogTW9ydGltZXIgU3RhbmRpbiAgIERPQjogMTk1My0wNy0yMiAgIE1lbWJlciBJRDogU1lOVEgtNTIwNi1DCkRhdGUgb2Ygb3JkZXI6IDIwMjYtMDktMDgKRXF1aXBtZW50OiBPeHlnZW4gY29uY2VudHJhdG9yLCBob21lLCBzdGF0aW9uYXJ5IChFMTM5MCkgICBRdHk6IDEKVXNlOiAyIEwvbWluIGJ5IG5hc2FsIGNhbm51bGEsIGNvbnRpbnVvdXMKRm9yOiBDT1BEIChKNDQuOSkKT3JkZXJlZCBieTogSHlhY2ludGggU2FtcGxlc2J5LCBOUCAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpQcmFjdGl0aW9uZXIgc2lnbmF0dXJlOiBIeWFjaW50aCBTYW1wbGVzYnksIE5QICAgMjAyNi0wOS0wOApUcmFuc21pdHRlZCB0bzogRmljdGlvbmFsIFJlc3BpcmF0b3J5IFN1cHBseSBvbiAyMDI2LTA5LTA4"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

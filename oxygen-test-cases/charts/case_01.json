@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-01",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-5201-C"
+          }
+        ],
+        "name": [
+          {
+            "family": "Unreal",
+            "given": [
+              "Delphine"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1949-01-26",
+        "address": [
+          {
+            "state": "GA",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-5201-C",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E1390"
+            }
+          ],
+          "text": "Oxygen concentrator, home, stationary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-09-08",
+        "requester": {
+          "display": "Magnus Sampleman, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J84.10"
+            }
+          ],
+          "text": "Pulmonary fibrosis"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2023-04-12"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:pulm-consult",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "pulm-consult",
+        "status": "current",
+        "type": {
+          "text": "Pulmonary consult"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-31T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Pulmonary consult",
+              "data": "UFVMTU9OQVJZIENMSU5JQwpQYXRpZW50OiBEZWxwaGluZSBVbnJlYWwgICBET0I6IDE5NDktMDEtMjYgICBNZW1iZXIgSUQ6IFNZTlRILTUyMDEtQwpTZWVuIDA4LzMxLzIwMjYgKDIwMjYtMDgtMzEpCgo3N0YsIHB1bG1vbmFyeSBmaWJyb3Npcy4gQnJlYXRobGVzcyBjcm9zc2luZyBhIHJvb20sIHBvb3Igc2xlZXAsIGFua2xlcyBmaW5lLiBJIG9yZGVyZWQgcmVzdGluZyBveGltZXRyeSwgZG9uZSBhdCBoZXIgaG9tZSBiZWZvcmUgdGhpcyB2aXNpdCwgYW5kIGhhdmUgbG9va2VkIGF0IHRoZSByZXN1bHQ6IDg2JSBhdCByZXN0IG9uIHJvb20gYWlyLiBUaGF0IGV4cGxhaW5zIGhlciBzeW1wdG9tcy4KT3h5Z2VuIGF0IGhvbWUgc2hvdWxkIHJlbGlldmUgaGVyIGJyZWF0aGxlc3NuZXNzIGFuZCBJIGV4cGVjdCBoZXIgdG8gaW1wcm92ZSBvbiBpdC4gT3JkZXIgdG8gZm9sbG93LgotLSBNYWdudXMgU2FtcGxlbWFuLCBNRCwgc2lnbmVkIDIwMjYtMDgtMzE="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oximetry-report",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oximetry-report",
+        "status": "current",
+        "type": {
+          "text": "Oximetry report"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-31T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oximetry report",
+              "data": "UkVTVElORyBQVUxTRSBPWElNRVRSWQpQYXRpZW50OiBEZWxwaGluZSBVbnJlYWwgICBET0I6IDE5NDktMDEtMjYgICBNZW1iZXIgSUQ6IFNZTlRILTUyMDEtQwpUZXN0IGRhdGU6IDIwMjYtMDgtMzEKUmVxdWVzdGVkIGJ5OiBNYWdudXMgU2FtcGxlbWFuLCBNRApDb25kaXRpb246IHNlYXRlZCwgYXdha2UsIHJvb20gYWlyLCBhZnRlciAxMCBtaW51dGVzIG9mIHJlc3QKU3BPMjogODYlCldoZXJlOiBwYXRpZW50J3MgaG9tZS4gUGVyZm9ybWVkIGJ5OiBkZWxpdmVyeSB0ZWNobmljaWFuLCBGaWN0aW9uYWwgUmVzcGlyYXRvcnkgU3VwcGx5IChveHlnZW4gZXF1aXBtZW50IHN1cHBsaWVyKQpDaGFyZ2U6IG5vbmUgdG8gcGF0aWVudDsgdGVzdCBwcm92aWRlZCBieSBGaWN0aW9uYWwgUmVzcGlyYXRvcnkgU3VwcGx5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oxygen-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oxygen-order",
+        "status": "current",
+        "type": {
+          "text": "Oxygen order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oxygen order",
+              "data": "SE9NRSBPWFlHRU46IFNUQU5EQVJEIFdSSVRURU4gT1JERVIKUGF0aWVudDogRGVscGhpbmUgVW5yZWFsICAgRE9COiAxOTQ5LTAxLTI2ICAgTWVtYmVyIElEOiBTWU5USC01MjAxLUMKRGF0ZSBvZiBvcmRlcjogMjAyNi0wOS0wOApFcXVpcG1lbnQ6IE94eWdlbiBjb25jZW50cmF0b3IsIGhvbWUsIHN0YXRpb25hcnkgKEUxMzkwKSAgIFF0eTogMQpVc2U6IDIgTC9taW4gYnkgbmFzYWwgY2FubnVsYSwgY29udGludW91cwpGb3I6IFB1bG1vbmFyeSBmaWJyb3NpcyB3aXRoIGxvdyBveHlnZW4gKEo4NC4xMCkKT3JkZXJlZCBieTogTWFnbnVzIFNhbXBsZW1hbiwgTUQgICBOUEk6IDAwMDAwMDAwMDAgKHN5bnRoZXRpYykKUHJhY3RpdGlvbmVyIHNpZ25hdHVyZTogTWFnbnVzIFNhbXBsZW1hbiwgTUQgICAyMDI2LTA5LTA4ClRyYW5zbWl0dGVkIHRvOiBGaWN0aW9uYWwgUmVzcGlyYXRvcnkgU3VwcGx5IG9uIDIwMjYtMDktMDg="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

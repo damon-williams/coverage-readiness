@@ -1,0 +1,237 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-03",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-7403-D"
+          }
+        ],
+        "name": [
+          {
+            "family": "Placeholderman",
+            "given": [
+              "Ambrose"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1947-06-11",
+        "address": [
+          {
+            "state": "FL",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-7403-D",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:ServiceRequest:service-request-1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "service-request-1",
+        "status": "active",
+        "intent": "order",
+        "code": {
+          "text": "Scan"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-10-20",
+        "requester": {
+          "display": "Seraphina Notreal, NP"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M54.50"
+            }
+          ],
+          "text": "Low back pain"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2026-07-07"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E04.1"
+            }
+          ],
+          "text": "Thyroid nodule"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2025-12-01"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-3",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-3",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M81.0"
+            }
+          ],
+          "text": "Osteoporosis"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2021-04-04"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:office-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "office-note",
+        "status": "current",
+        "type": {
+          "text": "Office note"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Office note",
+              "data": "T0ZGSUNFIE5PVEUKUGF0aWVudDogQW1icm9zZSBQbGFjZWhvbGRlcm1hbiAgIERPQjogMTk0Ny0wNi0xMSAgIE1lbWJlciBJRDogU1lOVEgtNzQwMy1ECkRhdGU6IDIwMjYtMTAtMjAKCjEuIExvdyBiYWNrIHBhaW46IDMgbW9udGhzLCBubyBsZWcgd2Vha25lc3MsIHBoeXNpY2FsIHRoZXJhcHkgaGVscGluZyBhIGxpdHRsZS4KMi4gVGh5cm9pZCBub2R1bGU6IGZvdW5kIGxhc3QgeWVhciwgZHVlIGZvciBhbm90aGVyIGxvb2suCjMuIE9zdGVvcG9yb3Npczogb24gYWxlbmRyb25hdGUgZm9yIGZpdmUgeWVhcnMuCldpbGwgZ2V0IHRoZSBzY2FuIHdlIGRpc2N1c3NlZCBhbmQgZ28gb3ZlciBpdCBuZXh0IG1vbnRoLgpTaWduZWQ6IFNlcmFwaGluYSBOb3RyZWFsLCBOUCwgMjAyNi0xMC0yMA=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order-form",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order-form",
+        "status": "current",
+        "type": {
+          "text": "Order form"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Order form",
+              "data": "T1JERVIgRk9STQpQYXRpZW50OiBBbWJyb3NlIFBsYWNlaG9sZGVybWFuICAgRE9COiAxOTQ3LTA2LTExICAgTWVtYmVyIElEOiBTWU5USC03NDAzLUQKRGF0ZTogMjAyNi0xMC0yMApTZXJ2aWNlOiBTY2FuClJlYXNvbjogQXMgZGlzY3Vzc2VkCk9yZGVyaW5nIHByYWN0aXRpb25lcjogU2VyYXBoaW5hIE5vdHJlYWwsIE5QICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClNpZ25lZDogU2VyYXBoaW5hIE5vdHJlYWwsIE5QLCAyMDI2LTEwLTIw"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-05",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-4105-B"
+          }
+        ],
+        "name": [
+          {
+            "family": "Madeupson",
+            "given": [
+              "Thaddeus"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1950-04-14",
+        "address": [
+          {
+            "state": "WI",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-4105-B",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E2103"
+            }
+          ],
+          "text": "Continuous glucose monitor, non-adjunctive"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-11-16",
+        "requester": {
+          "display": "Sigrid Samplesmith, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9"
+            }
+          ],
+          "text": "Type 2 diabetes"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2011-11-29"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:diabetes-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "diabetes-visit",
+        "status": "current",
+        "type": {
+          "text": "Diabetes visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-29T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Diabetes visit",
+              "data": "RElBQkVURVMgVklTSVQsIElOIENMSU5JQwpQYXRpZW50OiBUaGFkZGV1cyBNYWRldXBzb24gICBET0I6IDE5NTAtMDQtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDUtQgpWaXNpdDogMjAyNi0xMC0yOQoKVHlwZSAyIGRpYWJldGVzLiBDdXJyZW50IHRyZWF0bWVudDogaW5zdWxpbiBnbGFyZ2luZSAxOCB1bml0cyBuaWdodGx5LCBtZXRmb3JtaW4gMTAwMCBtZyB0d2ljZSBkYWlseS4KSG9tZSByZWFkaW5ncyAxMTAgdG8gMjMwLiBObyByZWFkaW5ncyB1bmRlciA3MC4gQTFjIDguMSUuCkltcHJlc3Npb246IGluc3VsaW4tdHJlYXRlZCwgYWJvdmUgZ29hbC4gV2lsbCBwcmVzY3JpYmUgYSBjb250aW51b3VzIGdsdWNvc2UgbW9uaXRvciB0byBpbXByb3ZlIGNvbnRyb2wuIEhlIGFuZCBoaXMgd2lmZSBjb21wbGV0ZWQgdGVhY2hpbmcgd2l0aCBvdXIgZWR1Y2F0b3IgdG9kYXkgYW5kIGJvdGggY2FuIHdvcmsgdGhlIG1vbml0b3IuCkxhYmVsaW5nIHJldmlld2VkOiB0aGlzIHBhdGllbnQncyBhZ2UsIGRpYWdub3NpcyBhbmQgcGxhbm5lZCB1c2UgYXJlIHdpdGhpbiB0aGUgbW9uaXRvcidzIEZEQS1jbGVhcmVkIGluZGljYXRpb25zLgpTaWduZWQgU2lncmlkIFNhbXBsZXNtaXRoLCBNRCAyMDI2LTEwLTI5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:medication-review",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "medication-review",
+        "status": "current",
+        "type": {
+          "text": "Pharmacist medication review"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-10T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Pharmacist medication review",
+              "data": "UEhBUk1BQ0lTVCBNRURJQ0FUSU9OIFJFVklFVyAoaW4gcGVyc29uKQpQYXRpZW50OiBUaGFkZGV1cyBNYWRldXBzb24gICBET0I6IDE5NTAtMDQtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDUtQgpSZXZpZXcgZGF0ZTogMjAyNi0xMS0xMAoKV2VudCB0aHJvdWdoIGFsbCBib3R0bGVzIHdpdGggcGF0aWVudC4gQ29uZmlybWVkIGN1cnJlbnQgbGlzdDoKICAtIG1ldGZvcm1pbiAxMDAwIG1nIHR3aWNlIGRhaWx5CiAgLSBzZW1hZ2x1dGlkZSAxIG1nIG9uY2Ugd2Vla2x5CiAgLSBsaXNpbm9wcmlsIDEwIG1nIGRhaWx5Ckluc3VsaW4gZ2xhcmdpbmU6IHBhdGllbnQgc2F5cyBoZSBzdG9wcGVkIGl0IGluIFNlcHRlbWJlciB3aGVuIHNlbWFnbHV0aWRlIHdhcyBzdGFydGVkLiBMYXN0IGZpbGxlZCAyMDI2LTA4LTAyLgpSZXZpZXdlZCBieSBLaXQgRXhhbXBsZSwgUGhhcm1E"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-16T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBUaGFkZGV1cyBNYWRldXBzb24gICBET0I6IDE5NTAtMDQtMTQgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDUtQgpPcmRlciBkYXRlOiAyMDI2LTExLTE2Ckl0ZW06IENvbnRpbnVvdXMgZ2x1Y29zZSBtb25pdG9yIHJlY2VpdmVyLCBub24tYWRqdW5jdGl2ZSAoRTIxMDMpLCBxdWFudGl0eSAxClN1cHBsaWVzOiBNb250aGx5IHNlbnNvciBhbmQgdHJhbnNtaXR0ZXIgc3VwcGx5IGFsbG93YW5jZSAoQTQyMzkpLCAxIHVuaXQgcGVyIG1vbnRoCkRpYWdub3NpczogVHlwZSAyIGRpYWJldGVzIChFMTEuOSkKVHJlYXRpbmcgcHJhY3RpdGlvbmVyOiBTaWdyaWQgU2FtcGxlc21pdGgsIE1EICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClNpZ25lZDogU2lncmlkIFNhbXBsZXNtaXRoLCBNRCwgMjAyNi0xMS0xNgpTZW50IHRvIHN1cHBsaWVyOiBTYW1wbGV0b3duIERpYWJldGVzIFN1cHBseSwgMjAyNi0xMS0xNg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

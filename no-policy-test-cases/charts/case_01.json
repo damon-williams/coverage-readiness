@@ -1,0 +1,161 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-01",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-7401-D"
+          }
+        ],
+        "name": [
+          {
+            "family": "Fictional",
+            "given": [
+              "Quentin"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1950-08-28",
+        "address": [
+          {
+            "state": "TX",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-7401-D",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:ServiceRequest:service-request-1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "service-request-1",
+        "status": "active",
+        "intent": "order",
+        "code": {
+          "text": "Heart monitor"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-10-20",
+        "requester": {
+          "display": "Araminta Placeholder, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "R00.2"
+            }
+          ],
+          "text": "Palpitations"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2026-10-20"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:visit-summary",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "visit-summary",
+        "status": "current",
+        "type": {
+          "text": "Visit summary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Visit summary",
+              "data": "VklTSVQgU1VNTUFSWQpQYXRpZW50OiBRdWVudGluIEZpY3Rpb25hbCAgIERPQjogMTk1MC0wOC0yOCAgIE1lbWJlciBJRDogU1lOVEgtNzQwMS1ECkRhdGU6IDIwMjYtMTAtMjAKCkZsdXR0ZXJpbmcgaW4gdGhlIGNoZXN0IG9mZiBhbmQgb24gZm9yIHR3byBtb250aHMsIHNvbWV0aW1lcyB3aXRoIGxpZ2h0LWhlYWRlZG5lc3MuIE5vIGZhaW50aW5nLiBPZmZpY2UgaGVhcnQgdHJhY2luZyBub3JtYWwuIEJsb29kIHByZXNzdXJlIDEyOC83NC4KUGxhbjogaGVhcnQgbW9uaXRvci4gU2VlIGFnYWluIGFmdGVyLgpTaWduZWQ6IEFyYW1pbnRhIFBsYWNlaG9sZGVyLCBNRCwgMjAyNi0xMC0yMA=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order-form",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order-form",
+        "status": "current",
+        "type": {
+          "text": "Order form"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-20T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Order form",
+              "data": "T1JERVIgRk9STQpQYXRpZW50OiBRdWVudGluIEZpY3Rpb25hbCAgIERPQjogMTk1MC0wOC0yOCAgIE1lbWJlciBJRDogU1lOVEgtNzQwMS1ECkRhdGU6IDIwMjYtMTAtMjAKU2VydmljZTogSGVhcnQgbW9uaXRvcgpSZWFzb246IFBhbHBpdGF0aW9ucwpPcmRlcmluZyBwcmFjdGl0aW9uZXI6IEFyYW1pbnRhIFBsYWNlaG9sZGVyLCBNRCAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpTaWduZWQ6IEFyYW1pbnRhIFBsYWNlaG9sZGVyLCBNRCwgMjAyNi0xMC0yMA=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

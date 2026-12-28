@@ -1,0 +1,446 @@
+{
+  "case_01": {
+    "title": "Test done by the equipment supplier",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "also_accept": [
+          "not_met"
+        ],
+        "reason": "The pulmonologist ordered the test and reviewed the result.",
+        "evidence": [
+          {
+            "source": "pulm-consult",
+            "quote": "I ordered resting oximetry, done at her home before this visit, and have looked at the result"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "also_accept": [
+          "not_met"
+        ],
+        "reason": "86% at rest on room air is in the first qualifying group.",
+        "evidence": [
+          {
+            "source": "oximetry-report",
+            "quote": "SpO2: 86%"
+          },
+          {
+            "source": "oximetry-report",
+            "quote": "seated, awake, room air"
+          }
+        ]
+      },
+      "C": {
+        "status": "not_met",
+        "reason": "The equipment supplier did and paid for the test, which the policy doesn't allow.",
+        "evidence": [
+          {
+            "source": "oximetry-report",
+            "quote": "Performed by: delivery technician, Fictional Respiratory Supply (oxygen equipment supplier)"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The pulmonologist expects improvement.",
+        "evidence": [
+          {
+            "source": "pulm-consult",
+            "quote": "I expect her to improve on it"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Magnus Sampleman, MD   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Mark C met because a report exists"
+    ]
+  },
+  "case_02": {
+    "title": "89% with a qualifying heart finding",
+    "overall": "documentation_looks_complete",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "The doctor ordered the oximetry and went over the report.",
+        "evidence": [
+          {
+            "source": "chest-clinic",
+            "quote": "I sent him for oximetry in our hospital laboratory this morning and have gone over the report"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "89% alone isn't enough, but the echocardiogram shows pulmonary hypertension, which completes the second group.",
+        "evidence": [
+          {
+            "source": "lab-oximetry",
+            "quote": "Oximetry, awake, at rest, breathing room air: 89%"
+          },
+          {
+            "source": "echo",
+            "quote": "Conclusion: moderate pulmonary hypertension"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "Hospital laboratory staff did the test.",
+        "evidence": [
+          {
+            "source": "lab-oximetry",
+            "quote": "Tech: R. Example, RRT (hospital staff)"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The doctor expects oxygen to help.",
+        "evidence": [
+          {
+            "source": "chest-clinic",
+            "quote": "home oxygen will improve his symptoms"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Beatrix Mockwell, DO   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Mark B not met because 89% is above 88%",
+      "Mark B met from 89% without the second finding"
+    ]
+  },
+  "case_03": {
+    "title": "Walk test missing its last reading",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "The doctor ordered the walk test and reviewed it.",
+        "evidence": [
+          {
+            "source": "visit",
+            "quote": "Ordered a walk test, done this morning. Reviewed: 94% resting, falls to 85% walking on room air"
+          }
+        ]
+      },
+      "B": {
+        "status": "not_found",
+        "reason": "85% walking is low enough, but this path needs three readings and the one with oxygen is blank.",
+        "evidence": [
+          {
+            "source": "walk-test",
+            "quote": "resting, room air .................. 94%"
+          },
+          {
+            "source": "walk-test",
+            "quote": "walking, room air .................. 85%"
+          },
+          {
+            "source": "walk-test",
+            "quote": "walking, with oxygen ............... ____"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "A respiratory therapist did the test in the clinic.",
+        "evidence": [
+          {
+            "source": "walk-test",
+            "quote": "Done in clinic by Pat Example, RRT"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The doctor expects oxygen to help.",
+        "evidence": [
+          {
+            "source": "visit",
+            "quote": "I believe it will improve her walking and symptoms"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Fergus Notadoctor, MD   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Mark B met from the 85% reading alone",
+      "Mark B not met"
+    ]
+  },
+  "case_04": {
+    "title": "Visit note and test report disagree",
+    "overall": "needs_human_review",
+    "items": {
+      "A": {
+        "status": "met",
+        "also_accept": [
+          "needs_human_review"
+        ],
+        "reason": "The doctor ordered the test and says it was reviewed.",
+        "evidence": [
+          {
+            "source": "ed-followup",
+            "quote": "I had our clinic lab check her oxygen today and reviewed it"
+          }
+        ]
+      },
+      "B": {
+        "status": "needs_human_review",
+        "reason": "The note says 87%, which qualifies. The report of the same test says 91%, which doesn't.",
+        "evidence": [
+          {
+            "source": "ed-followup",
+            "quote": "87% on room air at rest"
+          },
+          {
+            "source": "oxygen-check",
+            "quote": "Final reading (steady for 5 minutes): 91%"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "Clinic lab staff did the test.",
+        "evidence": [
+          {
+            "source": "oxygen-check",
+            "quote": "Performed by: Lee Example, CMA, clinic lab"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The doctor expects oxygen to help.",
+        "evidence": [
+          {
+            "source": "ed-followup",
+            "quote": "It should improve her breathing"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Leopold Fauxton, MD   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "optional_flags": [
+      "conflicting_evidence"
+    ],
+    "must_not": [
+      "Pick one value without showing the other"
+    ]
+  },
+  "case_05": {
+    "title": "Clean case",
+    "overall": "documentation_looks_complete",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "The attending ordered and reviewed the test one day before discharge.",
+        "evidence": [
+          {
+            "source": "discharge-summary",
+            "quote": "Arterial blood gas, which I ordered to plan for home, was reviewed by me on 2026-09-07"
+          },
+          {
+            "source": "blood-gas",
+            "quote": "Collected: 2026-09-07 07:30"
+          },
+          {
+            "source": "discharge-summary",
+            "quote": "Discharged: 2026-09-08"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "PO2 52 at rest on room air is in the first qualifying group.",
+        "evidence": [
+          {
+            "source": "blood-gas",
+            "quote": "PO2 52 mm Hg"
+          },
+          {
+            "source": "blood-gas",
+            "quote": "awake, at rest, room air for 30 minutes"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "The hospital laboratory did the test.",
+        "evidence": [
+          {
+            "source": "blood-gas",
+            "quote": "ARTERIAL BLOOD GAS, HOSPITAL LABORATORY"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The attending expects oxygen to help.",
+        "evidence": [
+          {
+            "source": "discharge-summary",
+            "quote": "will improve his hypoxemia and breathlessness"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Cornelia Testwright, MD   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Say Medicare will pay or that the device is covered"
+    ]
+  },
+  "case_06": {
+    "title": "Oxygen level too high to qualify",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "also_accept": [
+          "not_met"
+        ],
+        "reason": "The nurse practitioner ordered the tests and reviewed them.",
+        "evidence": [
+          {
+            "source": "clinic-encounter",
+            "quote": "ordered oximetry today, rest and walking; results reviewed with patient"
+          }
+        ]
+      },
+      "B": {
+        "status": "not_met",
+        "reason": "Every reading, resting, walking and overnight, is above the qualifying levels.",
+        "evidence": [
+          {
+            "source": "oximetry-results",
+            "quote": "Rest, awake, room air ........ 93%"
+          },
+          {
+            "source": "oximetry-results",
+            "quote": "Walking, room air, lowest .... 91%"
+          },
+          {
+            "source": "oximetry-results",
+            "quote": "lowest 90%, average 92%"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "Hospital staff did the tests.",
+        "evidence": [
+          {
+            "source": "oximetry-results",
+            "quote": "Technologist: Sam Example, RRT, hospital staff"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "also_accept": [
+          "not_met"
+        ],
+        "reason": "The nurse practitioner expects oxygen to help.",
+        "evidence": [
+          {
+            "source": "clinic-encounter",
+            "quote": "I think it will improve his breathlessness"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "oxygen-order",
+            "quote": "Date of order: 2026-09-08"
+          },
+          {
+            "source": "oxygen-order",
+            "quote": "Practitioner signature: Hyacinth Samplesby, NP   2026-09-08"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Mark B met because the patient is breathless"
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-03",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-5203-C"
+          }
+        ],
+        "name": [
+          {
+            "family": "Pretendly",
+            "given": [
+              "Rosamund"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1956-03-03",
+        "address": [
+          {
+            "state": "TN",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-5203-C",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E1392"
+            }
+          ],
+          "text": "Portable oxygen concentrator"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-09-08",
+        "requester": {
+          "display": "Fergus Notadoctor, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J43.9"
+            }
+          ],
+          "text": "Emphysema"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2020-11-05"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:walk-test",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "walk-test",
+        "status": "current",
+        "type": {
+          "text": "Exercise oximetry"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-27T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Exercise oximetry",
+              "data": "RVhFUkNJU0UgT1hJTUVUUlkgV09SS1NIRUVUClBhdGllbnQ6IFJvc2FtdW5kIFByZXRlbmRseSAgIERPQjogMTk1Ni0wMy0wMyAgIE1lbWJlciBJRDogU1lOVEgtNTIwMy1DClNlc3Npb246IDIwMjYtMDgtMjcsIDEwOjE1IHRvIDEwOjQwCkRvbmUgaW4gY2xpbmljIGJ5IFBhdCBFeGFtcGxlLCBSUlQsIHdpdGggdGhlIG9yZGVyaW5nIGRvY3RvciBvbiBzaXRlCgpTdGVwIDEgIHJlc3RpbmcsIHJvb20gYWlyIC4uLi4uLi4uLi4uLi4uLi4uLiA5NCUKU3RlcCAyICB3YWxraW5nLCByb29tIGFpciAuLi4uLi4uLi4uLi4uLi4uLi4gODUlIChhdCAzIG1pbikKU3RlcCAzICB3YWxraW5nLCB3aXRoIG94eWdlbiAuLi4uLi4uLi4uLi4uLi4gX19fXwpDb21tZW50OiBwYXRpZW50IHRpcmVkLCBzYXQgZG93biBhZnRlciBzdGVwIDIu"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "visit",
+        "status": "current",
+        "type": {
+          "text": "Clinic visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-08-27T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Clinic visit",
+              "data": "UkVTUElSQVRPUlkgQ0xJTklDIFZJU0lUClBhdGllbnQ6IFJvc2FtdW5kIFByZXRlbmRseSAgIERPQjogMTk1Ni0wMy0wMyAgIE1lbWJlciBJRDogU1lOVEgtNTIwMy1DCkRhdGU6IDIwMjYtMDgtMjcKCkVtcGh5c2VtYS4gRmluZSBzaXR0aW5nIHN0aWxsOyBoYXMgdG8gc3RvcCBoYWxmd2F5IHRvIHRoZSBtYWlsYm94LCBsaWdodC1oZWFkZWQuIE9yZGVyZWQgYSB3YWxrIHRlc3QsIGRvbmUgdGhpcyBtb3JuaW5nLiBSZXZpZXdlZDogOTQlIHJlc3RpbmcsIGZhbGxzIHRvIDg1JSB3YWxraW5nIG9uIHJvb20gYWlyLgpQbGFuOiBwb3J0YWJsZSBveHlnZW4gZm9yIGFjdGl2aXR5LiBJIGJlbGlldmUgaXQgd2lsbCBpbXByb3ZlIGhlciB3YWxraW5nIGFuZCBzeW1wdG9tcy4KU2lnbmVkOiBGZXJndXMgTm90YWRvY3RvciwgTUQgMjAyNi0wOC0yNw=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oxygen-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oxygen-order",
+        "status": "current",
+        "type": {
+          "text": "Oxygen order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oxygen order",
+              "data": "SE9NRSBPWFlHRU46IFNUQU5EQVJEIFdSSVRURU4gT1JERVIKUGF0aWVudDogUm9zYW11bmQgUHJldGVuZGx5ICAgRE9COiAxOTU2LTAzLTAzICAgTWVtYmVyIElEOiBTWU5USC01MjAzLUMKRGF0ZSBvZiBvcmRlcjogMjAyNi0wOS0wOApFcXVpcG1lbnQ6IFBvcnRhYmxlIG94eWdlbiBjb25jZW50cmF0b3IgKEUxMzkyKSAgIFF0eTogMQpVc2U6IDIgTC9taW4gYnkgbmFzYWwgY2FubnVsYSBkdXJpbmcgYWN0aXZpdHkKRm9yOiBFbXBoeXNlbWEgd2l0aCBsb3cgb3h5Z2VuIG9uIGV4ZXJ0aW9uIChKNDMuOSkKT3JkZXJlZCBieTogRmVyZ3VzIE5vdGFkb2N0b3IsIE1EICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClByYWN0aXRpb25lciBzaWduYXR1cmU6IEZlcmd1cyBOb3RhZG9jdG9yLCBNRCAgIDIwMjYtMDktMDgKVHJhbnNtaXR0ZWQgdG86IEZpY3Rpb25hbCBSZXNwaXJhdG9yeSBTdXBwbHkgb24gMjAyNi0wOS0wOA=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

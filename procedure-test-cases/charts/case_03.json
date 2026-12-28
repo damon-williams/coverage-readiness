@@ -1,0 +1,199 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-03",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-6303-D"
+          }
+        ],
+        "name": [
+          {
+            "family": "Inventedson",
+            "given": [
+              "Bartholomew"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1962-07-15",
+        "address": [
+          {
+            "state": "NV",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-6303-D",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:ServiceRequest:service-request-1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "service-request-1",
+        "status": "active",
+        "intent": "order",
+        "code": {
+          "text": "Low-dose CT scan of the chest for lung cancer screening"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-10-05",
+        "requester": {
+          "display": "Philippa Samplestone, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "Z87.891"
+            }
+          ],
+          "text": "Former smoker"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2019-04-22"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10"
+            }
+          ],
+          "text": "Hypertension"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2016-10-10"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:sdm-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "sdm-visit",
+        "status": "current",
+        "type": {
+          "text": "Shared decision visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-21T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Shared decision visit",
+              "data": "U0hBUkVEIERFQ0lTSU9OIFZJU0lUOiBMVU5HIFNDUkVFTklORwpQYXRpZW50OiBCYXJ0aG9sb21ldyBJbnZlbnRlZHNvbiAgIERPQjogMTk2Mi0wNy0xNSAgIE1lbWJlciBJRDogU1lOVEgtNjMwMy1EClNlZW4gb24gMjAyNi0wOS0yMQoKNjQteWVhci1vbGQgbWFuLiBIYXMgbm90IGhhZCBhIHNjcmVlbmluZyBDVCBiZWZvcmUuClNNT0tJTkc6IDEuNSBwYWNrcyBkYWlseSBmb3IgMzAgeWVhcnMgPSA0NSBwYWNrLXllYXJzLiBTdG9wcGVkIE1hcmNoIDIwMTkgYW5kIGhhcyBub3Qgc21va2VkIHNpbmNlLgpTWU1QVE9NUzogbm9uZS4gTm8gY291Z2gsIGJsb29keSBzcHV0dW0sIHdlaWdodCBsb3NzLCBob2Fyc2VuZXNzIG9yIGNoZXN0IHBhaW4uCkVMSUdJQklMSVRZOiBhZ2UsIHNtb2tpbmcgaGlzdG9yeSwgcXVpdCBkYXRlIGFuZCBsYWNrIG9mIHN5bXB0b21zIGFsbCByZXZpZXdlZDsgaGUgcXVhbGlmaWVzLgpERUNJU0lPTjogd29ya2VkIHRocm91Z2ggYW4gb25saW5lIGRlY2lzaW9uIGFpZCBzaWRlIGJ5IHNpZGUuIFRhbGtlZCBvdmVyIGVhcmx5IGRldGVjdGlvbiwgZmFsc2UgcG9zaXRpdmVzLCBleHRyYSB0ZXN0aW5nIGFuZCByYWRpYXRpb24uIEhlIGRlY2lkZWQgdG8gaGF2ZSB0aGUgc2Nhbi4KQ09VTlNFTElORzogbmVlZHMgYSBzY2FuIGV2ZXJ5IHllYXIgdG8gZ2V0IHRoZSBiZW5lZml0LiBCbG9vZCBwcmVzc3VyZSBpcyBjb250cm9sbGVkIGFuZCB3b3VsZCBub3QgbGltaXQgc3VyZ2VyeTsgaGUgaXMgYWJsZSBhbmQgd2lsbGluZyB0byBoYXZlIHdvcmstdXAgYW5kIHRyZWF0bWVudC4gUmV2aWV3ZWQgaG93IHRvIHN0YXkgb2ZmIGNpZ2FyZXR0ZXMuClNpZ25lZCwgUGhpbGlwcGEgU2FtcGxlc3RvbmUsIE1ELCAyMDI2LTA5LTIx"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:imaging-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "imaging-order",
+        "status": "current",
+        "type": {
+          "text": "Imaging order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-05T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Imaging order",
+              "data": "T1VUUEFUSUVOVCBJTUFHSU5HIE9SREVSClBhdGllbnQ6IEJhcnRob2xvbWV3IEludmVudGVkc29uICAgRE9COiAxOTYyLTA3LTE1ICAgTWVtYmVyIElEOiBTWU5USC02MzAzLUQKT3JkZXJlZDogMjAyNi0xMC0wNQpFeGFtOiBMb3ctZG9zZSBDVCBzY2FuIG9mIHRoZSBjaGVzdCBmb3IgbHVuZyBjYW5jZXIgc2NyZWVuaW5nClNjcmVlbmluZyB0eXBlOiBmaXJzdCAoYmFzZWxpbmUpIHNjcmVlbmluZwpSZWFzb246IEx1bmcgY2FuY2VyIHNjcmVlbmluZywgZm9ybWVyIHNtb2tlcgpPcmRlcmluZyBwcmFjdGl0aW9uZXI6IFBoaWxpcHBhIFNhbXBsZXN0b25lLCBNRCAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpTaWduZWQ6IFBoaWxpcHBhIFNhbXBsZXN0b25lLCBNRCwgMjAyNi0xMC0wNQpUbzogQW55dG93biBJbWFnaW5nIENlbnRlciAoZmljdGlvbmFsKQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

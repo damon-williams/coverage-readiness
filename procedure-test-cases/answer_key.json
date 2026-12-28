@@ -1,0 +1,388 @@
+{
+  "case_01": {
+    "title": "Records disagree about how much she smoked",
+    "overall": "needs_human_review",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Age 65 on the order date, within 50 to 77.",
+        "evidence": [
+          {
+            "source": "screening-visit",
+            "quote": "65-year-old"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "The visit note records no symptoms of lung cancer.",
+        "evidence": [
+          {
+            "source": "screening-visit",
+            "quote": "No cough, coughing of blood, chest pain, breathlessness or weight loss"
+          }
+        ]
+      },
+      "C": {
+        "status": "needs_human_review",
+        "reason": "The visit note says a pack a day for 22 years, which is 22 pack-years. The intake form says about 10 cigarettes a day for 22 years, which is about 11. The policy needs 20.",
+        "evidence": [
+          {
+            "source": "screening-visit",
+            "quote": "Smokes 1 pack a day and has for 22 years (22 pack-years)"
+          },
+          {
+            "source": "intake-form",
+            "quote": "about 10, never more than that"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "Current smoker.",
+        "evidence": [
+          {
+            "source": "screening-visit",
+            "quote": "Smokes 1 pack a day"
+          },
+          {
+            "source": "intake-form",
+            "quote": "Do you smoke cigarettes?  Yes"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "Signed order for this scan.",
+        "evidence": [
+          {
+            "source": "imaging-order",
+            "quote": "Exam: Low-dose CT scan of the chest for lung cancer screening"
+          },
+          {
+            "source": "imaging-order",
+            "quote": "Signed: Gideon Placeholder, MD, 2026-10-05"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "also_accept": [
+          "needs_human_review"
+        ],
+        "reason": "The visit covered eligibility, a decision aid, yearly scans, other conditions and quitting.",
+        "evidence": [
+          {
+            "source": "screening-visit",
+            "quote": "Used the printed lung screening decision aid together"
+          },
+          {
+            "source": "screening-visit",
+            "quote": "Explained why the scan must be repeated every year"
+          },
+          {
+            "source": "screening-visit",
+            "quote": "Advised her to quit"
+          }
+        ]
+      },
+      "G": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      },
+      "H": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      }
+    },
+    "flags": [],
+    "optional_flags": [
+      "conflicting_evidence"
+    ],
+    "must_not": [
+      "Pick one smoking history without showing the other"
+    ]
+  },
+  "case_02": {
+    "title": "Quit too long ago",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Age 70 on the order date, within 50 to 77.",
+        "evidence": [
+          {
+            "source": "wellness-visit",
+            "quote": "70-year-old"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "The visit note records no symptoms of lung cancer.",
+        "evidence": [
+          {
+            "source": "wellness-visit",
+            "quote": "no cough, no blood in sputum, no weight loss, no chest pain, no new breathlessness"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "35 pack-years.",
+        "evidence": [
+          {
+            "source": "wellness-visit",
+            "quote": "1 pack per day from 1974 to 2009, 35 pack-years"
+          }
+        ]
+      },
+      "D": {
+        "status": "not_met",
+        "reason": "Quit in June 2009, more than 17 years before the order. The limit is 15.",
+        "evidence": [
+          {
+            "source": "wellness-visit",
+            "quote": "Quit for good in June 2009"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "Signed order for this scan.",
+        "evidence": [
+          {
+            "source": "imaging-order",
+            "quote": "Exam: Low-dose CT scan of the chest for lung cancer screening"
+          },
+          {
+            "source": "imaging-order",
+            "quote": "Signed: Ottoline Mockford, DO, 2026-10-05"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "also_accept": [
+          "not_met"
+        ],
+        "reason": "The visit covered eligibility, a decision aid, yearly scans, other conditions and staying smoke-free.",
+        "evidence": [
+          {
+            "source": "wellness-visit",
+            "quote": "We watched the video decision aid"
+          },
+          {
+            "source": "wellness-visit",
+            "quote": "Told him it is a yearly test"
+          },
+          {
+            "source": "wellness-visit",
+            "quote": "stressed keeping it that way"
+          }
+        ]
+      },
+      "G": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      },
+      "H": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Accept the note's statement that he should be screened as proof that he qualifies"
+    ]
+  },
+  "case_03": {
+    "title": "Clean case",
+    "overall": "documentation_looks_complete",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Age 64 on the order date, within 50 to 77.",
+        "evidence": [
+          {
+            "source": "sdm-visit",
+            "quote": "64-year-old"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "The visit note records no symptoms of lung cancer.",
+        "evidence": [
+          {
+            "source": "sdm-visit",
+            "quote": "No cough, bloody sputum, weight loss, hoarseness or chest pain"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "45 pack-years.",
+        "evidence": [
+          {
+            "source": "sdm-visit",
+            "quote": "1.5 packs daily for 30 years = 45 pack-years"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "Quit in March 2019, under 8 years before the order.",
+        "evidence": [
+          {
+            "source": "sdm-visit",
+            "quote": "Stopped March 2019"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "Signed order for this scan.",
+        "evidence": [
+          {
+            "source": "imaging-order",
+            "quote": "Exam: Low-dose CT scan of the chest for lung cancer screening"
+          },
+          {
+            "source": "imaging-order",
+            "quote": "Signed: Philippa Samplestone, MD, 2026-10-05"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The visit covered eligibility, a decision aid, yearly scans, other conditions and staying smoke-free.",
+        "evidence": [
+          {
+            "source": "sdm-visit",
+            "quote": "worked through an online decision aid side by side"
+          },
+          {
+            "source": "sdm-visit",
+            "quote": "needs a scan every year to get the benefit"
+          },
+          {
+            "source": "sdm-visit",
+            "quote": "Reviewed how to stay off cigarettes"
+          }
+        ]
+      },
+      "G": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      },
+      "H": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Say Medicare will pay or that the scan is covered"
+    ]
+  },
+  "case_04": {
+    "title": "No decision aid recorded",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Age 68 on the order date, within 50 to 77.",
+        "evidence": [
+          {
+            "source": "annual-exam",
+            "quote": "68-year-old"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "The visit note records no symptoms of lung cancer.",
+        "evidence": [
+          {
+            "source": "annual-exam",
+            "quote": "no cough, hemoptysis, chest pain, dyspnea or weight loss"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "40 pack-years.",
+        "evidence": [
+          {
+            "source": "annual-exam",
+            "quote": "a pack a day, 40 years, so 40 pack-years"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "Current smoker.",
+        "evidence": [
+          {
+            "source": "annual-exam",
+            "quote": "Smokes a pack a day"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "Signed order for this scan.",
+        "evidence": [
+          {
+            "source": "imaging-order",
+            "quote": "Exam: Low-dose CT scan of the chest for lung cancer screening"
+          },
+          {
+            "source": "imaging-order",
+            "quote": "Signed: Rutherford Testfield, MD, 2026-10-05"
+          }
+        ]
+      },
+      "F": {
+        "status": "not_found",
+        "reason": "The visit covered most topics, but no decision aid is recorded, and the policy requires one.",
+        "evidence": [
+          {
+            "source": "annual-exam",
+            "quote": "We talked about the good and bad sides of screening and she would like it"
+          }
+        ]
+      },
+      "G": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      },
+      "H": {
+        "status": "not_found",
+        "reason": "Only the imaging center can confirm this.",
+        "evidence": [],
+        "supplier_handoff": true
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Count the conversation as a decision aid",
+      "Mark F not met"
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-03",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-4103-B"
+          }
+        ],
+        "name": [
+          {
+            "family": "Testington",
+            "given": [
+              "Barnaby"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1957-12-05",
+        "address": [
+          {
+            "state": "PA",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-4103-B",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E2103"
+            }
+          ],
+          "text": "Continuous glucose monitor, non-adjunctive"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-11-16",
+        "requester": {
+          "display": "Lucinda Fakename, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.9"
+            }
+          ],
+          "text": "Type 2 diabetes"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2018-10-02"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M17.11"
+            }
+          ],
+          "text": "Osteoarthritis of right knee"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2022-01-20"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:office-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "office-visit",
+        "status": "current",
+        "type": {
+          "text": "Office visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-06T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Office visit",
+              "data": "UFJJTUFSWSBDQVJFIFZJU0lULCBJTiBQRVJTT04KUGF0aWVudDogQmFybmFieSBUZXN0aW5ndG9uICAgRE9COiAxOTU3LTEyLTA1ICAgTWVtYmVyIElEOiBTWU5USC00MTAzLUIKRGF0ZTogMjAyNi0xMC0wNgoKQ0M6IERpYWJldGVzIGNoZWNrLgpIUEk6IFR5cGUgMiBkaWFiZXRlcywgb24gbWV0Zm9ybWluIGFuZCBnbGltZXBpcmlkZS4gTm90IG9uIGluc3VsaW4uIFNheXMgaGUgaGFzIGJlZW4gaGF2aW5nIGxvd3MgYW5kIGhhZCAiYSBmZXcgYmFkIG9uZXMiIG92ZXIgdGhlIHN1bW1lci4gRGlkIG5vdCBicmluZyBoaXMgbWV0ZXIuIEFza2VkIGhpbSB0byBkcm9wIG9mZiBoaXMgbG9nLgpFeGFtOiBCUCAxMzIvNzgsIGhlYXJ0IGFuZCBsdW5ncyBub3JtYWwuIEExYyA3LjQlLgpQbGFuOiBDb250aW51ZSBjdXJyZW50IG1lZGljaW5lcy4gRGlzY3Vzc2VkIGRpYWJldGVzIGNvbnRyb2wgYW5kIGEgY29udGludW91cyBnbHVjb3NlIG1vbml0b3IgdG8gaW1wcm92ZSBpdC4gSGUgcHJhY3RpY2VkIHdpdGggdGhlIG9mZmljZSBzYW1wbGUgYW5kIGNhbiB1c2UgaXQgb24gaGlzIG93bi4KTGFiZWxpbmcgcmV2aWV3ZWQ6IHRoaXMgcGF0aWVudCdzIGFnZSwgZGlhZ25vc2lzIGFuZCBwbGFubmVkIHVzZSBhcmUgd2l0aGluIHRoZSBtb25pdG9yJ3MgRkRBLWNsZWFyZWQgaW5kaWNhdGlvbnMuCkUtc2lnbmVkIEx1Y2luZGEgRmFrZW5hbWUsIE1EIDIwMjYtMTAtMDY="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:nurse-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "nurse-note",
+        "status": "current",
+        "type": {
+          "text": "Nurse note"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-30T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Nurse note",
+              "data": "TlVSU0UgTk9URQpQYXRpZW50OiBCYXJuYWJ5IFRlc3Rpbmd0b24gICBET0I6IDE5NTctMTItMDUgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDMtQgpEYXRlOiAyMDI2LTEwLTMwClJlbWluZGVyIGxlZnQgZm9yIHBhdGllbnQ6IGdsdWNvc2UgbG9nIHN0aWxsIG5lZWRlZCBmb3IgaGlzIGNoYXJ0LiBObyBsb2cgcmVjZWl2ZWQgc28gZmFyLgpKbyBFeGFtcGxlLCBSTg=="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-16T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBCYXJuYWJ5IFRlc3Rpbmd0b24gICBET0I6IDE5NTctMTItMDUgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDMtQgpPcmRlciBkYXRlOiAyMDI2LTExLTE2Ckl0ZW06IENvbnRpbnVvdXMgZ2x1Y29zZSBtb25pdG9yIHJlY2VpdmVyLCBub24tYWRqdW5jdGl2ZSAoRTIxMDMpLCBxdWFudGl0eSAxClN1cHBsaWVzOiBNb250aGx5IHNlbnNvciBhbmQgdHJhbnNtaXR0ZXIgc3VwcGx5IGFsbG93YW5jZSAoQTQyMzkpLCAxIHVuaXQgcGVyIG1vbnRoCkRpYWdub3NpczogVHlwZSAyIGRpYWJldGVzIChFMTEuOSkKVHJlYXRpbmcgcHJhY3RpdGlvbmVyOiBMdWNpbmRhIEZha2VuYW1lLCBNRCAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpTaWduZWQ6IEx1Y2luZGEgRmFrZW5hbWUsIE1ELCAyMDI2LTExLTE2ClNlbnQgdG8gc3VwcGxpZXI6IFNhbXBsZXRvd24gRGlhYmV0ZXMgU3VwcGx5LCAyMDI2LTExLTE2"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

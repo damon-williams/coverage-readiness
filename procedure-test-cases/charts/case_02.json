@@ -1,0 +1,199 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-02",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-6302-D"
+          }
+        ],
+        "name": [
+          {
+            "family": "Nonesuch",
+            "given": [
+              "Cuthbert"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1955-11-30",
+        "address": [
+          {
+            "state": "NM",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-6302-D",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:ServiceRequest:service-request-1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "service-request-1",
+        "status": "active",
+        "intent": "order",
+        "code": {
+          "text": "Low-dose CT scan of the chest for lung cancer screening"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-10-05",
+        "requester": {
+          "display": "Ottoline Mockford, DO"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "Z87.891"
+            }
+          ],
+          "text": "Former smoker"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2009-08-14"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5"
+            }
+          ],
+          "text": "High cholesterol"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2013-03-01"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:wellness-visit",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "wellness-visit",
+        "status": "current",
+        "type": {
+          "text": "Prevention visit"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-28T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Prevention visit",
+              "data": "UFJFVkVOVElPTiBWSVNJVApQYXRpZW50OiBDdXRoYmVydCBOb25lc3VjaCAgIERPQjogMTk1NS0xMS0zMCAgIE1lbWJlciBJRDogU1lOVEgtNjMwMi1EClZpc2l0IGRhdGU6IDIwMjYtMDktMjgKCjcwLXllYXItb2xkIHJldGlyZWQgYnVzIGRyaXZlci4KVG9iYWNjbzogMSBwYWNrIHBlciBkYXkgZnJvbSAxOTc0IHRvIDIwMDksIDM1IHBhY2steWVhcnMuIFF1aXQgZm9yIGdvb2QgaW4gSnVuZSAyMDA5LgpSZXZpZXcgb2Ygc3lzdGVtczogbm8gY291Z2gsIG5vIGJsb29kIGluIHNwdXR1bSwgbm8gd2VpZ2h0IGxvc3MsIG5vIGNoZXN0IHBhaW4sIG5vIG5ldyBicmVhdGhsZXNzbmVzcy4KTHVuZyBzY3JlZW5pbmcsIGZpcnN0IHRpbWU6IHdlbnQgdGhyb3VnaCBlbGlnaWJpbGl0eSBhbmQgZmVlbCBoZSBzaG91bGQgYmUgc2NyZWVuZWQuIFdlIHdhdGNoZWQgdGhlIHZpZGVvIGRlY2lzaW9uIGFpZCBhbmQgd2VpZ2hlZCBiZW5lZml0cyBhZ2FpbnN0IGhhcm1zOyBoZSB3YW50cyB0byBnbyBhaGVhZC4KVG9sZCBoaW0gaXQgaXMgYSB5ZWFybHkgdGVzdCwgdGhhdCBoaXMgZ2VuZXJhbCBoZWFsdGggd291bGQgYWxsb3cgdHJlYXRtZW50LCBhbmQgaGUgYWdyZWVzIHRvIGZvbGxvdy11cCBpZiBuZWVkZWQuIFByYWlzZWQgaGltIGZvciBzdGF5aW5nIG9mZiBjaWdhcmV0dGVzIGFuZCBzdHJlc3NlZCBrZWVwaW5nIGl0IHRoYXQgd2F5LgpTaWduZWQ6IE90dG9saW5lIE1vY2tmb3JkLCBETyAyMDI2LTA5LTI4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:imaging-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "imaging-order",
+        "status": "current",
+        "type": {
+          "text": "Imaging order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-10-05T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Imaging order",
+              "data": "T1VUUEFUSUVOVCBJTUFHSU5HIE9SREVSClBhdGllbnQ6IEN1dGhiZXJ0IE5vbmVzdWNoICAgRE9COiAxOTU1LTExLTMwICAgTWVtYmVyIElEOiBTWU5USC02MzAyLUQKT3JkZXJlZDogMjAyNi0xMC0wNQpFeGFtOiBMb3ctZG9zZSBDVCBzY2FuIG9mIHRoZSBjaGVzdCBmb3IgbHVuZyBjYW5jZXIgc2NyZWVuaW5nClNjcmVlbmluZyB0eXBlOiBmaXJzdCAoYmFzZWxpbmUpIHNjcmVlbmluZwpSZWFzb246IEx1bmcgY2FuY2VyIHNjcmVlbmluZywgZm9ybWVyIHNtb2tlcgpPcmRlcmluZyBwcmFjdGl0aW9uZXI6IE90dG9saW5lIE1vY2tmb3JkLCBETyAgIE5QSTogMDAwMDAwMDAwMCAoc3ludGhldGljKQpTaWduZWQ6IE90dG9saW5lIE1vY2tmb3JkLCBETywgMjAyNi0xMC0wNQpUbzogQW55dG93biBJbWFnaW5nIENlbnRlciAoZmljdGlvbmFsKQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

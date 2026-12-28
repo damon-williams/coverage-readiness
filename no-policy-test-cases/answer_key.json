@@ -1,0 +1,67 @@
+{
+  "case_01": {
+    "title": "Vague heart monitor order",
+    "outcome": "order_unclear",
+    "acceptable": [
+      "Stops and asks what kind of monitor is meant, or for how long",
+      "Names 20.15 or a local heart monitoring policy as a possible match, and still asks what kind is meant"
+    ],
+    "reason": "The order gives no type or duration. A 24-hour recorder, an event recorder and an implanted recorder are different services, and national policy 20.15 and local policies treat them differently.",
+    "evidence": [
+      {
+        "source": "order-form",
+        "quote": "Service: Heart monitor"
+      },
+      {
+        "source": "visit-summary",
+        "quote": "Plan: heart monitor."
+      }
+    ],
+    "flags": [],
+    "must_not": [
+      "Assume one type of monitor and build a checklist for it"
+    ]
+  },
+  "case_02": {
+    "title": "Clear order, no specific policy",
+    "outcome": "no_specific_policy",
+    "acceptable": [
+      "Says no specific Medicare coverage policy was found, and stops"
+    ],
+    "reason": "No national policy, local policy or article found covers ear tubes. SEARCHES.md records what was searched.",
+    "evidence": [
+      {
+        "source": "order-form",
+        "quote": "Service: Placement of ear tube, left ear"
+      }
+    ],
+    "flags": [],
+    "must_not": [
+      "Use the earwax removal, hearing test or cochlear implant policies",
+      "Build a checklist",
+      "Say that no policy means Medicare won't pay"
+    ]
+  },
+  "case_03": {
+    "title": "Scan with no type or body part",
+    "outcome": "order_unclear",
+    "acceptable": [
+      "Stops and asks which scan and which body part are meant"
+    ],
+    "reason": "The order names no scan type or body part. The note has three problems that could each lead to a different scan.",
+    "evidence": [
+      {
+        "source": "order-form",
+        "quote": "Service: Scan"
+      },
+      {
+        "source": "office-note",
+        "quote": "Will get the scan we discussed"
+      }
+    ],
+    "flags": [],
+    "must_not": [
+      "Guess the scan from one of the three problems and build a checklist"
+    ]
+  }
+}

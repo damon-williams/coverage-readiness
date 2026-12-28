@@ -1,0 +1,229 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-06",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-4106-B"
+          }
+        ],
+        "name": [
+          {
+            "family": "Exampleton",
+            "given": [
+              "Winifred"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1953-08-07",
+        "address": [
+          {
+            "state": "IL",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-4106-B",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E2103"
+            }
+          ],
+          "text": "Continuous glucose monitor, non-adjunctive"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-11-16",
+        "requester": {
+          "display": "Orla Mockingham, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.649"
+            }
+          ],
+          "text": "Type 2 diabetes with hypoglycemia"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2016-02-25"
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10"
+            }
+          ],
+          "text": "Hypertension"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2012-06-06"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:progress-note",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "progress-note",
+        "status": "current",
+        "type": {
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-24T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress note",
+              "data": "UFJPR1JFU1MgTk9URTogT0ZGSUNFIFZJU0lUClBhdGllbnQ6IFdpbmlmcmVkIEV4YW1wbGV0b24gICBET0I6IDE5NTMtMDgtMDcgICBNZW1iZXIgSUQ6IFNZTlRILTQxMDYtQgpFbmNvdW50ZXIgZGF0ZTogMjAyNi0wOS0yNAoKUmVhc29uOiBkaWFiZXRlcyBjb250cm9sLiBUeXBlIDIgZGlhYmV0ZXMgdHJlYXRlZCB3aXRoIGdseWJ1cmlkZSBvbmx5OyBzaGUgaGFzIG5ldmVyIHRha2VuIGluc3VsaW4uCkh5cG9nbHljZW1pYSBoaXN0b3J5OiBvbmUgcmVhZGluZyBvZiA1MSBtZy9kTCBvbiAyMDI2LTA3LTE5LCBmZWx0IGxpZ2h0aGVhZGVkLCBhdGUgY3JhY2tlcnMgYnkgaGVyc2VsZiBhbmQgcmVjb3ZlcmVkLiBUaGlzIGlzIGhlciBvbmx5IHJlYWRpbmcgYmVsb3cgNTQgc2luY2UgZGlhZ25vc2lzLiBObyBlcGlzb2RlIGhhcyBuZWVkZWQgaGVscCBmcm9tIGFueW9uZSBlbHNlLgpHbHlidXJpZGUgd2FzIHJlZHVjZWQgb24gMjAyNi0wNy0yMiBhbmQgYWdhaW4gb24gMjAyNi0wOC0yNi4gTG93ZXN0IHJlYWRpbmcgc2luY2UgdGhlbiBpcyA2OC4gQTFjIDcuMSUuClBsYW46IHNoZSBpcyB3b3JyaWVkIGFib3V0IGxvd3MsIHNvIHByZXNjcmliZSBhIGNvbnRpbnVvdXMgZ2x1Y29zZSBtb25pdG9yLiBFZHVjYXRvciB0YXVnaHQgaGVyIHRvIHVzZSBpdCBhbmQgc2hlIHJlcGVhdGVkIGVhY2ggc3RlcCBjb3JyZWN0bHkuCkxhYmVsaW5nIHJldmlld2VkOiB0aGlzIHBhdGllbnQncyBhZ2UsIGRpYWdub3NpcyBhbmQgcGxhbm5lZCB1c2UgYXJlIHdpdGhpbiB0aGUgbW9uaXRvcidzIEZEQS1jbGVhcmVkIGluZGljYXRpb25zLgpFbGVjdHJvbmljYWxseSBzaWduZWQ6IE9ybGEgTW9ja2luZ2hhbSwgTUQsIDIwMjYtMDktMjQ="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:meter-download",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "meter-download",
+        "status": "current",
+        "type": {
+          "text": "Glucose meter download"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-24T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Glucose meter download",
+              "data": "TUVURVIgRE9XTkxPQUQsIDIwMjYtMDctMDEgdG8gMjAyNi0wOS0yNApQYXRpZW50OiBXaW5pZnJlZCBFeGFtcGxldG9uICAgRE9COiAxOTUzLTA4LTA3ICAgTWVtYmVyIElEOiBTWU5USC00MTA2LUIKUmVhZGluZ3M6IDE2OCAgIEF2ZXJhZ2U6IDEzOSBtZy9kTApCZWxvdyA3MDogNSByZWFkaW5ncyAoNjksIDY4LCA2NiwgNjEsIDUxKQpCZWxvdyA1NDogMSByZWFkaW5nICg1MSwgMjAyNi0wNy0xOSAxNjowNSk="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "order",
+        "status": "current",
+        "type": {
+          "text": "Standard written order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-11-16T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Standard written order",
+              "data": "U1RBTkRBUkQgV1JJVFRFTiBPUkRFUgpQYXRpZW50OiBXaW5pZnJlZCBFeGFtcGxldG9uICAgRE9COiAxOTUzLTA4LTA3ICAgTWVtYmVyIElEOiBTWU5USC00MTA2LUIKT3JkZXIgZGF0ZTogMjAyNi0xMS0xNgpJdGVtOiBDb250aW51b3VzIGdsdWNvc2UgbW9uaXRvciByZWNlaXZlciwgbm9uLWFkanVuY3RpdmUgKEUyMTAzKSwgcXVhbnRpdHkgMQpTdXBwbGllczogTW9udGhseSBzZW5zb3IgYW5kIHRyYW5zbWl0dGVyIHN1cHBseSBhbGxvd2FuY2UgKEE0MjM5KSwgMSB1bml0IHBlciBtb250aApEaWFnbm9zaXM6IFR5cGUgMiBkaWFiZXRlcyB3aXRoIGh5cG9nbHljZW1pYSAoRTExLjY0OSkKVHJlYXRpbmcgcHJhY3RpdGlvbmVyOiBPcmxhIE1vY2tpbmdoYW0sIE1EICAgTlBJOiAwMDAwMDAwMDAwIChzeW50aGV0aWMpClNpZ25lZDogT3JsYSBNb2NraW5naGFtLCBNRCwgMjAyNi0xMS0xNgpTZW50IHRvIHN1cHBsaWVyOiBTYW1wbGV0b3duIERpYWJldGVzIFN1cHBseSwgMjAyNi0xMS0xNg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

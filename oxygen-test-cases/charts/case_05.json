@@ -1,0 +1,191 @@
+{
+  "resourceType": "Bundle",
+  "id": "case-05",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:example:Patient:patient-1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-1",
+        "identifier": [
+          {
+            "system": "urn:example:member-id",
+            "value": "SYNTH-5205-C"
+          }
+        ],
+        "name": [
+          {
+            "family": "Imaginary",
+            "given": [
+              "Percival"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1950-12-17",
+        "address": [
+          {
+            "state": "SC",
+            "country": "US"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:Coverage:coverage-1",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "coverage-1",
+        "status": "active",
+        "beneficiary": {
+          "reference": "Patient/patient-1"
+        },
+        "type": {
+          "text": "Original Medicare Part B"
+        },
+        "subscriberId": "SYNTH-5205-C",
+        "payor": [
+          {
+            "display": "Medicare"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DeviceRequest:device-request-1",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "device-request-1",
+        "status": "active",
+        "intent": "order",
+        "codeCodeableConcept": {
+          "coding": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.285",
+              "code": "E1390"
+            }
+          ],
+          "text": "Oxygen concentrator, home, stationary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "authoredOn": "2026-09-08",
+        "requester": {
+          "display": "Cornelia Testwright, MD"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:example:Condition:condition-1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J44.1"
+            }
+          ],
+          "text": "COPD with acute exacerbation"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "recordedDate": "2026-09-03"
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:discharge-summary",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "discharge-summary",
+        "status": "current",
+        "type": {
+          "text": "Hospital discharge summary"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Hospital discharge summary",
+              "data": "RElTQ0hBUkdFIFNVTU1BUlksIFNBTVBMRVRPV04gSE9TUElUQUwKUGF0aWVudDogUGVyY2l2YWwgSW1hZ2luYXJ5ICAgRE9COiAxOTUwLTEyLTE3ICAgTWVtYmVyIElEOiBTWU5USC01MjA1LUMKQWRtaXR0ZWQ6IDIwMjYtMDktMDMgICBEaXNjaGFyZ2VkOiAyMDI2LTA5LTA4CgpDb3Vyc2U6IENPUEQgZXhhY2VyYmF0aW9uIHRyZWF0ZWQgd2l0aCBzdGVyb2lkcywgYW50aWJpb3RpY3MgYW5kIG5lYnVsaXplcnMuIFdlYW5lZCB0byAyIEwvbWluIGJ1dCByZW1haW5lZCBoeXBveGVtaWMgYW5kIGJyZWF0aGxlc3Mgb2ZmIG94eWdlbi4KQXJ0ZXJpYWwgYmxvb2QgZ2FzLCB3aGljaCBJIG9yZGVyZWQgdG8gcGxhbiBmb3IgaG9tZSwgd2FzIHJldmlld2VkIGJ5IG1lIG9uIDIwMjYtMDktMDc6IFBPMiA1MiBvbiByb29tIGFpci4KRGlzcG9zaXRpb246IGhvbWUgd2l0aCBveHlnZW4sIHdoaWNoIHdpbGwgaW1wcm92ZSBoaXMgaHlwb3hlbWlhIGFuZCBicmVhdGhsZXNzbmVzcy4KQXR0ZW5kaW5nOiBDb3JuZWxpYSBUZXN0d3JpZ2h0LCBNRCwgc2lnbmVkIDIwMjYtMDktMDg="
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:blood-gas",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "blood-gas",
+        "status": "current",
+        "type": {
+          "text": "Arterial blood gas"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-07T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Arterial blood gas",
+              "data": "QVJURVJJQUwgQkxPT0QgR0FTLCBIT1NQSVRBTCBMQUJPUkFUT1JZClBhdGllbnQ6IFBlcmNpdmFsIEltYWdpbmFyeSAgIERPQjogMTk1MC0xMi0xNyAgIE1lbWJlciBJRDogU1lOVEgtNTIwNS1DCkNvbGxlY3RlZDogMjAyNi0wOS0wNyAwNzozMApPcmRlcmVkIGJ5OiBDb3JuZWxpYSBUZXN0d3JpZ2h0LCBNRApQYXRpZW50IHN0YXRlOiBhd2FrZSwgYXQgcmVzdCwgcm9vbSBhaXIgZm9yIDMwIG1pbnV0ZXMKcEggNy4zOCAgIFBDTzIgNDcgbW0gSGcgICBQTzIgNTIgbW0gSGcgICBPMiBzYXR1cmF0aW9uIDg2JQpWZXJpZmllZCBieSBob3NwaXRhbCBsYWJvcmF0b3J5IHN0YWZm"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:example:DocumentReference:oxygen-order",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "oxygen-order",
+        "status": "current",
+        "type": {
+          "text": "Oxygen order"
+        },
+        "subject": {
+          "reference": "Patient/patient-1"
+        },
+        "date": "2026-09-08T12:00:00Z",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oxygen order",
+              "data": "SE9NRSBPWFlHRU46IFNUQU5EQVJEIFdSSVRURU4gT1JERVIKUGF0aWVudDogUGVyY2l2YWwgSW1hZ2luYXJ5ICAgRE9COiAxOTUwLTEyLTE3ICAgTWVtYmVyIElEOiBTWU5USC01MjA1LUMKRGF0ZSBvZiBvcmRlcjogMjAyNi0wOS0wOApFcXVpcG1lbnQ6IE94eWdlbiBjb25jZW50cmF0b3IsIGhvbWUsIHN0YXRpb25hcnkgKEUxMzkwKSAgIFF0eTogMQpVc2U6IDIgTC9taW4gYnkgbmFzYWwgY2FubnVsYSwgY29udGludW91cwpGb3I6IENPUEQgd2l0aCBsb3cgb3h5Z2VuIChKNDQuMSkKT3JkZXJlZCBieTogQ29ybmVsaWEgVGVzdHdyaWdodCwgTUQgICBOUEk6IDAwMDAwMDAwMDAgKHN5bnRoZXRpYykKUHJhY3RpdGlvbmVyIHNpZ25hdHVyZTogQ29ybmVsaWEgVGVzdHdyaWdodCwgTUQgICAyMDI2LTA5LTA4ClRyYW5zbWl0dGVkIHRvOiBGaWN0aW9uYWwgUmVzcGlyYXRvcnkgU3VwcGx5IG9uIDIwMjYtMDktMDg="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

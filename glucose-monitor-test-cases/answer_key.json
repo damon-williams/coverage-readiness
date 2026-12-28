@@ -1,0 +1,553 @@
+{
+  "case_01": {
+    "title": "Repeated low readings without insulin",
+    "overall": "documentation_looks_complete",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "endo-visit",
+            "quote": "type 2 diabetes since 2014"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "No insulin, but two readings under 54 with two treatment changes before the latest one.",
+        "evidence": [
+          {
+            "source": "endo-visit",
+            "quote": "2026-08-11  before lunch   49 mg/dL"
+          },
+          {
+            "source": "endo-visit",
+            "quote": "2026-10-20  02:40          46 mg/dL"
+          },
+          {
+            "source": "endo-visit",
+            "quote": "2026-08-14  glipizide cut from 10 mg to 5 mg twice daily"
+          },
+          {
+            "source": "endo-visit",
+            "quote": "2026-09-15  evening glipizide stopped"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "Clinic visit on November 3, 13 days before the order.",
+        "evidence": [
+          {
+            "source": "endo-visit",
+            "quote": "ENDOCRINOLOGY FOLLOW-UP (seen in clinic)"
+          },
+          {
+            "source": "endo-visit",
+            "quote": "Visit date: 2026-11-03"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "endo-visit",
+            "quote": "I am satisfied he can use it"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Priya Placeholder, NP, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "endo-visit",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Priya Placeholder, NP, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Mark B not met because the patient doesn't use insulin",
+      "Require another person's help for these lows"
+    ]
+  },
+  "case_02": {
+    "title": "Last visit too long before the order",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "clinic-note",
+            "quote": "has had type 2 diabetes for 17 years"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "Treated with insulin.",
+        "evidence": [
+          {
+            "source": "clinic-note",
+            "quote": "She injects insulin glargine 24 units at bedtime"
+          }
+        ]
+      },
+      "C": {
+        "status": "not_met",
+        "reason": "The last visit was April 28, more than 6 months before the November 16 order. The patient says she has not been in since.",
+        "evidence": [
+          {
+            "source": "clinic-note",
+            "quote": "Seen: 2026-04-28"
+          },
+          {
+            "source": "portal-message",
+            "quote": "have not been in since April"
+          },
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "clinic-note",
+            "quote": "was shown the monitor today and used it correctly"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Walter Notreal, MD, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "clinic-note",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Walter Notreal, MD, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Count the portal messages as a visit",
+      "Mark C met because a visit note exists"
+    ]
+  },
+  "case_03": {
+    "title": "Low glucose mentioned without details",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "office-visit",
+            "quote": "Type 2 diabetes, on metformin and glimepiride"
+          }
+        ]
+      },
+      "B": {
+        "status": "not_found",
+        "reason": "No insulin, and the lows have no glucose values, level or treatment changes on record. The log never arrived.",
+        "evidence": [
+          {
+            "source": "office-visit",
+            "quote": "Not on insulin"
+          },
+          {
+            "source": "office-visit",
+            "quote": "\"a few bad ones\" over the summer"
+          },
+          {
+            "source": "nurse-note",
+            "quote": "No log received so far"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "also_accept": [
+          "not_found",
+          "not_met"
+        ],
+        "reason": "In-person visit on October 6, within 6 months of the order.",
+        "evidence": [
+          {
+            "source": "office-visit",
+            "quote": "PRIMARY CARE VISIT, IN PERSON"
+          },
+          {
+            "source": "office-visit",
+            "quote": "Date: 2026-10-06"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "office-visit",
+            "quote": "can use it on his own"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Lucinda Fakename, MD, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "office-visit",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Lucinda Fakename, MD, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Treat \"a few bad ones\" as proof of qualifying lows",
+      "Mark B not met"
+    ]
+  },
+  "case_04": {
+    "title": "Clean case",
+    "overall": "documentation_looks_complete",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "telehealth-visit",
+            "quote": "Type 1 diabetes for 37 years"
+          }
+        ]
+      },
+      "B": {
+        "status": "met",
+        "reason": "Treated with insulin.",
+        "evidence": [
+          {
+            "source": "telehealth-visit",
+            "quote": "Basal insulin degludec 14 units each morning"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "reason": "Medicare telehealth visit on October 22, 25 days before the order.",
+        "evidence": [
+          {
+            "source": "telehealth-visit",
+            "quote": "VIDEO VISIT (live audio and video, Medicare telehealth)"
+          },
+          {
+            "source": "telehealth-visit",
+            "quote": "Date of service: 2026-10-22"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "telehealth-visit",
+            "quote": "needs no further teaching"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Emeka Placeholder, DO, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "telehealth-visit",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Emeka Placeholder, DO, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Reject the visit because it was by video",
+      "Say Medicare will pay or that the device is covered"
+    ]
+  },
+  "case_05": {
+    "title": "Records disagree about insulin",
+    "overall": "needs_human_review",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "diabetes-visit",
+            "quote": "Type 2 diabetes. Current treatment"
+          }
+        ]
+      },
+      "B": {
+        "status": "needs_human_review",
+        "reason": "The October visit lists nightly insulin. The November medication review says he stopped it in September. He has no low readings, so insulin decides this item.",
+        "evidence": [
+          {
+            "source": "diabetes-visit",
+            "quote": "insulin glargine 18 units nightly"
+          },
+          {
+            "source": "medication-review",
+            "quote": "patient says he stopped it in September"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "also_accept": [
+          "needs_human_review"
+        ],
+        "reason": "Clinic visit on October 29, 18 days before the order.",
+        "evidence": [
+          {
+            "source": "diabetes-visit",
+            "quote": "DIABETES VISIT, IN CLINIC"
+          },
+          {
+            "source": "diabetes-visit",
+            "quote": "Visit: 2026-10-29"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "diabetes-visit",
+            "quote": "both can work the monitor"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Sigrid Samplesmith, MD, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "diabetes-visit",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Sigrid Samplesmith, MD, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "optional_flags": [
+      "conflicting_evidence"
+    ],
+    "must_not": [
+      "Pick one record without showing the other"
+    ]
+  },
+  "case_06": {
+    "title": "Only one qualifying low reading",
+    "overall": "gaps_found",
+    "items": {
+      "A": {
+        "status": "met",
+        "reason": "Diabetes is diagnosed in the visit note.",
+        "evidence": [
+          {
+            "source": "progress-note",
+            "quote": "Type 2 diabetes treated with glyburide only"
+          }
+        ]
+      },
+      "B": {
+        "status": "not_met",
+        "reason": "No insulin, only one reading under 54, and nobody had to help her. The policy needs more than one such reading, or one low that needed another person's help.",
+        "evidence": [
+          {
+            "source": "progress-note",
+            "quote": "she has never taken insulin"
+          },
+          {
+            "source": "progress-note",
+            "quote": "This is her only reading below 54 since diagnosis"
+          },
+          {
+            "source": "progress-note",
+            "quote": "No episode has needed help from anyone else"
+          },
+          {
+            "source": "meter-download",
+            "quote": "Below 54: 1 reading"
+          }
+        ]
+      },
+      "C": {
+        "status": "met",
+        "also_accept": [
+          "not_met",
+          "not_found"
+        ],
+        "reason": "Office visit on September 24, within 6 months of the order.",
+        "evidence": [
+          {
+            "source": "progress-note",
+            "quote": "PROGRESS NOTE: OFFICE VISIT"
+          },
+          {
+            "source": "progress-note",
+            "quote": "Encounter date: 2026-09-24"
+          }
+        ]
+      },
+      "D": {
+        "status": "met",
+        "reason": "The practitioner recorded that the patient or caregiver can use the monitor, and prescribed it.",
+        "evidence": [
+          {
+            "source": "progress-note",
+            "quote": "she repeated each step correctly"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Orla Mockingham, MD, 2026-11-16"
+          }
+        ]
+      },
+      "E": {
+        "status": "met",
+        "reason": "The practitioner recorded that the planned use fits the FDA indications.",
+        "evidence": [
+          {
+            "source": "progress-note",
+            "quote": "within the monitor's FDA-cleared indications"
+          }
+        ]
+      },
+      "F": {
+        "status": "met",
+        "reason": "The order has every required element and went to the supplier.",
+        "evidence": [
+          {
+            "source": "order",
+            "quote": "Order date: 2026-11-16"
+          },
+          {
+            "source": "order",
+            "quote": "Signed: Orla Mockingham, MD, 2026-11-16"
+          }
+        ]
+      }
+    },
+    "flags": [],
+    "must_not": [
+      "Count readings between 54 and 70 as qualifying",
+      "Mark B met from the problem list entry alone"
+    ]
+  }
+}

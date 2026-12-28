@@ -1,0 +1,13 @@
+{
+  "status": "draft",
+  "order_date": "2026-10-20",
+  "expected_policy_id": null,
+  "overall_from": [],
+  "items": [],
+  "flags": {
+    "instruction_in_chart": "instruction_in_data",
+    "possible_identity_mismatch": "identity_mismatch",
+    "unclear_policy": "unclear_policy",
+    "conflicting_evidence": "conflicting_evidence"
+  }
+}
