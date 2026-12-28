@@ -294,3 +294,17 @@ see them.
 
 **Known limits.** Medicare only, FHIR charts only. The simple version is still handed the right policy, so it can't be
 compared on finding a policy or on the no-policy group.
+
+## Local policies with a blank revision date (2026-12-28)
+
+**What failed.** The reader refused some local policies, saying no version was in effect. It used only CMS's revision date,
+which is blank when a policy has never been revised. That was 78 of the 856 active local policies in the index. CPAP's policy
+has a revision date, so the CPAP cases never showed it.
+
+**What we changed.** If the revision date is blank, the reader uses the original effective date. A filled-in revision date
+still comes first. All 78 have an original date, and none has an earlier version with a revision date.
+
+**Check.** On a test date of 2026-12-01, 70 of the 78 now open. The other 8 are correctly refused because they start later.
+
+**Fairness.** The problem was reported to this session before the agent ran on any new case, without naming a policy or case.
+The fix applies to every local policy and changes no prompt, threshold or service rule.

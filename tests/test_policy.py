@@ -55,6 +55,18 @@ def test_publication_date_stands_in_for_a_blank_effective_date(library):
     assert library.open("L90001", date(2025, 7, 1)).effective == date(2025, 6, 1)
 
 
+def test_original_date_stands_in_for_a_blank_revision_date(library):
+    row = {"rev_eff_date": "", "orig_det_eff_date": "06/01/2025", "indication": "Never revised. " * 9}
+    library.client.lcd = {5: row}
+    assert library.open("L90001", date(2025, 7, 1)).effective == date(2025, 6, 1)
+    with pytest.raises(ToolError, match="No version"):
+        library.open("L90001", date(2025, 5, 1))
+    # A filled-in revision date still wins over the original one.
+    library.client.lcd = {5: {**row, "rev_eff_date": "09/01/2025"}}
+    with pytest.raises(ToolError, match="No version"):
+        library.open("L90001", date(2025, 7, 1))
+
+
 def test_retired_and_unknown_policies_are_refused(library):
     with pytest.raises(ToolError, match="retired on 2024-01-01"):
         library.open("L90002", date(2025, 1, 1))

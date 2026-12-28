@@ -95,8 +95,13 @@ class PolicyLibrary:
 
     @staticmethod
     def _start_date(row: dict, starts: str) -> date | None:
-        """Background articles can have no effective date, only the date they were published."""
-        return parse_date(row.get(starts)) or parse_date(row.get("article_pub_date"))
+        """Some documents leave the usual date blank.
+
+        A local policy that was never revised has only its original effective date, and a
+        background article can have only the date it was published.
+        """
+        return next((day for name in (starts, "orig_det_eff_date", "article_pub_date")
+                     if (day := parse_date(row.get(name)))), None)
 
     def _policy(self, entry, version, row, effective, published, ended, on) -> Policy:
         notes = []
