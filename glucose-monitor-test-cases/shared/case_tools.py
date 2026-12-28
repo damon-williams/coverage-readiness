@@ -71,7 +71,9 @@ def bundle(n, case):
 
 
 def overall_status(statuses):
-    return REVIEW if "needs_human_review" in statuses else OK if set(statuses) == {"met"} else GAPS
+    """to_confirm is a fact only another organization can confirm. It isn't a gap, so it counts like met."""
+    statuses = {"met" if s == "to_confirm" else s for s in statuses}
+    return REVIEW if "needs_human_review" in statuses else OK if statuses == {"met"} else GAPS
 
 
 def texts(chart):
@@ -113,6 +115,7 @@ def check_key(name, chart, k, graded):
     assert overall_status(statuses.values()) == k["overall"], (name, "overall doesn't follow from the items")
     for i in graded:
         for other in k["items"][i].get("also_accept", []):
+            assert other in STATUSES | {"to_confirm"}, (name, i, other)
             assert overall_status({**statuses, i: other}.values()) == k["overall"], (name, i, other, "changes the overall")
 
 

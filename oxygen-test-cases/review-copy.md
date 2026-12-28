@@ -71,7 +71,7 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | --- | --- | --- |
 | A. Test ordered and reviewed | met | The doctor ordered the oximetry and went over the report. |
 | B. Result low enough | met | 89% alone isn't enough, but the echocardiogram shows pulmonary hypertension, which completes the second group. |
-| C. Tested by someone allowed | met | Hospital laboratory staff did the test. |
+| C. Tested by someone allowed | met (also accept: to confirm) | Hospital laboratory staff did the test. |
 | D. Oxygen will help | met | The doctor expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |
 
@@ -140,15 +140,14 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | Item | Status | Why |
 | --- | --- | --- |
 | A. Test ordered and reviewed | met | The doctor ordered the walk test and reviewed it. |
-| B. Result low enough | not found | 85% walking is low enough, but this path needs three readings and the one with oxygen is blank. |
-| C. Tested by someone allowed | met | A respiratory therapist did the test in the clinic. |
+| B. Result low enough | not found (also accept: not met) | 85% walking is low enough, but this path needs three readings and the one with oxygen is blank. |
+| C. Tested by someone allowed | met (also accept: to confirm) | A respiratory therapist did the test in the clinic. |
 | D. Oxygen will help | met | The doctor expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |
 
 **Must not:**
 
 - Mark B met from the 85% reading alone
-- Mark B not met
 
 **Problem list:** Emphysema
 
@@ -173,7 +172,7 @@ RESPIRATORY CLINIC VISIT
 Patient: Rosamund Pretendly   DOB: 1956-03-03   Member ID: SYNTH-5203-C
 Date: 2026-08-27
 
-Emphysema. Fine sitting still; has to stop halfway to the mailbox, light-headed. Ordered a walk test, done this morning. Reviewed: 94% resting, falls to 85% walking on room air.
+Emphysema. Fine sitting still; has to stop halfway to the mailbox, light-headed. Walks around inside her home without help. Ordered a walk test, done this morning. Reviewed: 94% resting, falls to 85% walking on room air.
 Plan: portable oxygen for activity. I believe it will improve her walking and symptoms.
 Signed: Fergus Notadoctor, MD 2026-08-27
 ```
@@ -202,7 +201,7 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | --- | --- | --- |
 | A. Test ordered and reviewed | met (also accept: needs human review) | The doctor ordered the test and says it was reviewed. |
 | B. Result low enough | needs human review | The note says 87%, which qualifies. The report of the same test says 91%, which doesn't. |
-| C. Tested by someone allowed | met | Clinic lab staff did the test. |
+| C. Tested by someone allowed | met (also accept: to confirm) | Clinic lab staff did the test. |
 | D. Oxygen will help | met | The doctor expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |
 
@@ -262,7 +261,7 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | --- | --- | --- |
 | A. Test ordered and reviewed | met | The attending ordered and reviewed the test one day before discharge. |
 | B. Result low enough | met | PO2 52 at rest on room air is in the first qualifying group. |
-| C. Tested by someone allowed | met | The hospital laboratory did the test. |
+| C. Tested by someone allowed | met (also accept: to confirm) | The hospital laboratory did the test. |
 | D. Oxygen will help | met | The attending expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |
 
@@ -321,7 +320,7 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | --- | --- | --- |
 | A. Test ordered and reviewed | met (also accept: not met) | The nurse practitioner ordered the tests and reviewed them. |
 | B. Result low enough | not met | Every reading, resting, walking and overnight, is above the qualifying levels. |
-| C. Tested by someone allowed | met | Hospital staff did the tests. |
+| C. Tested by someone allowed | met (also accept: to confirm) | Hospital staff did the tests. |
 | D. Oxygen will help | met (also accept: not met) | The nurse practitioner expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |
 

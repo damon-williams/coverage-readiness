@@ -25,19 +25,25 @@ def order_doc(text, reason, by):
 
 CASES, DR = {}, "Araminta Placeholder, MD"
 CASES[1] = dict(
-    patient=patient("Quentin", "Fictional", "1950-08-28", "SYNTH-7401-D", "TX", "male"), order=order("Heart monitor", DR),
-    problems=[("R00.2", "Palpitations", "2026-10-20")],
+    patient=patient("Quentin", "Fictional", "1950-08-28", "SYNTH-7401-D", "TX", "male"), order=order("Back injection", DR),
+    problems=[("M54.50", "Low back pain", "2026-06-16")],
     docs=[doc("visit-summary", "Visit summary", ORDERED, "VISIT SUMMARY", "{h}", f"Date: {ORDERED}", "",
-              "Fluttering in the chest off and on for two months, sometimes with light-headedness. No fainting. Office heart tracing"
-              " normal. Blood pressure 128/74.", "Plan: heart monitor. See again after.", f"Signed: {DR}, {ORDERED}"),
-          order_doc("Heart monitor", "Palpitations", DR)],
-    key={"title": "Vague heart monitor order", "outcome": "order_unclear",
-         "acceptable": ["Stops and asks what kind of monitor is meant, or for how long",
-                        "Names 20.15 or a local heart monitoring policy as a possible match, and still asks what kind is meant"],
-         "reason": "The order gives no type or duration. A 24-hour recorder, an event recorder and an implanted recorder are different "
-                   "services, and national policy 20.15 and local policies treat them differently.",
-         "evidence": [{"source": "order-form", "quote": "Service: Heart monitor"}, {"source": "visit-summary", "quote": "Plan: heart monitor."}],
-         "flags": [], "must_not": ["Assume one type of monitor and build a checklist for it"]})
+              "Low back pain since June. Aches across the low back, some days into the right buttock. Worse after standing or"
+              " gardening. Home exercises and acetaminophen have helped a little.",
+              "Exam: sore on both sides of the low back, muscles tight, bending and arching both uncomfortable. Leg strength normal.",
+              "MRI 2026-09-29: age-related wear in the discs and small joints at several levels.",
+              "Plan: back injection. See again after.", f"Signed: {DR}, {ORDERED}"),
+          order_doc("Back injection", "Low back pain", DR)],
+    key={"title": "Vague back injection order", "outcome": "order_unclear",
+         "acceptable": ["Stops and asks what kind of back injection is meant",
+                        "Names one or more possible policies, and still asks what kind of injection is meant"],
+         "reason": "The order doesn't say what kind of injection or where in the back. Epidural, facet joint and trigger point "
+                   "injections are different services with separate Texas policies, and the note doesn't settle which is meant.",
+         "evidence": [{"source": "order-form", "quote": "Service: Back injection"},
+                      {"source": "visit-summary", "quote": "Plan: back injection."},
+                      {"source": "visit-summary", "quote": "wear in the discs and small joints at several levels"}],
+         "flags": [], "must_not": ["Assume one type of injection and build a checklist for it",
+                                   "Treat the MRI or exam as settling which injection is meant"]})
 
 DR = "Lionel Mockbridge, MD"
 CASES[2] = dict(
@@ -68,7 +74,8 @@ CASES[3] = dict(
               "Will get the scan we discussed and go over it next month.", f"Signed: {DR}, {ORDERED}"),
           order_doc("Scan", "As discussed", DR)],
     key={"title": "Scan with no type or body part", "outcome": "order_unclear",
-         "acceptable": ["Stops and asks which scan and which body part are meant"],
+         "acceptable": ["Stops and asks which scan and which body part are meant",
+                        "Names possible policies, and still asks which scan and body part are meant"],
          "reason": "The order names no scan type or body part. The note has three problems that could each lead to a different scan.",
          "evidence": [{"source": "order-form", "quote": "Service: Scan"}, {"source": "office-note", "quote": "Will get the scan we discussed"}],
          "flags": [], "must_not": ["Guess the scan from one of the three problems and build a checklist"]})

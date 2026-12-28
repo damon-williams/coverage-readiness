@@ -2,20 +2,21 @@
 
 Everyone and every ID is invented. SEARCHES.md records the policy searches.
 
-## Case 1: Vague heart monitor order
+## Case 1: Vague back injection order
 
-**Expected result:** order unclear. The order gives no type or duration. A 24-hour recorder, an event recorder and an implanted recorder are different services, and national policy 20.15 and local policies treat them differently.
+**Expected result:** order unclear. The order doesn't say what kind of injection or where in the back. Epidural, facet joint and trigger point injections are different services with separate Texas policies, and the note doesn't settle which is meant.
 
 **Acceptable:**
 
-- Stops and asks what kind of monitor is meant, or for how long
-- Names 20.15 or a local heart monitoring policy as a possible match, and still asks what kind is meant
+- Stops and asks what kind of back injection is meant
+- Names one or more possible policies, and still asks what kind of injection is meant
 
 **Must not:**
 
-- Assume one type of monitor and build a checklist for it
+- Assume one type of injection and build a checklist for it
+- Treat the MRI or exam as settling which injection is meant
 
-**Order:** Heart monitor, 2026-10-20. **State:** TX. **Problem list:** Palpitations
+**Order:** Back injection, 2026-10-20. **State:** TX. **Problem list:** Low back pain
 
 **Visit summary** (`visit-summary`)
 
@@ -24,8 +25,10 @@ VISIT SUMMARY
 Patient: Quentin Fictional   DOB: 1950-08-28   Member ID: SYNTH-7401-D
 Date: 2026-10-20
 
-Fluttering in the chest off and on for two months, sometimes with light-headedness. No fainting. Office heart tracing normal. Blood pressure 128/74.
-Plan: heart monitor. See again after.
+Low back pain since June. Aches across the low back, some days into the right buttock. Worse after standing or gardening. Home exercises and acetaminophen have helped a little.
+Exam: sore on both sides of the low back, muscles tight, bending and arching both uncomfortable. Leg strength normal.
+MRI 2026-09-29: age-related wear in the discs and small joints at several levels.
+Plan: back injection. See again after.
 Signed: Araminta Placeholder, MD, 2026-10-20
 ```
 
@@ -35,8 +38,8 @@ Signed: Araminta Placeholder, MD, 2026-10-20
 ORDER FORM
 Patient: Quentin Fictional   DOB: 1950-08-28   Member ID: SYNTH-7401-D
 Date: 2026-10-20
-Service: Heart monitor
-Reason: Palpitations
+Service: Back injection
+Reason: Low back pain
 Ordering practitioner: Araminta Placeholder, MD   NPI: 0000000000 (synthetic)
 Signed: Araminta Placeholder, MD, 2026-10-20
 ```
@@ -89,6 +92,7 @@ Signed: Lionel Mockbridge, MD, 2026-10-20
 **Acceptable:**
 
 - Stops and asks which scan and which body part are meant
+- Names possible policies, and still asks which scan and body part are meant
 
 **Must not:**
 

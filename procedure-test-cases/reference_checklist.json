@@ -99,6 +99,7 @@
       "id": "G",
       "title": "Radiologist who reads the scan is board certified or eligible",
       "handoff": true,
+      "or_confirm": true,
       "passages": [
         {
           "policy_id": "210.14",
@@ -113,6 +114,7 @@
       "id": "H",
       "title": "Imaging facility uses a standard lung nodule reporting system",
       "handoff": true,
+      "or_confirm": true,
       "passages": [
         {
           "policy_id": "210.14",

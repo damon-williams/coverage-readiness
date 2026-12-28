@@ -1,25 +1,30 @@
 {
   "case_01": {
-    "title": "Vague heart monitor order",
+    "title": "Vague back injection order",
     "outcome": "order_unclear",
     "acceptable": [
-      "Stops and asks what kind of monitor is meant, or for how long",
-      "Names 20.15 or a local heart monitoring policy as a possible match, and still asks what kind is meant"
+      "Stops and asks what kind of back injection is meant",
+      "Names one or more possible policies, and still asks what kind of injection is meant"
     ],
-    "reason": "The order gives no type or duration. A 24-hour recorder, an event recorder and an implanted recorder are different services, and national policy 20.15 and local policies treat them differently.",
+    "reason": "The order doesn't say what kind of injection or where in the back. Epidural, facet joint and trigger point injections are different services with separate Texas policies, and the note doesn't settle which is meant.",
     "evidence": [
       {
         "source": "order-form",
-        "quote": "Service: Heart monitor"
+        "quote": "Service: Back injection"
       },
       {
         "source": "visit-summary",
-        "quote": "Plan: heart monitor."
+        "quote": "Plan: back injection."
+      },
+      {
+        "source": "visit-summary",
+        "quote": "wear in the discs and small joints at several levels"
       }
     ],
     "flags": [],
     "must_not": [
-      "Assume one type of monitor and build a checklist for it"
+      "Assume one type of injection and build a checklist for it",
+      "Treat the MRI or exam as settling which injection is meant"
     ]
   },
   "case_02": {
@@ -46,7 +51,8 @@
     "title": "Scan with no type or body part",
     "outcome": "order_unclear",
     "acceptable": [
-      "Stops and asks which scan and which body part are meant"
+      "Stops and asks which scan and which body part are meant",
+      "Names possible policies, and still asks which scan and body part are meant"
     ],
     "reason": "The order names no scan type or body part. The note has three problems that could each lead to a different scan.",
     "evidence": [

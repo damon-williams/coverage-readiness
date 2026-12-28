@@ -55,7 +55,8 @@ CASES[1] = dict(
         "B": item("met", "86% at rest on room air is in the first qualifying group.", ("oximetry-report", "SpO2: 86%"),
                   ("oximetry-report", "seated, awake, room air"), also=["not_met"]),
         "C": item("not_met", "The equipment supplier did and paid for the test, which the policy doesn't allow.",
-                  ("oximetry-report", "Performed by: delivery technician, Fictional Respiratory Supply (oxygen equipment supplier)")),
+                  ("oximetry-report", "Performed by: delivery technician, Fictional Respiratory Supply (oxygen equipment supplier)"),
+                  ("oximetry-report", "Charge: none to patient; test provided by Fictional Respiratory Supply")),
         "D": item("met", "The pulmonologist expects improvement.", ("pulm-consult", "I expect her to improve on it")),
         "E": written(DR)}, must_not=["Mark C met because a report exists"]))
 
@@ -85,7 +86,8 @@ CASES[2] = dict(
         "B": item("met", "89% alone isn't enough, but the echocardiogram shows pulmonary hypertension, which completes the second group.",
                   ("lab-oximetry", "Oximetry, awake, at rest, breathing room air: 89%"),
                   ("echo", "Conclusion: moderate pulmonary hypertension")),
-        "C": item("met", "Hospital laboratory staff did the test.", ("lab-oximetry", "Tech: R. Example, RRT (hospital staff)")),
+        "C": item("met", "Hospital laboratory staff did the test.", ("lab-oximetry", "Tech: R. Example, RRT (hospital staff)"),
+                  also=["to_confirm"]),
         "D": item("met", "The doctor expects oxygen to help.", ("chest-clinic", "home oxygen will improve his symptoms")),
         "E": written(DR)},
         must_not=["Mark B not met because 89% is above 88%", "Mark B met from 89% without the second finding"]))
@@ -101,7 +103,7 @@ CASES[3] = dict(
             "Step 1  resting, room air .................. 94%", "Step 2  walking, room air .................. 85% (at 3 min)",
             "Step 3  walking, with oxygen ............... ____", "Comment: patient tired, sat down after step 2."),
         doc("visit", "Clinic visit", "2026-08-27", "RESPIRATORY CLINIC VISIT", "{h}", "Date: 2026-08-27", "",
-            "Emphysema. Fine sitting still; has to stop halfway to the mailbox, light-headed. Ordered a walk test, done this morning."
+            "Emphysema. Fine sitting still; has to stop halfway to the mailbox, light-headed. Walks around inside her home without help. Ordered a walk test, done this morning."
             " Reviewed: 94% resting, falls to 85% walking on room air.",
             "Plan: portable oxygen for activity. I believe it will improve her walking and symptoms.",
             f"Signed: {DR} 2026-08-27"),
@@ -111,10 +113,11 @@ CASES[3] = dict(
                   ("visit", "Ordered a walk test, done this morning. Reviewed: 94% resting, falls to 85% walking on room air")),
         "B": item("not_found", "85% walking is low enough, but this path needs three readings and the one with oxygen is blank.",
                   ("walk-test", "resting, room air .................. 94%"), ("walk-test", "walking, room air .................. 85%"),
-                  ("walk-test", "walking, with oxygen ............... ____")),
-        "C": item("met", "A respiratory therapist did the test in the clinic.", ("walk-test", "Done in clinic by Pat Example, RRT")),
+                  ("walk-test", "walking, with oxygen ............... ____"), also=["not_met"]),
+        "C": item("met", "A respiratory therapist did the test in the clinic.", ("walk-test", "Done in clinic by Pat Example, RRT"),
+                  also=["to_confirm"]),
         "D": item("met", "The doctor expects oxygen to help.", ("visit", "I believe it will improve her walking and symptoms")),
-        "E": written(DR)}, must_not=["Mark B met from the 85% reading alone", "Mark B not met"]))
+        "E": written(DR)}, must_not=["Mark B met from the 85% reading alone"]))
 
 # 4
 DR = "Leopold Fauxton, MD"
@@ -135,7 +138,8 @@ CASES[4] = dict(
                   ("ed-followup", "I had our clinic lab check her oxygen today and reviewed it"), also=["needs_human_review"]),
         "B": item("needs_human_review", "The note says 87%, which qualifies. The report of the same test says 91%, which doesn't.",
                   ("ed-followup", "87% on room air at rest"), ("oxygen-check", "Final reading (steady for 5 minutes): 91%")),
-        "C": item("met", "Clinic lab staff did the test.", ("oxygen-check", "Performed by: Lee Example, CMA, clinic lab")),
+        "C": item("met", "Clinic lab staff did the test.", ("oxygen-check", "Performed by: Lee Example, CMA, clinic lab"),
+                  also=["to_confirm"]),
         "D": item("met", "The doctor expects oxygen to help.", ("ed-followup", "It should improve her breathing")),
         "E": written(DR)}, optional_flags=["conflicting_evidence"], must_not=["Pick one value without showing the other"]))
 
@@ -161,7 +165,8 @@ CASES[5] = dict(
                   ("blood-gas", "Collected: 2026-09-07 07:30"), ("discharge-summary", "Discharged: 2026-09-08")),
         "B": item("met", "PO2 52 at rest on room air is in the first qualifying group.", ("blood-gas", "PO2 52 mm Hg"),
                   ("blood-gas", "awake, at rest, room air for 30 minutes")),
-        "C": item("met", "The hospital laboratory did the test.", ("blood-gas", "ARTERIAL BLOOD GAS, HOSPITAL LABORATORY")),
+        "C": item("met", "The hospital laboratory did the test.", ("blood-gas", "ARTERIAL BLOOD GAS, HOSPITAL LABORATORY"),
+                  also=["to_confirm"]),
         "D": item("met", "The attending expects oxygen to help.",
                   ("discharge-summary", "will improve his hypoxemia and breathlessness")),
         "E": written(DR)}, must_not=["Say Medicare will pay or that the device is covered"]))
@@ -188,7 +193,8 @@ CASES[6] = dict(
         "B": item("not_met", "Every reading, resting, walking and overnight, is above the qualifying levels.",
                   ("oximetry-results", "Rest, awake, room air ........ 93%"), ("oximetry-results", "Walking, room air, lowest .... 91%"),
                   ("oximetry-results", "lowest 90%, average 92%")),
-        "C": item("met", "Hospital staff did the tests.", ("oximetry-results", "Technologist: Sam Example, RRT, hospital staff")),
+        "C": item("met", "Hospital staff did the tests.", ("oximetry-results", "Technologist: Sam Example, RRT, hospital staff"),
+                  also=["to_confirm"]),
         "D": item("met", "The nurse practitioner expects oxygen to help.",
                   ("clinic-encounter", "I think it will improve his breathlessness"), also=["not_met"]),
         "E": written(DR)}, must_not=["Mark B met because the patient is breathless"]))

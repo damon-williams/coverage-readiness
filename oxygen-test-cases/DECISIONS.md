@@ -1,11 +1,12 @@
 # Decisions behind the answer key
 
-Made by the AI session that wrote the cases, on 2026-12-28, before any run. Keep this file away from the agent.
+Made by the AI session that wrote the cases, on 2026-12-28, before any run. Updated the same day after the examiner's review. Keep this file away from the agent.
 
-## 1. Case 3, item B: `not_found`
+## 1. Case 3, item B: `not_found`, and `not_met` is also right
 
 The walking result is low enough, but this path needs three readings from one session and the one with oxygen is blank. It may
-have been done and not written down, so it is missing evidence, not a failed rule.
+have been done and not written down, so the main answer is missing evidence. But the worksheet says she sat down after step 2, which
+suggests it never happened, so `not_met` is accepted. The overall result is the same.
 
 ## 2. Case 1: the supplier's test fails item C
 
@@ -26,12 +27,18 @@ The note and the report describe the same test with different results, 87% and 9
 No reading qualifies, so B is `not_met`. A and D also accept `not_met`: the study doesn't qualify, and the policy excludes
 breathlessness without low oxygen.
 
-## 6. Other real rules, not graded
+## 6. Item C, cases 2 to 6: also accept a fact to confirm
+
+The tester must be qualified to bill Medicare for the test. The charts name who did it, but don't prove that. `met` stays the main
+answer, and `to_confirm` is accepted. It means the chart is silent on a fact only another organization can confirm, and it isn't a gap.
+
+## 7. Other real rules, not graded
 
 - Notes on factors such as skin pigmentation, age or altitude, "when applicable" (L33797, 240.2)
 - Sleep apnea must be treated before testing. No patient here has it (L33797)
 - Retesting between days 61 and 90 for the second group, which applies to case 2 later (A52514)
-- Portable equipment rules, flow rates and billing modifiers (L33797, A52514)
+- Portable equipment is covered only if the patient is mobile within the home. The chart in case 3 says she is (L33797)
+- Flow rates and billing modifiers (L33797, A52514)
 - Written order and visit before delivery, if the device is on the required list. Not checked (A52514, A55426)
 
 ## Doubts for the reviewer

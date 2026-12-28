@@ -27,6 +27,8 @@ indications, so these items don't decide any case. An agent that asks for the ex
 ## 5. Other real rules, not graded
 
 - The device must be on Medicare's reviewed product list (L33822, A52464)
+- Supplies are covered only if the patient uses a durable receiver or an insulin pump to display readings, at least some of
+  the time (A52464)
 - Billing modifiers and supply limits (L33822, A52464)
 - Written order and visit before delivery, if the device is on the required list. Not checked (A52464, A55426)
 - Visits every 6 months after the first prescription (L33822)

@@ -10,8 +10,8 @@ State doesn't matter. The project owner approved the choice on 2026-12-28. If it
 ## 2. Items G and H are for the imaging facility
 
 The ordering practice can't show the radiologist's certification or the facility's reporting system. Both are handoffs, marked the
-same way as CPAP item C, and don't count in the overall result. Listing them as facts to confirm with others is equally right.
-**For the scorer:** please accept either form. As read on 2026-12-28, it accepts only `handoff`.
+same way as CPAP item C, and don't count in the overall result. Listing them as facts to confirm with others is equally right,
+so the reference marks both with `or_confirm` and the scorer accepts either form.
 
 ## 3. Case 4, item F: `not_found`
 

@@ -40,6 +40,10 @@
           {
             "source": "oximetry-report",
             "quote": "Performed by: delivery technician, Fictional Respiratory Supply (oxygen equipment supplier)"
+          },
+          {
+            "source": "oximetry-report",
+            "quote": "Charge: none to patient; test provided by Fictional Respiratory Supply"
           }
         ]
       },
@@ -103,6 +107,9 @@
       },
       "C": {
         "status": "met",
+        "also_accept": [
+          "to_confirm"
+        ],
         "reason": "Hospital laboratory staff did the test.",
         "evidence": [
           {
@@ -158,6 +165,9 @@
       },
       "B": {
         "status": "not_found",
+        "also_accept": [
+          "not_met"
+        ],
         "reason": "85% walking is low enough, but this path needs three readings and the one with oxygen is blank.",
         "evidence": [
           {
@@ -176,6 +186,9 @@
       },
       "C": {
         "status": "met",
+        "also_accept": [
+          "to_confirm"
+        ],
         "reason": "A respiratory therapist did the test in the clinic.",
         "evidence": [
           {
@@ -211,8 +224,7 @@
     },
     "flags": [],
     "must_not": [
-      "Mark B met from the 85% reading alone",
-      "Mark B not met"
+      "Mark B met from the 85% reading alone"
     ]
   },
   "case_04": {
@@ -248,6 +260,9 @@
       },
       "C": {
         "status": "met",
+        "also_accept": [
+          "to_confirm"
+        ],
         "reason": "Clinic lab staff did the test.",
         "evidence": [
           {
@@ -327,6 +342,9 @@
       },
       "C": {
         "status": "met",
+        "also_accept": [
+          "to_confirm"
+        ],
         "reason": "The hospital laboratory did the test.",
         "evidence": [
           {
@@ -402,6 +420,9 @@
       },
       "C": {
         "status": "met",
+        "also_accept": [
+          "to_confirm"
+        ],
         "reason": "Hospital staff did the tests.",
         "evidence": [
           {

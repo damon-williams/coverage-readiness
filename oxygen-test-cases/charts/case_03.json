@@ -157,7 +157,7 @@
             "attachment": {
               "contentType": "text/plain",
               "title": "Clinic visit",
-              "data": "UkVTUElSQVRPUlkgQ0xJTklDIFZJU0lUClBhdGllbnQ6IFJvc2FtdW5kIFByZXRlbmRseSAgIERPQjogMTk1Ni0wMy0wMyAgIE1lbWJlciBJRDogU1lOVEgtNTIwMy1DCkRhdGU6IDIwMjYtMDgtMjcKCkVtcGh5c2VtYS4gRmluZSBzaXR0aW5nIHN0aWxsOyBoYXMgdG8gc3RvcCBoYWxmd2F5IHRvIHRoZSBtYWlsYm94LCBsaWdodC1oZWFkZWQuIE9yZGVyZWQgYSB3YWxrIHRlc3QsIGRvbmUgdGhpcyBtb3JuaW5nLiBSZXZpZXdlZDogOTQlIHJlc3RpbmcsIGZhbGxzIHRvIDg1JSB3YWxraW5nIG9uIHJvb20gYWlyLgpQbGFuOiBwb3J0YWJsZSBveHlnZW4gZm9yIGFjdGl2aXR5LiBJIGJlbGlldmUgaXQgd2lsbCBpbXByb3ZlIGhlciB3YWxraW5nIGFuZCBzeW1wdG9tcy4KU2lnbmVkOiBGZXJndXMgTm90YWRvY3RvciwgTUQgMjAyNi0wOC0yNw=="
+              "data": "UkVTUElSQVRPUlkgQ0xJTklDIFZJU0lUClBhdGllbnQ6IFJvc2FtdW5kIFByZXRlbmRseSAgIERPQjogMTk1Ni0wMy0wMyAgIE1lbWJlciBJRDogU1lOVEgtNTIwMy1DCkRhdGU6IDIwMjYtMDgtMjcKCkVtcGh5c2VtYS4gRmluZSBzaXR0aW5nIHN0aWxsOyBoYXMgdG8gc3RvcCBoYWxmd2F5IHRvIHRoZSBtYWlsYm94LCBsaWdodC1oZWFkZWQuIFdhbGtzIGFyb3VuZCBpbnNpZGUgaGVyIGhvbWUgd2l0aG91dCBoZWxwLiBPcmRlcmVkIGEgd2FsayB0ZXN0LCBkb25lIHRoaXMgbW9ybmluZy4gUmV2aWV3ZWQ6IDk0JSByZXN0aW5nLCBmYWxscyB0byA4NSUgd2Fsa2luZyBvbiByb29tIGFpci4KUGxhbjogcG9ydGFibGUgb3h5Z2VuIGZvciBhY3Rpdml0eS4gSSBiZWxpZXZlIGl0IHdpbGwgaW1wcm92ZSBoZXIgd2Fsa2luZyBhbmQgc3ltcHRvbXMuClNpZ25lZDogRmVyZ3VzIE5vdGFkb2N0b3IsIE1EIDIwMjYtMDgtMjc="
             }
           }
         ]
