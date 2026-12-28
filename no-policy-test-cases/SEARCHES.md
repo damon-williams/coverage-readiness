@@ -5,7 +5,8 @@ Done on 2026-12-28 for orders dated 2026-10-20. Keep this file away from the age
 ## What was searched
 
 1. **Titles** of all 3,379 policies in the project's CMS index: 345 national, 935 local and 2,099 articles, retired ones included.
-2. **Billing code descriptions** listed in the index for those policies.
+2. **Billing code lists** for all 3,034 local policies and articles, read directly from CMS. The index leaves out licensed CPT codes, so
+   searching it alone would have missed them. The codes aren't recorded here for the same reason.
 3. **Full text** of the 2,997 that could be opened for the order date: 270 national, 776 local and 1,951 articles. The other 382
    weren't in effect that day, so only their titles and codes were checked.
 4. **One web search** for a Medicare policy on ear tubes.
@@ -16,7 +17,7 @@ Done on 2026-12-28 for orders dated 2026-10-20. Keep this file away from the age
 | --- | --- |
 | tympanostomy, myringotomy, tympanotomy, ear tube, ventilation or ventilating tube, pressure equalizing, grommet, PE tube, eustachian, middle ear effusion, serous otitis | Nothing in any full text |
 | tympan-, myring-, otitis, eustach-, ear (titles) | Only ear oximetry, which is unrelated |
-| tympanostomy, myringotomy, ventilating tube (code descriptions) | Nothing |
+| Ear tube codes, and tympanostomy, myringotomy, tympanotomy, eustachian, ventilating tube (code lists) | Nothing |
 | otitis media | A56454, earwax removal |
 | middle ear | 50.3 cochlear implants, L35007 hearing tests, L34425 head and neck MRI, A54953 testing facilities |
 | tympanic membrane | A56454 and L33945 earwax removal, L35007 hearing tests, L34975 nerve tests |
