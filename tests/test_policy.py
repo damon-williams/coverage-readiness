@@ -3,9 +3,12 @@ from datetime import date
 import httpx
 import pytest
 
+from coverage_agent.approve import show_checklist
+from coverage_agent.baseline import policy_blocks
 from coverage_agent.cms import CmsClient
 from coverage_agent.errors import NeedsLicense, ToolError
 from coverage_agent.policy import PART_SIZE, split_sections
+from coverage_agent.schemas import Requirement
 
 
 def ids(results):
@@ -65,6 +68,46 @@ def test_original_date_stands_in_for_a_blank_revision_date(library):
     library.client.lcd = {5: {**row, "rev_eff_date": "09/01/2025"}}
     with pytest.raises(ToolError, match="No version"):
         library.open("L90001", date(2025, 7, 1))
+
+
+def undated_national_policy(library):
+    library.index.add(id="900.1", kind="NCD", number=901, version=2, title="Humming Pillows")
+    library.client.ncd = {2: {"effective_date": "The date of this version has not been posted.", "effective_end_date": "N/A",
+                              "indications_limitations": "Humming pillows are covered when a doctor orders one in writing."}}
+
+
+def test_undated_national_policies_open_with_a_note(library):
+    undated_national_policy(library)
+    opened = library.open("900.1", date(2025, 7, 1))
+    assert opened.effective is None
+    assert "date of this version is unknown" in opened.notes[0] and "has not been posted" in opened.notes[0]
+    # A dated version that had started is still used first, and one that hadn't is still skipped.
+    library.client.ncd[1] = library.client.ncd[2]
+    library.client.ncd[2] = {**library.client.ncd[1], "effective_date": "06/01/2025"}
+    assert library.open("900.1", date(2025, 7, 1)).version == 2
+    assert library.open("900.1", date(2025, 5, 1)).version == 1
+
+
+def test_undated_local_policies_are_still_refused(library):
+    library.client.lcd = {5: {"rev_eff_date": "", "indication": "No date at all. " * 9}}
+    with pytest.raises(ToolError, match="No version"):
+        library.open("L90001", date(2025, 7, 1))
+
+
+def test_agent_person_and_simple_version_all_see_the_unknown_date(make_box):
+    seen = []
+    box = make_box(approver=lambda reason, message, details: seen.append(details) or {"approved": True, "comment": ""})
+    undated_national_policy(box.library)
+    head = box.call("read_policy", {"policy_id": "900.1", "section": ""})
+    assert head["effective"] == "unknown" and "in_effect_on" not in head and "unknown" in head["notes"][0]
+    quote = "covered when a doctor orders one in writing"
+    box.case.save_requirement(Requirement(
+        title="Written order", responsible="ordering_practice", due="by_order", replaces="",
+        policy_quotes=[{"policy_id": "900.1", "quote": quote}],
+        options=[{"label": "Order", "conditions": [{"text": "A written order", "needs_comparison": False, "confirm_with": ""}]}]))
+    box.call("ask_person", {"reason": "approve_checklist", "message": "Ready", "policy_id": "900.1"})
+    assert "Note on 900.1: The effective date" in "\n".join(show_checklist(seen[0]))
+    assert "unknown" in policy_blocks(box.library, "900.1", date(2025, 7, 1))[0]
 
 
 def test_retired_and_unknown_policies_are_refused(library):

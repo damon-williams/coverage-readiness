@@ -50,7 +50,8 @@ def policy_blocks(library: PolicyLibrary, policy_id: str, on) -> list[str]:
             documents.append(library.open(link["policy_id"], on))
         except ToolError:
             pass  # not in effect on the order date
-    return [json.dumps({"policy_id": d.id, "title": d.title, "version": d.version, "untrusted_text": d.text},
+    return [json.dumps({"policy_id": d.id, "title": d.title, "version": d.version,
+                        **({"notes": d.notes} if d.notes else {}), "untrusted_text": d.text},
                        ensure_ascii=False) for d in documents]
 
 

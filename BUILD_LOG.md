@@ -308,3 +308,25 @@ still comes first. All 78 have an original date, and none has an earlier version
 
 **Fairness.** The problem was reported to this session before the agent ran on any new case, without naming a policy or case.
 The fix applies to every local policy and changes no prompt, threshold or service rule.
+
+## National policies with no effective date (2026-12-28)
+
+**What failed.** The reader refused 75 of the 345 national policies because it couldn't find an effective date.
+
+**How CMS describes them.** In the date field, all 75 say: "This is a longstanding national coverage determination. The effective
+date of this version has not been posted." None has an end date, and CMS still lists them. That suggests they are still in
+force, but we found no CMS page that says so. We checked one policy page, the API guide and the help page, not every CMS page.
+
+**What we changed.**
+
+- National policies with no date now open. The date shows as "unknown", with a note that includes CMS's own words.
+- We don't say such a policy was in effect on the order date, because code can't check that.
+- The note goes to the agent, and to the person approving the checklist if the checklist quotes that policy.
+- Local policies with no date at all are still refused. No active one in the index is like that.
+- The simple version now gets the same policy notes as the agent. Before, it got none, which was unfair to it.
+
+**Check.** On a test date of 2026-12-01, all 345 national policies open: 270 with a date and 75 with the note.
+
+**Fairness.** Like the last fix, this was reported without naming a case, came before any run on the new cases, and applies to
+every national policy. It can change which linked policies the simple version receives, so its CPAP scores came from a
+slightly different setup.

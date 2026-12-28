@@ -89,7 +89,7 @@ def test_the_label_cannot_change_after_approval(mixed):
 
 def test_the_person_sees_the_label_before_approving(mixed):
     box = mixed()
-    details = {"title": "T", "policy_id": "L90001", "version": 3, "requirements": box.case.requirements}
+    details = {"title": "T", "policy_id": "L90001", "version": 3, "notes": [], "requirements": box.case.requirements}
     assert f"confirm with: {LAB}" in "\n".join(show_checklist(details))
 
 

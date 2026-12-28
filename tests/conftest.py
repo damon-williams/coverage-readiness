@@ -37,10 +37,13 @@ class FakeCms:
             2: {"rev_eff_date": "01/01/2020", "rev_end_date": "12/31/2023",
                 "indication": "&lt;p&gt;The old rules said something entirely different about footrests.&lt;/p&gt;"},
         }
+        self.ncd = {}
 
     def get(self, path, refresh=False, **params):
         if path == "data/lcd":
             return [self.lcd[params["ver"]]] if params["ver"] in self.lcd else []
+        if path == "data/ncd":
+            return [self.ncd[params["ncdver"]]] if params["ncdver"] in self.ncd else []
         if path == "data/lcd/related-documents":
             return [{"r_article_id": 70001, "r_lcd_id": None}]
         return []

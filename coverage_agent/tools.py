@@ -76,7 +76,8 @@ class Toolbox:
         policy = self.library.open(q.policy_id, self.order_date)
         self.case.policies[policy.id] = policy
         head = {"policy_id": policy.id, "title": policy.title, "version": policy.version,
-                "effective": policy.effective.isoformat(), "in_effect_on": self.order_date.isoformat()}
+                **({"effective": policy.effective.isoformat(), "in_effect_on": self.order_date.isoformat()}
+                   if policy.effective else {"effective": "unknown"})}
         if not q.section:
             related = policy.related[:MAX_RELATED]
             notes = policy.notes + ([f"{len(policy.related) - MAX_RELATED} more related documents are not listed. "
@@ -201,8 +202,10 @@ class Toolbox:
         policy = case.policy(q.policy_id)
         if not any(p["policy_id"] == policy.id for r in case.requirements.values() for p in r["policy_quotes"]):
             raise ToolError(f"No requirement quotes {policy.id}, so it can't be the main policy.")
-        answer = self.approver(q.reason, q.message, {"policy_id": policy.id, "title": policy.title,
-                                                     "version": policy.version, "requirements": case.requirements})
+        quoted = dict.fromkeys([policy.id, *(p["policy_id"] for r in case.requirements.values() for p in r["policy_quotes"])])
+        answer = self.approver(q.reason, q.message, {
+            "policy_id": policy.id, "title": policy.title, "version": policy.version, "requirements": case.requirements,
+            "notes": [f"{p}: {note}" for p in quoted for note in case.policy(p).notes]})
         if answer["approved"]:
             case.policy_id, case.checklist_approved = policy.id, True
         return answer

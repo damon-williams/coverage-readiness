@@ -76,8 +76,14 @@ class PolicyLibrary:
         # Versions count up, so walk back from the newest until one had already started.
         for version in range(entry["version"], 0, -1):
             rows = self.client.get(path, **{id_name: entry["number"], version_name: version})
-            effective = self._start_date(rows[0], starts) if rows else None
-            if not effective or effective > on:
+            if not rows:
+                continue
+            effective = self._start_date(rows[0], starts)
+            # CMS never posted a date for some long-standing national policies. They are still
+            # listed as current, so open them and say the date is unknown.
+            if not effective and entry["kind"] != "NCD":
+                continue
+            if effective and effective > on:
                 continue
             if chosen and effective != chosen[2]:
                 break  # an earlier policy, not an earlier edit of the same one
@@ -105,6 +111,10 @@ class PolicyLibrary:
 
     def _policy(self, entry, version, row, effective, published, ended, on) -> Policy:
         notes = []
+        if not effective:
+            posted = html_to_text(row.get(ENDPOINTS[entry["kind"]][3]) or "") or "blank"
+            notes.append(f"The effective date of this version is unknown, so code could not confirm it was in effect on "
+                         f"{on}. CMS's entry for the date: {posted}")
         if ended and ended < on:
             notes.append(f"This version ended on {ended}, before the order date. Check that it still applies.")
         if version != entry["version"]:

@@ -15,6 +15,7 @@ def headline(overall: str, waiting: int) -> str:
 
 def show_checklist(details: dict) -> list[str]:
     lines = [f"Policy: {details['title']} ({details['policy_id']}, version {details['version']})"]
+    lines += [f"Note on {note}" for note in details["notes"]]
     for r in details["requirements"].values():
         lines += ["", f"{r['id']}  {r['title']}   [{r['responsible'].replace('_', ' ')}, {r['due'].replace('_', ' ')}]"]
         for number, option in enumerate(r["options"]):
