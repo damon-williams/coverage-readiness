@@ -40,14 +40,14 @@ def one_run(system: str, chart: Path, out: Path, extra: list[str]) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("system", choices=["baseline", "agent"])
+    parser.add_argument("system", choices=["baseline", "agent", "combined"])
     parser.add_argument("group", type=Path, help="folder that holds charts/")
     parser.add_argument("--cases", help="comma-separated case numbers; default all")
     parser.add_argument("--repeats", type=int, default=3)
     parser.add_argument("--policy", help="the right policy, for the simple version only: it can't search")
     options = parser.parse_args()
     if (options.system == "baseline") != bool(options.policy):
-        parser.error("--policy is required for the simple version and not allowed for the agent")
+        parser.error("--policy is required for the simple version and not allowed for the others")
 
     charts = sorted((ROOT / options.group / "charts").glob("*.json"))
     if options.cases:

@@ -17,3 +17,9 @@ output = 10.00
 steps = 60
 minutes = 10
 dollars = 1.00
+
+# Limits for the policy search in the combined version. Its chart check is one call, limited only by reply length.
+[search_limits]
+steps = 20
+minutes = 5
+dollars = 0.50

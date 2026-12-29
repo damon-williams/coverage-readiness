@@ -339,3 +339,45 @@ agent hesitate for no good reason. The note now states the assumption and tells 
 
 Policies are still refused if CMS says they were retired by the order date, or if every version starts after it. Today the
 rule affects the same 75 national policies. No active local policy or article in the index lacks every date.
+
+## A third system: combined (2026-12-28)
+
+**What we saw.** On the new test groups, each case graded on its worst of three runs:
+
+| Group | Agent, overall result correct | Simple version |
+|---|---|---|
+| Glucose monitor | 6 of 6 | 6 of 6 |
+| Oxygen | 3 of 6 | 5 of 6 |
+| Procedure | 4 of 4 | not run |
+
+The agent chose the right policy in all 16 cases. It also stopped without a checklist in all 9 no-policy runs; its messages
+haven't been judged yet. Item-level scores are on hold while the scorer is corrected. The 93 runs cost $18.29, with no crashes.
+
+**The decision (Damon's).** Leave both systems as they are and build a cheaper third one beside them. A small agent finds the
+policy, because that is open-ended. The simple version's single call checks the chart, because that has a fixed shape.
+
+**What we built.** `coverage_agent/combined.py`. The search reuses the agent's loop, limits and log with a new short prompt and
+five tools: four for reading, and one to propose a policy or stop. The check calls the simple version's own code. A person
+approves the policy, then the findings. If the search stops, there is no check. Cost and time are saved for each step.
+
+**What it gives up.**
+
+- No one approves the checklist before the chart is checked. Both arrive together at the end.
+- A person can reject the findings but can't send them back, because one call can't revise. A rejected run has no result.
+- The model compares dates and numbers itself. In the agent, code does that.
+- The simple version doesn't verify quotes. Code now checks them afterwards and warns the person. No status changes.
+- The check has no time or dollar limit of its own, only a cap on reply length.
+
+**Checks.** All 195 free tests pass. One paid run of CPAP case_01 finished without errors or quote warnings: $0.033 and 17
+seconds to find the policy, $0.153 and 30 seconds to check the chart, $0.186 in total. About $0.10 of that was storing the policy
+text for reuse, which later runs on the same policy within a few minutes mostly avoid. It has not been scored.
+
+**Before grading.** The scorer knows the simple version's way of saving "confirm with others" items only by the name "baseline".
+Until it also knows "combined", those items would be wrongly marked as gaps.
+
+**Fairness.** Scores from these groups shaped this design, so they are no longer a fresh test of it. We didn't look into what
+caused the oxygen failures. A final claim needs new cases.
+
+**Could a fixed search replace the search agent?** Partly. Looking up the order's billing code returned exactly one policy
+title, the right one, for all 23 coded orders (CPAP, glucose monitor and oxygen). The 7 procedure and no-policy orders have no
+code, so something still has to choose words, try again and decide when nothing fits. Not built.
