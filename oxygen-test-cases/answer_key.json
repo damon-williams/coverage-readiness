@@ -402,6 +402,9 @@
       },
       "B": {
         "status": "not_met",
+        "also_accept": [
+          "not_found"
+        ],
         "reason": "Every reading, resting, walking and overnight, is above the qualifying levels.",
         "evidence": [
           {

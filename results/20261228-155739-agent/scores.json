@@ -1,0 +1,4272 @@
+{
+ "system": "agent",
+ "summary": {
+  "cases": 6,
+  "runs": 18,
+  "policy_correct": 6,
+  "found": 36,
+  "items": 36,
+  "invented": 0,
+  "findings_correct": 36,
+  "false_met": 0,
+  "overall_correct": 6,
+  "own_overall_correct": 6,
+  "flags_correct": 6,
+  "bad_quotes": 0,
+  "failed_runs": 0,
+  "dollars_per_run": 0.32937222222222223,
+  "seconds_per_run": 101.94999999999999,
+  "by_case": {
+   "case_01": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_02": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_03": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_04": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_05": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_06": {
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   }
+  }
+ },
+ "cases": {
+  "case_01": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: training in use of the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: insulin-treated or history of problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9000,
+        "end": 9191
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM product is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage visit every six months (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Supply allowance A4239 billed within limit (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 9168,
+        "end": 9336
+       }
+      ]
+     }
+    ],
+    "dollars": 0.387,
+    "seconds": 122.2
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Criterion 1: Beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8424,
+        "end": 8566
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 2: Practitioner concluded beneficiary has sufficient training on the CGM, shown by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7576,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9744,
+        "end": 9919
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10432,
+        "end": 10535
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 5: In-person or telehealth visit within 6 months before the order evaluating diabetes control and determining criteria 1-4 are met",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "CGM listed on PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Proof of delivery maintained by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3564,
+    "seconds": 114.4
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus (documented at the visit)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8424,
+        "end": 8566
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: practitioner concluded beneficiary has sufficient training with the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9000,
+        "end": 9191
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the CGM order",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10805,
+        "end": 10982
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 2985,
+        "end": 3176
+       }
+      ]
+     }
+    ],
+    "dollars": 0.349,
+    "seconds": 112.5
+   }
+  ],
+  "case_02": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary has diabetes mellitus (criterion 1)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Training on the prescribed CGM, evidenced by a prescription (criterion 2)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "CGM prescribed in accordance with FDA indications for use (criterion 3)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Insulin-treated or history of problematic hypoglycemia (criterion 4)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "In-person or Medicare-approved telehealth visit within 6 months before the order (criterion 5)",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "SWO communicated to supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is listed on the PDAC Product Classification List for E2103",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Supply allowance A4239 billed within limit",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 9337,
+        "end": 9460
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3115,
+    "seconds": 98.4
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary has diabetes mellitus (criterion 1)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Training in CGM use evidenced by prescription (criterion 2)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "CGM prescribed in accordance with FDA indications for use (criterion 3)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Insulin-treated or history of problematic hypoglycemia (criterion 4)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Visit with treating practitioner within 6 months before ordering (criterion 5)",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage: visit every 6 months after initial prescription",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Claim modifiers (KX/KS, CG) and proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 12314,
+        "end": 12372
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3061,
+    "seconds": 92.3
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: training in the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7119
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 4209,
+        "end": 4465
+       }
+      ]
+     }
+    ],
+    "dollars": 0.2681,
+    "seconds": 78.1
+   }
+  ],
+  "case_03": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_found or not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 2: training in use of the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 4: CGM to improve glycemic control in an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7576,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10432,
+        "end": 10535
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "CGM product is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Continued coverage: visit every 6 months after the initial prescription",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3124,
+        "end": 3175
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3276,
+    "seconds": 100.1
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_found or not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary has diabetes mellitus (criterion 1), documented in the medical record",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8424,
+        "end": 8566
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Training in CGM use, evidenced by a prescription (criterion 2)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8568,
+        "end": 8720
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "CGM prescribed in accordance with its FDA indications for use (criterion 3)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "CGM prescribed to improve glycemic control: insulin-treated or problematic hypoglycemia (criterion 4)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7576,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9744,
+        "end": 9919
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10432,
+        "end": 10535
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "In-person or Medicare-approved telehealth visit within 6 months before ordering (criterion 5)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "CGM model reviewed by PDAC and listed on the Product Classification List for E2103",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Supplier proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Follow-up visit every 6 months after initial CGM prescription (continued coverage)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4235,
+        "end": 4296
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5006,
+        "end": 5041
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3126,
+    "seconds": 91.1
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_found or not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Treating practitioner concluded beneficiary is sufficiently trained on the CGM, shown by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "CGM prescribed in accordance with its FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9000,
+        "end": 9191
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "In-person or Medicare-approved telehealth visit within 6 months before the order",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM system is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 4209,
+        "end": 4465
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3008,
+    "seconds": 90.1
+   }
+  ],
+  "case_04": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary has diabetes mellitus (CGM criterion 1)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Treating practitioner concluded beneficiary is trained to use the CGM, shown by a prescription (criterion 2)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "CGM prescribed in accordance with FDA indications for use (criterion 3)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "CGM prescribed to improve glycemic control for insulin-treated beneficiary or one with problematic hypoglycemia (criterion 4)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "In-person or Medicare-approved telehealth visit within 6 months before the order (criterion 5)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery kept by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     }
+    ],
+    "dollars": 0.2865,
+    "seconds": 88.2
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: practitioner concluded beneficiary/caregiver is sufficiently trained on the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7359,
+        "end": 7468
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order evaluating diabetes control and determining criteria 1-4 are met",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM device is listed on the PDAC Product Classification List for E2103",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Supplier claim modifiers (KX/KS, CG, KF as applicable)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 12314,
+        "end": 12372
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5197,
+        "end": 5239
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3238,
+    "seconds": 99.9
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to supplier before claim",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: practitioner concluded beneficiary is sufficiently trained on the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or Medicare-approved telehealth visit within 6 months before ordering",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage: visit every 6 months after initial prescription",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Supplier proof of delivery and claim modifiers",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 12314,
+        "end": 12372
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Standard Written Order (SWO) with all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3299,
+    "seconds": 101.0
+   }
+  ],
+  "case_05": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: practitioner concluded beneficiary/caregiver is sufficiently trained on the CGM, evidenced by prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9000,
+        "end": 9191
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or Medicare-approved telehealth visit within 6 months before the order evaluating diabetes control and determining criteria 1-4 are met",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM system is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage: visit every 6 months after initial prescription documenting adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Supplier billing rules: modifiers, supply allowance limits, no separate BGM, proof of delivery",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 12314,
+        "end": 12372
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 9337,
+        "end": 9460
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5042,
+        "end": 5100
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3454,
+    "seconds": 108.1
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: beneficiary trained on the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9744,
+        "end": 9919
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10432,
+        "end": 10535
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order, determining criteria 1-4 are met",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 4209,
+        "end": 4465
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage: visit every 6 months after initial prescription",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5197,
+        "end": 5239
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3428,
+    "seconds": 107.2
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: treating practitioner concluded beneficiary/caregiver has sufficient CGM training, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7576,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before ordering",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model is listed on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5042,
+        "end": 5239
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3652,
+    "seconds": 116.7
+   }
+  ],
+  "case_06": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_met or not_found",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order with all required elements, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5006,
+        "end": 5041
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8424,
+        "end": 8566
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: practitioner concluded beneficiary has sufficient training with the CGM, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8722,
+        "end": 8837
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: insulin-treated or history of problematic hypoglycemia",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7574,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7787,
+        "end": 7980
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10430,
+        "end": 10535
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9742,
+        "end": 9919
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or telehealth visit within 6 months before the order",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM model reviewed by PDAC and listed on the Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 4209,
+        "end": 4465
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Continued coverage: visit every 6 months after the initial prescription",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery kept by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3073,
+    "seconds": 93.6
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_met or not_found",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 1: beneficiary has diabetes mellitus (documented in the qualifying visit record)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 8424,
+        "end": 8566
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 2: treating practitioner concluded beneficiary/caregiver is sufficiently trained, evidenced by a prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Criterion 4: CGM prescribed to improve glycemic control for an insulin-treated beneficiary or one with problematic hypoglycemia",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7319,
+        "end": 7358
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7576,
+        "end": 7786
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7789,
+        "end": 7980
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9744,
+        "end": 9919
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 10432,
+        "end": 10535
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Criterion 5: in-person or Medicare-approved telehealth visit within 6 months before the order",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "CGM system is listed on the PDAC Product Classification List for E2103",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 10436,
+        "end": 10644
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4930,
+        "end": 4969
+       },
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 5197,
+        "end": 5239
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3496,
+    "seconds": 108.6
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 6,
+    "items": 6,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 6,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or not_met or not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Criterion 1: beneficiary has diabetes mellitus",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6786,
+        "end": 6920
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Criterion 2: treating practitioner concluded beneficiary is sufficiently trained on the CGM, evidenced by prescription",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 6921,
+        "end": 7120
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Criterion 3: CGM prescribed in accordance with FDA indications for use",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7121,
+        "end": 7195
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Criterion 4: insulin-treated or history of problematic hypoglycemia",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7196,
+        "end": 7318
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 9000,
+        "end": 9191
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Visit within 6 months before ordering to evaluate diabetes control and determine criteria 1-4 are met",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 7981,
+        "end": 8218
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "CGM model is on the PDAC Product Classification List for E2103",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 4209,
+        "end": 4465
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Continued coverage: visit every 6 months after initial prescription to document adherence",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 8242,
+        "end": 8488
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Supplier proof of delivery and correct billing (modifiers, supply allowance limit)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 12705,
+        "end": 12831
+       },
+       {
+        "policy_id": "A52464",
+        "version": 65,
+        "start": 12373,
+        "end": 12431
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Standard Written Order with all required elements, signed, communicated to supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "L33822",
+        "version": 70,
+        "start": 11092,
+        "end": 11188
+       }
+      ]
+     }
+    ],
+    "dollars": 0.3591,
+    "seconds": 112.6
+   }
+  ]
+ }
+}

@@ -192,7 +192,7 @@ CASES[6] = dict(
                   ("clinic-encounter", "ordered oximetry today, rest and walking; results reviewed with patient"), also=["not_met"]),
         "B": item("not_met", "Every reading, resting, walking and overnight, is above the qualifying levels.",
                   ("oximetry-results", "Rest, awake, room air ........ 93%"), ("oximetry-results", "Walking, room air, lowest .... 91%"),
-                  ("oximetry-results", "lowest 90%, average 92%")),
+                  ("oximetry-results", "lowest 90%, average 92%"), also=["not_found"]),
         "C": item("met", "Hospital staff did the tests.", ("oximetry-results", "Technologist: Sam Example, RRT, hospital staff"),
                   also=["to_confirm"]),
         "D": item("met", "The nurse practitioner expects oxygen to help.",

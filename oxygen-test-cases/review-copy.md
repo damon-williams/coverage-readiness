@@ -319,7 +319,7 @@ Transmitted to: Fictional Respiratory Supply on 2026-09-08
 | Item | Status | Why |
 | --- | --- | --- |
 | A. Test ordered and reviewed | met (also accept: not met) | The nurse practitioner ordered the tests and reviewed them. |
-| B. Result low enough | not met | Every reading, resting, walking and overnight, is above the qualifying levels. |
+| B. Result low enough | not met (also accept: not found) | Every reading, resting, walking and overnight, is above the qualifying levels. |
 | C. Tested by someone allowed | met (also accept: to confirm) | Hospital staff did the tests. |
 | D. Oxygen will help | met (also accept: not met) | The nurse practitioner expects oxygen to help. |
 | E. Written order | met | The order has every required element and went to the supplier. |

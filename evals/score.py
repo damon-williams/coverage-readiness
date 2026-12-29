@@ -117,10 +117,11 @@ def match(spans: list[dict], reference: list[dict]) -> str | None:
 
 def graded_status(item: dict, run: dict, case: dict | None) -> str:
     """Tell a fact to confirm apart from a real gap: both are saved as not_found, and one item can hold both.
-    The simple version has one condition per item. The agent's conditions are in its case file; without it, assume a gap."""
+    The simple version and the combined one, which uses its check, have one condition per item. The agent's conditions
+    are in its case file; without it, assume a gap."""
     if item["status"] != rules.NOT_FOUND or item["handoff"] or not item.get("confirm"):
         return item["status"]
-    if run.get("system") == "baseline":
+    if run.get("system") in ("baseline", "combined"):
         return rules.CONFIRM
     try:
         return rules.requirement_status([
@@ -380,7 +381,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("batch", type=Path)
     parser.add_argument("--out", type=Path, help="where to save the scores; default results/<batch>")
-    parser.add_argument("--system", choices=["baseline", "agent"], help="only for a batch with no batch.json")
+    parser.add_argument("--system", choices=["baseline", "agent", "combined"], help="only for a batch with no batch.json")
     parser.add_argument("--group", help="only for a batch with no batch.json")
     parser.add_argument("--repeats", type=int, help="only for a batch with no batch.json")
     options = parser.parse_args()

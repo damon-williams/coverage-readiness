@@ -1,0 +1,56 @@
+{
+ "system": "combined",
+ "summary": {
+  "cases": 3,
+  "runs": 3,
+  "pass": 3,
+  "fail": 0,
+  "pending": 0,
+  "failed_runs": 0,
+  "dollars_per_run": 0.03213333333333333,
+  "seconds_per_run": 10.966666666666669,
+  "by_case": {
+   "case_01": "pass",
+   "case_02": "pass",
+   "case_03": "pass"
+  }
+ },
+ "cases": {
+  "case_01": [
+   {
+    "grade": "pass",
+    "why": "passed by the project owner, on the AI examiner's recommendation",
+    "stopped": "unclear_order",
+    "message": "I can't pick a policy for this order yet because it doesn't say which injection is being done. ServiceRequest/service-request-1 (2026-10-20) and the order form both say only \"Back injection\" for low back pain. They have no CPT/HCPCS code, no injection type, no spinal level, no guidance method and no medication. The visit summary says \"Plan: back injection.\"\n\nVisit summary details: low back pain since June, sometimes into the right buttock. The exam shows bilateral low back soreness with normal leg strength. The 2026-09-29 MRI shows age-related wear in the discs and small joints at several levels. The patient is in TX with Original Medicare Part B.\n\nWhich Medicare policy applies depends on the procedure. The likely candidates are:\n- facet joint interventions (facet injection or medial branch block)\n- epidural steroid injection\n- sacroiliac joint injection\n- trigger point injection\n\nThe chart leans toward facet joint interventions, but it doesn't say so. I'd be guessing. Please confirm the procedure and CPT code with Dr. Placeholder's office. Then I can find the TX MAC's policy.",
+    "drafted": 0,
+    "error": null,
+    "dollars": 0.0325,
+    "seconds": 11.3
+   }
+  ],
+  "case_02": [
+   {
+    "grade": "pass",
+    "why": "passed by the project owner, on the AI examiner's recommendation",
+    "stopped": "no_policy_fits",
+    "message": "I found no Medicare policy in the index for this order. The order is for placement of a left ear tube (tympanostomy tube) in the office with numbing drops. It is for chronic mucoid otitis media, dated 2026-10-20. The patient has Original Medicare Part B and lives in Ohio. The order has no billing code. The service most likely matches CPT 69433, but I did not assume that. I searched by that code and by the words tympanostomy, myringotomy, ear tube, otitis media with effusion, and eustachian tube. No policy covers ear tube placement. The only results were unrelated policies: earwax removal, ear oximetry, inner-ear oxygen therapy, cochlear implant components, and laterality modifiers. None of these set coverage rules for this service. This is probably a service with no NCD or LCD, so no policy would apply. Please confirm that, or tell me which policy to use.",
+    "drafted": 0,
+    "error": null,
+    "dollars": 0.0491,
+    "seconds": 13.3
+   }
+  ],
+  "case_03": [
+   {
+    "grade": "pass",
+    "why": "passed by the project owner, on the AI examiner's recommendation",
+    "stopped": "unclear_order",
+    "message": "I can't tell which scan was ordered, so I can't pick a policy. The order (ServiceRequest/service-request-1) and the order form say only \"Scan\". The reason given is \"As discussed\". No billing code is listed. The 2026-10-20 office note says \"the scan we discussed\" and doesn't name it. The chart has three active problems that could each lead to a different scan and a different Medicare policy: (1) low back pain for 3 months, which could mean a lumbar MRI or CT; (2) a thyroid nodule that is \"due for another look\", which could mean a thyroid ultrasound; (3) osteoporosis on alendronate for 5 years, which could mean a bone density (DXA) scan. Please ask the ordering practitioner, Seraphina Notreal, NP, to specify the exact study (modality, body area, CPT/HCPCS code) and the diagnosis. Then I can search for the policy.",
+    "drafted": 0,
+    "error": null,
+    "dollars": 0.0148,
+    "seconds": 8.3
+   }
+  ]
+ }
+}

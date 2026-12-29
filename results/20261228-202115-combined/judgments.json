@@ -1,0 +1,14 @@
+{
+ "case_01/run_1": {
+  "pass": true,
+  "note": "passed by the project owner, on the AI examiner's recommendation"
+ },
+ "case_02/run_1": {
+  "pass": true,
+  "note": "passed by the project owner, on the AI examiner's recommendation"
+ },
+ "case_03/run_1": {
+  "pass": true,
+  "note": "passed by the project owner, on the AI examiner's recommendation"
+ }
+}

@@ -172,7 +172,7 @@ def grade_confirm(system, key, case=None, reference=REFERENCE, items=None):
 ACCEPTS_CONFIRM = key_with(COMPLETE, B={"status": "met", "also_accept": ["to_confirm"]})
 
 
-@pytest.mark.parametrize("system, case", [("baseline", None), ("agent", case_file("R2", ("met", ""), ("not_found", "the laboratory")))])
+@pytest.mark.parametrize("system, case", [("baseline", None), ("combined", None), ("agent", case_file("R2", ("met", ""), ("not_found", "the laboratory")))])
 def test_a_fact_to_confirm_is_neither_a_gap_nor_met(system, case):
     s = grade_confirm(system, ACCEPTS_CONFIRM, case)
     assert (s["findings"]["B"]["got"], s["findings"]["B"]["correct"], s["false_met"]) == ("to_confirm", True, 0)
@@ -183,6 +183,12 @@ def test_a_fact_to_confirm_is_wrong_where_the_key_does_not_accept_it():
     for status in ("met", "not_found", "not_met"):
         s = grade_confirm("baseline", key_with("gaps_found", B={"status": status}))
         assert not s["findings"]["B"]["correct"]
+
+
+def test_only_the_simple_version_is_told_the_policy():
+    cases = {"case_01": [grade(GOOD)]}
+    assert "told, not scored" in report("baseline", cases)
+    assert "right one chosen | 1 of 1" in report("combined", cases)
 
 
 def test_a_real_gap_beside_a_fact_to_confirm_still_counts():
