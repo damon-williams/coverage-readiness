@@ -381,3 +381,28 @@ caused the oxygen failures. A final claim needs new cases.
 **Could a fixed search replace the search agent?** Partly. Looking up the order's billing code returned exactly one policy
 title, the right one, for all 23 coded orders (CPAP, glucose monitor and oxygen). The 7 procedure and no-policy orders have no
 code, so something still has to choose words, try again and decide when nothing fits. Not built.
+
+## Final scores, and the decision to publish (2026-12-29)
+
+**What we ran.** The combined version ran once per case on all four new groups, was frozen, then ran twice more: 57 runs, no
+crashes, $5.28. Its code, prompts, config and policy index were the same for all three runs of each case.
+
+**The scores.** Right overall result, counting every run on an order with a matching policy:
+
+| | Full agent | Simple version | Combined |
+|---|---|---|---|
+| Glucose monitor and oxygen | 30 of 36 | 35 of 36 | 34 of 36 |
+| All three groups | 42 of 48 | not run on the procedure | 46 of 48 |
+| Average cost per run, all 19 cases | $0.27 | not run on all | $0.09 |
+
+The full agent and the combined version chose the right policy every time, and stopped properly in all 9 no-policy runs each.
+
+**The decision (Damon's).** Recommend the combined version, and keep the full agent as the first version, for comparison.
+
+**What we left alone.** Eight of the nine wrong results were false alarms on complete oxygen charts. Fixing them now would mean
+tuning the prompts to the test.
+
+**What this doesn't show.** Earlier scores on these cases shaped the combined version, so this isn't a fresh test of it. Only AI
+has checked these cases and answers against the policies. No biller or clinician has.
+
+[RESULTS.md](RESULTS.md) has the full comparison, the corrections to the oxygen key and the remaining limits.
