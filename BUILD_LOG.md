@@ -132,8 +132,8 @@ One run on case 1: $0.16 and 33 seconds. With the policy text already cached, th
 
 ## Step 2, continued: reference approved, scores on hold (2026-12-27)
 
-Damon reviewed the reference checklist and answer key in a separate session and approved them. This session was told
-only that. It does not open the test-case folder, apart from the charts, and does not touch the grader, which is being
+Damon approved the reference checklist and answer key in a separate session, on the AI reviewer's recommendation. This
+session was told only that they were approved. It does not open the test-case folder, apart from the charts, and does not touch the grader, which is being
 updated separately.
 
 - The eval runner used to read the policy id from the reference checklist. It now gets it on the command line, so the
