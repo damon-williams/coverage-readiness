@@ -1,0 +1,2202 @@
+{
+ "system": "combined",
+ "summary": {
+  "cases": 4,
+  "runs": 8,
+  "policy_correct": 4,
+  "found": 32,
+  "items": 32,
+  "invented": 0,
+  "findings_correct": 32,
+  "false_met": 0,
+  "overall_correct": 4,
+  "own_overall_correct": 4,
+  "flags_correct": 4,
+  "bad_quotes": 0,
+  "failed_runs": 0,
+  "dollars_per_run": 0.0833125,
+  "seconds_per_run": 37.125,
+  "by_case": {
+   "case_01": {
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_02": {
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_03": {
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_04": {
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   }
+  }
+ },
+ "cases": {
+  "case_01": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met or needs_human_review",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Receive an order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling visit before first LDCT: determination of beneficiary eligibility documented",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2138,
+        "end": 2383
+       },
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling visit: shared decision-making using one or more decision aids",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling visit: adherence to annual screening, comorbidities, ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling visit: smoking cessation (current smoker) and tobacco cessation information",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certified or board eligible (American Board of Radiology or equivalent)",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1019,
+    "seconds": 40.7
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met or needs_human_review",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling visit before first LDCT: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling visit: shared decision-making using one or more decision aids",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling visit: adherence to annual screening, comorbidities, ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling visit: smoking cessation counseling for a current smoker",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certification or eligibility",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.074,
+    "seconds": 35.2
+   }
+  ],
+  "case_02": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary age 50-77",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling visit before first screening: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2138,
+        "end": 2383
+       },
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling visit: shared decision-making using one or more decision aids",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling visit: adherence to annual screening, comorbidities, and ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling visit: maintaining smoking abstinence (former smoker)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certification or eligibility",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Radiology imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0889,
+    "seconds": 34.9
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "not_found",
+      "handoff": true,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1774
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1828
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1881
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2031
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2092
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling visit before first LDCT: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2138,
+        "end": 2271
+       },
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2426
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling visit: shared decision-making with a decision aid",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2500
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling visit: adherence to annual screening, comorbidities, ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2669
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling visit: maintaining smoking abstinence (former smoker)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2825
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certified or eligible with the American Board of Radiology or equivalent",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0787,
+    "seconds": 35.8
+   }
+  ],
+  "case_03": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling and shared decision-making visit before first LDCT screening, documented in the medical record",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2138,
+        "end": 2383
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Visit element: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Visit element: shared decision-making with one or more decision aids",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Visit element: counseling on adherence to annual screening, comorbidities, and ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Visit element: counseling on maintaining smoking abstinence (former smoker)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Reading radiologist board certification or eligibility with the American Board of Radiology or equivalent",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R12",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0951,
+    "seconds": 40.9
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling and shared decision-making visit before first LDCT screening, documented in the medical record",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2138,
+        "end": 2383
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Visit element: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Visit element: shared decision-making using a decision aid",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Visit element: counseling on annual adherence, comorbidities, and ability or willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Visit element: counseling on maintaining smoking abstinence (former smoker)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Reading radiologist board certified or eligible with the American Board of Radiology or equivalent",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R12",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0943,
+    "seconds": 38.4
+   }
+  ],
+  "case_04": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Beneficiary age 50-77",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling and shared decision-making visit: determination of beneficiary eligibility (before first LDCT)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling and shared decision-making visit: shared decision-making using one or more decision aids",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling and shared decision-making visit: counseling on adherence to annual screening, comorbidities, and ability or willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling and shared decision-making visit: smoking cessation counseling for a current smoker",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certification or eligibility with the American Board of Radiology or equivalent",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0717,
+    "seconds": 33.9
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 8,
+    "items": 8,
+    "invented": 0,
+    "extras": 0,
+    "findings_correct": 8,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "F": {
+      "expected": "not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "G": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "H": {
+      "expected": "handoff or to_confirm",
+      "got": "to_confirm",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Age 50-77 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1757,
+        "end": 1775
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Asymptomatic (no signs or symptoms of lung cancer)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1778,
+        "end": 1829
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Tobacco smoking history of at least 20 pack-years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1832,
+        "end": 1961
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Current smoker or quit within the last 15 years",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 1964,
+        "end": 2037
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Order for lung cancer screening with LDCT",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2040,
+        "end": 2093
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Counseling visit before first LDCT: determination of beneficiary eligibility",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2386,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Counseling visit: shared decision-making including use of one or more decision aids",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2430,
+        "end": 2501
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Counseling visit: adherence to annual screening, comorbidities, ability/willingness to undergo diagnosis and treatment",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2504,
+        "end": 2675
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Counseling visit: smoking cessation (current smoker) and tobacco cessation information",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "F",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2678,
+        "end": 2911
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Reading radiologist board certified or board eligible (American Board of Radiology or equivalent)",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "G",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 2953,
+        "end": 3092
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Imaging facility uses a standardized lung nodule identification, classification, and reporting system",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "H",
+      "passages": [
+       {
+        "policy_id": "210.14",
+        "version": 2,
+        "start": 3141,
+        "end": 3317
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0619,
+    "seconds": 37.2
+   }
+  ]
+ }
+}

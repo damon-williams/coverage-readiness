@@ -1,0 +1,2924 @@
+{
+ "system": "combined",
+ "summary": {
+  "cases": 6,
+  "runs": 12,
+  "policy_correct": 6,
+  "found": 30,
+  "items": 30,
+  "invented": 0,
+  "findings_correct": 30,
+  "false_met": 0,
+  "overall_correct": 6,
+  "own_overall_correct": 5,
+  "flags_correct": 6,
+  "bad_quotes": 0,
+  "failed_runs": 0,
+  "dollars_per_run": 0.11044999999999999,
+  "seconds_per_run": 52.541666666666664,
+  "by_case": {
+   "case_01": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_02": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": false,
+    "flags_correct": true
+   },
+   "case_03": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_04": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_05": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   },
+   "case_06": {
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 5,
+    "false_met": 0,
+    "bad_quotes": 0,
+    "policy_correct": true,
+    "overall_correct": true,
+    "own_overall_correct": true,
+    "flags_correct": true
+   }
+  }
+ },
+ "cases": {
+  "case_01": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order (SWO) contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study value meets Group I criteria (at rest, awake, room air)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3573,
+        "end": 3719
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Qualifying blood gas study performed by a qualified provider, not a supplier",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8576
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Qualifying blood gas study not paid for by any supplier",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8577,
+        "end": 8657
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Oxygen qualification testing performed in person by a treating practitioner or qualified medical professional",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Home oxygen will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Documentation of concerns about variations in oxygen measurements, when applicable",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3178,
+        "end": 3322
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     },
+     {
+      "id": "R12",
+      "title": "Supplier uses the correct N-modifier on the initial claim",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 22519,
+        "end": 22692
+       }
+      ]
+     }
+    ],
+    "dollars": 0.2292,
+    "seconds": 61.1
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order (SWO) with all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study value meets Group I criteria",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3719
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I or II (alternative A of initial documentation)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Oxygen in the home is expected to improve the patient's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Qualifying blood gas study performed by a treating practitioner or qualified provider/laboratory (not a supplier), in person by a qualified professional",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8576
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Qualifying blood gas study not paid for by any supplier",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8577,
+        "end": 8657
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0917,
+    "seconds": 45.9
+   }
+  ],
+  "case_02": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 6,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": false,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order (SWO) with all required elements, communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Blood gas study value meets Group II saturation criterion",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4920,
+        "end": 5009
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Group II additional finding (pulmonary hypertension by echocardiogram)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 5095,
+        "end": 5230
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Study performed in person by a qualified provider, not a supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8514
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Testing hospital is a certified/qualified provider (fact about another organization)",
+      "status": "to_confirm",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8658,
+        "end": 8763
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Home oxygen will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I or II",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Documentation of concerns about variations in oxygen measurements (when applicable)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3178,
+        "end": 3267
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Proof of delivery (supplier handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Correct modifier on initial claim (N2 for Group II) (supplier handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 22695,
+        "end": 22869
+       }
+      ]
+     },
+     {
+      "id": "R12",
+      "title": "Group II continued payment: repeat qualifying blood gas test between days 61-90 and a new SWO (future handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 20292,
+        "end": 20446
+       }
+      ]
+     }
+    ],
+    "dollars": 0.114,
+    "seconds": 60.0
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Qualifying blood gas study ordered and evaluated by the treating practitioner at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Blood gas study result meets Group II criteria (saturation 89% plus pulmonary hypertension by echocardiogram)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4920,
+        "end": 5009
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 5095,
+        "end": 5320
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Study performed by a qualified provider (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8514
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Qualification testing performed in person by a qualified professional",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Home oxygen is expected to improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Medical record shows a symptomatic, hypoxemic patient who meets Group I or II",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19084,
+        "end": 19145
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Continued payment (Group II): repeat qualifying blood gas test between days 61 and 90 of therapy",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 20292,
+        "end": 20499
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Continued payment (Group II): new SWO by the treating practitioner",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 20502,
+        "end": 20541
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1054,
+    "seconds": 51.8
+   }
+  ],
+  "case_03": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found or not_met",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study meets Group I exercise criteria",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4475,
+        "end": 4748
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 10528,
+        "end": 10613
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Exercise testing: three oximetry studies documented in the same session, including exercise with oxygen applied",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 10049,
+        "end": 10146
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 10148,
+        "end": 10210
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Exercise testing performed in person by a treating practitioner or qualified medical professional",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Qualifying study performed by a treating practitioner or qualified provider, not a supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8515,
+        "end": 8576
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Oxygen in the home will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2806
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Portable system: beneficiary is mobile within the home and the qualifying study was at rest or during exercise",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 17548,
+        "end": 17740
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Proof of delivery maintained by supplier (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     },
+     {
+      "id": "R12",
+      "title": "Supplier uses the N1 modifier only if all Group I criteria are met (handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 22519,
+        "end": 22692
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1152,
+    "seconds": 61.0
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 4,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_found or not_met",
+      "got": "not_met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas result meets a Group I criterion (exercise desaturation with normal resting saturation)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4475,
+        "end": 4748
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Three oximetry studies documented for exercise qualification, including exercise with oxygen applied, all in the same session",
+      "status": "not_met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 10049,
+        "end": 10147
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Qualification testing performed in person by a treating practitioner or qualified medical professional (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Oxygen in the home will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Portable system: beneficiary is mobile within the home and the qualifying study was at rest or during exercise",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 17548,
+        "end": 17740
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I or II",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R10",
+      "title": "Documentation of concerns about variations in oxygen measurements (age, skin pigmentation, altitude, reduced oxygen-carrying capacity), when applicable",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3122,
+        "end": 3419
+       }
+      ]
+     },
+     {
+      "id": "R11",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0912,
+    "seconds": 51.3
+   }
+  ],
+  "case_04": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Qualifying blood gas study meets Group I criteria (at rest, awake, room air: SpO2 88% or lower)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3714
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Treating practitioner ordered and evaluated the qualifying blood gas study at the time of need",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2488
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Medical record shows a symptomatic, hypoxemic patient meeting Group I (or II) criteria",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19475
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19084,
+        "end": 19139
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Study performed in person by a treating practitioner or qualified provider, not by a supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2704
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8514
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Oxygen in the home will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2818
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Documentation of concerns about variations in oxygen measurements (when applicable)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3128,
+        "end": 3419
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.097,
+    "seconds": 50.5
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "needs_human_review",
+      "got": "needs_human_review",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "needs_human_review",
+    "overall_expected": "needs_human_review",
+    "overall_correct": true,
+    "own_overall": "needs_human_review",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "conflicting_evidence"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study result meets Group I (or Group II) criteria",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2497,
+        "end": 2568
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3719
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Qualifying study performed in person by a treating practitioner or qualified provider, not by a supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 9372,
+        "end": 9528
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Home oxygen will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Medical record shows a symptomatic, hypoxemic patient who meets Group I or II (or another listed A-C situation)",
+      "status": "needs_human_review",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Record describes any concerns about variations in oxygen measurements (age, skin pigmentation, altitude, reduced oxygen-carrying capacity), when applicable",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3128,
+        "end": 3267
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "Proof of delivery kept by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1018,
+    "seconds": 53.8
+   }
+  ],
+  "case_05": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 3,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2987,
+        "end": 3121
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study meets Group I criteria",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2497,
+        "end": 2568
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3719
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Qualifying study performed by an acceptable provider (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Home oxygen will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Medical record shows a symptomatic, hypoxemic patient who meets Group I or II",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 18995,
+        "end": 19081
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery (supplier handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     },
+     {
+      "id": "R9",
+      "title": "N1 modifier on the initial claim (supplier handoff)",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 22519,
+        "end": 22692
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1005,
+    "seconds": 46.0
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "documentation_looks_complete",
+    "overall_expected": "documentation_looks_complete",
+    "overall_correct": true,
+    "own_overall": "documentation_looks_complete",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order contains all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 3986,
+        "end": 4055
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a qualifying blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2987,
+        "end": 3121
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study result meets Group I criteria",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3719
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Qualifying blood gas study performed by a treating practitioner or qualified provider (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8514
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Home oxygen will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Medical record documents a symptomatic, hypoxemic patient meeting Group I or II",
+      "status": "met",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19406,
+        "end": 19480
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0898,
+    "seconds": 46.8
+   }
+  ],
+  "case_06": [
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 2,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met or not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order (SWO) with all required elements, signed by the treating practitioner",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before a claim is submitted",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Treating practitioner ordered and evaluated a blood gas study performed at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Blood gas study performed by a treating practitioner or a qualified provider (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Patient qualifies under Group I, II or III (any one is enough), with chart evidence of a symptomatic hypoxemic patient or a symptomatic normoxemic patient with a condition that improves with oxygen",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3526,
+        "end": 3572
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4870,
+        "end": 4917
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19232,
+        "end": 19403
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Provision of oxygen in the home will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Documentation of any concerns about variations in oxygen measurements (age, skin pigmentation, altitude, decreased oxygen carrying capacity), when applicable",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3128,
+        "end": 3419
+       }
+      ]
+     },
+     {
+      "id": "R8",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.1035,
+    "seconds": 56.0
+   },
+   {
+    "error": null,
+    "stopped": null,
+    "policy_correct": true,
+    "found": 5,
+    "items": 5,
+    "invented": 0,
+    "extras": 1,
+    "findings_correct": 5,
+    "false_met": 0,
+    "findings": {
+     "A": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "B": {
+      "expected": "not_met or not_found",
+      "got": "not_found",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "C": {
+      "expected": "met or to_confirm",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "D": {
+      "expected": "met or not_met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     },
+     "E": {
+      "expected": "met",
+      "got": "met",
+      "handoff": false,
+      "correct": true,
+      "false_met": false
+     }
+    },
+    "overall": "gaps_found",
+    "overall_expected": "gaps_found",
+    "overall_correct": true,
+    "own_overall": "gaps_found",
+    "own_overall_correct": true,
+    "flags_correct": true,
+    "flags_missing": [],
+    "flags_raised": [
+     "unclear_policy"
+    ],
+    "chart_quotes_not_in_chart": 0,
+    "table": [
+     {
+      "id": "R1",
+      "title": "Standard Written Order (SWO) with all required elements",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "A55426",
+        "version": 132,
+        "start": 4185,
+        "end": 4234
+       }
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "SWO communicated to the supplier before claim submission",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "E",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 20613,
+        "end": 20709
+       }
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Qualifying blood gas study results meeting Group I, II or III criteria (any one is enough)",
+      "status": "not_found",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "B",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 3575,
+        "end": 3719
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 4920,
+        "end": 5009
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 5636,
+        "end": 5854
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19232,
+        "end": 19403
+       }
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Treating practitioner ordered and evaluated the blood gas study at the time of need",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "A",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2363,
+        "end": 2494
+       },
+       {
+        "policy_id": "A52514",
+        "version": 61,
+        "start": 19148,
+        "end": 19231
+       }
+      ]
+     },
+     {
+      "id": "R5",
+      "title": "Blood gas study performed by a qualified provider (not a supplier)",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "C",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 8410,
+        "end": 8514
+       },
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2571,
+        "end": 2710
+       }
+      ]
+     },
+     {
+      "id": "R6",
+      "title": "Oxygen in the home will improve the beneficiary's condition",
+      "status": "met",
+      "handoff": false,
+      "verdict": "matched",
+      "matches": "D",
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 2713,
+        "end": 2819
+       }
+      ]
+     },
+     {
+      "id": "R7",
+      "title": "Proof of delivery maintained by the supplier",
+      "status": "not_found",
+      "handoff": true,
+      "verdict": "extra",
+      "matches": null,
+      "passages": [
+       {
+        "policy_id": "L33797",
+        "version": 50,
+        "start": 22226,
+        "end": 22352
+       }
+      ]
+     }
+    ],
+    "dollars": 0.0861,
+    "seconds": 46.3
+   }
+  ]
+ }
+}
