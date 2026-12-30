@@ -15,7 +15,8 @@ All three systems used the same model (Claude Sonnet 5.5, high effort).
 - **Combined:** a small agent finds the policy or stops. Then the single call checks the chart.
 
 There were 19 test orders: 16 with a matching policy and 3 where the right answer is to stop and say why. Each system ran three
-times on each case it was given. An automatic approver stood in for the person who would normally approve each step.
+times on each case it was given. The full agent and the combined version each have two points where a
+person approves the work. In these tests, an automatic approver stood in for that person.
 
 ## What happened
 
